@@ -1,0 +1,3 @@
+# PR5 follow-up after inspecting the first five seeds
+
+The first risk policy changed the region ordering and example order simultaneously. Cross these choices on the existing eight-reason repair pool. Add prediction-only MLP uncertainty, estimated disagreement anywhere in the pool, and no-new-label continuation. Four unique queries per policy excluding continuation. Measure original MLP error yield and circuit repair as before. Also train the MLP directly for 40 steps with 32 of 128 replacements using all acquired labels, compare shifted-independent development and preservation. This exploratory decomposition reuses the same development split. No sealed evaluation or claims of generalization.

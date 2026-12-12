@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Discovery and probabilistic experiments](results/discovery/report.md) · [Probability tools](docs/probability.md) · [Offline reproduction](docs/discovery-reproduction.md)
+
 [Measured pilot](results/pilot/report.md) · [Progress ledger](docs/progress.md) · [Original research program](docs/architecture.md) · [Pilot protocol](docs/decisions/001-pilot.md)
 
 ReasonForge trains classifiers, searches for sufficient reasons, constructs independently checked semantic counterexamples and compares repairs from a common parent. The offline benchmark runs deterministic mock policies through typed mathematical tools. No language model supplies a result or accesses evaluation data.

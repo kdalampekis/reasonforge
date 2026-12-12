@@ -1,0 +1,42 @@
+{
+  "revision": "X6-1",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "policies": [
+    "fixed",
+    "random",
+    "heuristic",
+    "single",
+    "team",
+    "memory"
+  ],
+  "enabled": [
+    "fixed",
+    "random",
+    "heuristic"
+  ],
+  "jobs": 3,
+  "updates": 60,
+  "calls": 32,
+  "seconds": 120,
+  "provider_requests": 6,
+  "max_input_tokens": 4096,
+  "max_output_tokens": 256,
+  "api_usd": 0,
+  "methods": [
+    "continued",
+    "multi",
+    "keep_1",
+    "hard",
+    "rank2",
+    "projected",
+    "distill"
+  ],
+  "goal": "Remove the verified reason, improve independent development accuracy, lose at most 0.02 IID accuracy and introduce zero newly failing development sources.",
+  "decision": "Return JSON with action and short hypothesis only. Use the given choices. Treat unknown as unresolved. No status or numerical outcome can be supplied by you."
+}
