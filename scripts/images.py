@@ -3,7 +3,11 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from fetch_idx import read
+
+if __package__:
+    from .fetch_idx import read
+else:
+    from fetch_idx import read
 from torch import nn
 from torch.nn import functional as F
 
@@ -138,6 +142,7 @@ def trial(
     iid = codes(t)
     independent = torch.tensor(rng.integers(8, size=len(t)))
     net = model(kind)
+    extra = (u[:0], v[:0])
     result = {
         "sources": {"train": tr.tolist(), "repair": rep.tolist(), "dev": dev.tolist()},
         "train_codes": traincodes.tolist(),
@@ -185,7 +190,7 @@ def trial(
             ]
         )
 
-        def acc(c):
+        def acc(c, predictions=predictions):
             return (predictions[c, torch.arange(len(t))] == t).double().mean().item()
 
         row = {

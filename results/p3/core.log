@@ -1,0 +1,46 @@
+...F.                                                                    [100%]
+=================================== FAILURES ===================================
+________________________________ test_gradients ________________________________
+
+    def test_gradients():
+        a = torch.randn(4, 5, requires_grad=True)
+        y = torch.tensor([0, 1, 1, 0])
+        loss = contrastive(a, a, y)
+        loss.backward()
+        assert torch.isfinite(a.grad).all() and loss >= 0
+        assert contrastive(a, a, y * 0).item() == pytest.approx(0)
+        d = world("D0")
+        X, Y = torch.Tensor(d.X), torch.tensor(d.y)
+        train = d.draw("train", 256, 0.99, 11)
+        net = network(12, 11)
+        score, cond = influence(net, X, Y, train, train[:1])
+        assert score[train[0]] > 0 and np.isfinite(cond)
+        p = net(X).detach().argmax(1).numpy()
+        for arm in ("head", "hybrid", "adversarial", "dro", "representation"):
+            m = network(12, 11)
+            u = Update(m, X, Y, train, groups(d), 11, arm == "head")
+>           u.fit(
+                arm,
+                train[:4],
+                paired(d, p) if arm != "head" else np.empty((0, 2), int),
+                (8,),
+                2,
+                d.codes == 7 * d.y,
+            )
+
+tests/test_p3.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/reasonforge/p3/learn.py:133: in fit
+    pair = pairs[rng.integers(len(pairs), size=32)] if hybrid else chosen
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy/random/_generator.pyx:682: in numpy.random._generator.Generator.integers
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+>   ???
+E   ValueError: high <= 0
+
+numpy/random/_bounded_integers.pyx:1334: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_p3.py::test_gradients - ValueError: high <= 0
+1 failed, 4 passed in 1.80s
