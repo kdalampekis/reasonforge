@@ -26,12 +26,29 @@ def mean(group, key):
     return np.mean([r[key] for r in group]) * 100
 
 
+d0 = [
+    r for r in rows if not r["clean"] and r["dataset"] == "D0" and r["method"] == "I3"
+]
+d1 = [
+    r for r in rows if not r["clean"] and r["dataset"] == "D1" and r["method"] == "I6"
+]
+clean_hits = sum(
+    r["method"] == "I0" and r["dataset"] == "D1" and r["clean"] and r["witnesses"] > 0
+    for r in rows
+)
+f2 = [
+    json.loads(p.read_text())
+    for p in sorted(Path("artifacts/f2_v1").glob("*/results.json"))
+]
+assert len(f2) == 5
+probe = [r["arms"][1] for r in f2 if len(r["arms"]) == 2]
+both = sum(all(p["status"] == "REFUTED" for p in a["pairs"]) for a in probe)
 lines = [
     "# ReasonForge • first development pilot",
     f"Frozen at `{manifest['commit']}`. [Protocol](../../docs/decisions/001-pilot.md) · [Run manifest](manifest.json) · [Full metrics and SHA-256 hashes](rows.jsonl) · [Discovery](discovery.md)",
     "## Findings",
-    "On D0, witness CE broke the selected reason on all five planted parents. Every one introduced at least one new failing development source. Consistency passed on two of three eligible planted D1 parents. Two additional planted D1 seeds lacked valid transplants. The estimates below condition on eligibility.",
-    "One clean D1 parent also yielded edited errors. A confirmed error on an edit need not indicate a planted shortcut. The experiment did not establish spontaneous learning of an isolated three-pixel rule.",
+    f"On planted D0, witness CE refuted {sum(r['status'] == 'REFUTED' for r in d0)}/{len(d0)} selected reasons. {sum(bool(r['new_failures']) for r in d0)} candidates introduced new failing development sources. Consistency passed on {sum(r['decision'] == 'ACCEPTED' for r in d1)}/{len(d1)} eligible planted D1 parents. {5 - len(d1)} additional D1 seeds lacked valid transplants. The estimates below condition on eligibility.",
+    f"Clean D1 parents yielding edited errors numbered {clean_hits}/5. A confirmed error on an edit need not indicate a planted shortcut. See [discovery](discovery.md) for the exact feature sets.",
     "## Paired comparisons",
     "I0 frozen, I1 continued training, I2 random feasible edits, I3 witness CE, I4 targeted flips, I5 gradient penalty, I6 logit consistency. Percentages are development accuracy. Each row compares only with its own parents. SD and 95% percentile intervals describe paired independent-shift differences in percentage points over seeds (10,000 draws with replacement, fixed split). Singletons have no uncertainty estimate. Small exploratory samples, no population or final-test inference.",
     "![Paired changes](changes.png)",
@@ -85,7 +102,7 @@ fig.savefig(out / "changes.png", dpi=160)
 
 discovery = [
     "# Extraction and diagnosis",
-    "R0 selected coordinates, R1 minimum (null if unresolved), R2 enumeration count and completeness. Comparator sufficiency P means proved, R means refuted. Oracle uses planted coordinates even for clean controls. Last columns count confirmed edits, invalid or unchanged attempts, prediction flips on random and targeted edits (C2).",
+    "R0 selected coordinates, R1 minimum (None if unresolved), R2 enumeration count and completeness. Comparator sufficiency P means proved, R means refuted. Oracle uses planted coordinates even for clean controls. Last columns count confirmed edits, invalid, duplicate or unchanged attempts, prediction flips on random and targeted edits (C2).",
     "|Run|R0|R1|R2|Occlusion / random / oracle|Mask hits|Edits|Failed|Random flips|Target flips|",
     "|---|---|---|---|---|---|---|---|---|---|",
 ]
@@ -150,7 +167,7 @@ for ax, key, title in zip(
     ax.set_xticks([])
     ax.set_yticks([])
 fig.suptitle(
-    f"{example['run']} · true label {w['truth']} on both edits · predictions {w['prediction']}"
+    f"{example['run']} · label {w['truth']} before and after · predictions {w['prediction']}"
 )
 fig.savefig(out / "edit.png", dpi=160)
 lines += [
@@ -160,7 +177,9 @@ lines += [
     "![Actual edited example](edit.png)",
     "Orange marks the fixed literals on the left and changed pixels on the other panels. [Witness lineage](examples.json) · [Artifact hashes](hashes.json). Local full traces are under `artifacts/pilot_v1/<run>/`. Per-arm JSON includes curves and replays. Prediction drift, group counts, precision, recall and newly failing source IDs are in rows.jsonl.",
     "## Redundant cues",
-    "The [F2 follow-up](../../docs/decisions/002-redundancy.md) refuted the selected reason in five of five repairs. Both codes still had paired dependence witnesses on all five checkpoints. Joint overlap went from 50/50 to 49/50 audit reasons. This shows persistence. It does not establish migration. [Seed results](../f2.log).",
+    f"The [F2 follow-up](../../docs/decisions/002-redundancy.md) refuted {sum(a['target']['status'] == 'REFUTED' for a in probe)}/{len(probe)} selected reasons. Both codes still had paired dependence witnesses on {both}/{len(probe)} repaired checkpoints. Joint overlap went from {sum(r['arms'][0]['overlap'][3] for r in f2)}/50 to {sum(a['overlap'][3] for a in probe)}/{10 * len(probe)} audit reasons. Overlap alone cannot establish migration. [Seed results](../f2.log).",
+    "## Constrained last-layer follow-up",
+    "See the [I12 protocol](../../docs/decisions/003-head.md), [solver results](../head.log) and [exact update vectors, constraints and query traces](../head). Head optimization uses a separate compute budget.",
     "## Next questions",
     "Does balancing witness labels reduce the new D0 failures? How much of the D1 effect survives multiple deletion orders and new source splits? Can a constrained head update retain all previously stable sources? Compare oracle and random masks for I5 before attributing its results to localization.",
     "## Seed results",

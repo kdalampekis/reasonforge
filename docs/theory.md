@@ -1,0 +1,11 @@
+# Evidence boundaries
+
+For a feasible row x and class c, fix coordinates S to x[S]. The violation set is every row matching S with label different from c. An empty set proves sufficiency over the represented domain. Otherwise a replayed row refutes sufficiency. An incompatible row raises an error. A timeout yields UNKNOWN. Constraint acceptance reverses polarity for forbidden sufficiency.
+
+R0 drops a literal only after proof, then rechecks all single deletions. R1 minimizes a hitting set of feature differences from replayed violations. Each constraint is necessary for every sufficient set. An optimal feasible hitting set with no violations therefore has minimum cardinality. None means unresolved. R2 orders difference supports by size and removes supersets, yielding minimal contrastive sets. Their smallest size is local Hamming robustness, undefined for constant functions. R2 tests subsets of the active features against all such sets. Its disjunction is complete only when the enumeration finishes.
+
+Inputs are unnormalized bits. Each affine parameter is rounded to the nearest multiple of 1/256 (nearest even ties). At layer k starting from one, the common denominator is 256^k. The integer numerator uses the previous numerator multiplied by integer weights plus integer bias times 256^(k−1). ReLU preserves the denominator. Absolute bounds precede int64 evaluation. A strict positive class-1 margin selects 1. Z3 uses unbounded integers for these operations. The solver evidence is replayable, without portable checked proof files.
+
+D0 is the 12-bit cube. D1 is a relation of 150 valid bar geometries and 64 border variants each. The full 64-bit D1 query is stronger. Even a valid countermodel there may be a malformed image. Only same-source repair edits that replay with an independently checked task label count as semantic witnesses. Direct dependence compares feasible equal-complement pairs. It is a functional property, with no general fairness interpretation.
+
+All-source finite verification uses model outputs only. Ground truth enters development metrics and training separately. A witness kept from an opposite class refutes semantic adequacy, while confirming the original model theorem. A new-model violation removes that theorem on the new checkpoint. Neither result establishes overall generalization.

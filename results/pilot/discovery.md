@@ -1,6 +1,6 @@
 # Extraction and diagnosis
 
-R0 selected coordinates, R1 minimum (null if unresolved), R2 enumeration count and completeness. Comparator sufficiency P means proved, R means refuted. Oracle uses planted coordinates even for clean controls. Last columns count confirmed edits, invalid or unchanged attempts, prediction flips on random and targeted edits (C2).
+R0 selected coordinates, R1 minimum (None if unresolved), R2 enumeration count and completeness. Comparator sufficiency P means proved, R means refuted. Oracle uses planted coordinates even for clean controls. Last columns count confirmed edits, invalid, duplicate or unchanged attempts, prediction flips on random and targeted edits (C2).
 
 |Run|R0|R1|R2|Occlusion / random / oracle|Mask hits|Edits|Failed|Random flips|Target flips|
 |---|---|---|---|---|---|---|---|---|---|

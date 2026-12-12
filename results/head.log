@@ -1,0 +1,5 @@
+D0_planted_11 INFEASIBLE_WITHIN_CAP None None None None
+D0_planted_23 OPTIMAL 104 False 0.8645 [114, 209, 210, 244]
+D0_planted_37 UNKNOWN None None None None
+D0_planted_53 INFEASIBLE_WITHIN_CAP None None None None
+D0_planted_71 OPTIMAL 681 False 0.688 [30, 55, 79, 91, 94, 127, 151, 255]

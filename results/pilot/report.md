@@ -4,9 +4,9 @@ Frozen at `df79542eab8ed25050268f8dc886c457eae8ce2a`. [Protocol](../../docs/deci
 
 ## Findings
 
-On D0, witness CE broke the selected reason on all five planted parents. Every one introduced at least one new failing development source. Consistency passed on two of three eligible planted D1 parents. Two additional planted D1 seeds lacked valid transplants. The estimates below condition on eligibility.
+On planted D0, witness CE refuted 5/5 selected reasons. 5 candidates introduced new failing development sources. Consistency passed on 2/3 eligible planted D1 parents. 2 additional D1 seeds lacked valid transplants. The estimates below condition on eligibility.
 
-One clean D1 parent also yielded edited errors. A confirmed error on an edit need not indicate a planted shortcut. The experiment did not establish spontaneous learning of an isolated three-pixel rule.
+Clean D1 parents yielding edited errors numbered 1/5. A confirmed error on an edit need not indicate a planted shortcut. See [discovery](discovery.md) for the exact feature sets.
 
 ## Paired comparisons
 
@@ -50,7 +50,11 @@ Orange marks the fixed literals on the left and changed pixels on the other pane
 
 ## Redundant cues
 
-The [F2 follow-up](../../docs/decisions/002-redundancy.md) refuted the selected reason in five of five repairs. Both codes still had paired dependence witnesses on all five checkpoints. Joint overlap went from 50/50 to 49/50 audit reasons. This shows persistence. It does not establish migration. [Seed results](../f2.log).
+The [F2 follow-up](../../docs/decisions/002-redundancy.md) refuted 5/5 selected reasons. Both codes still had paired dependence witnesses on 5/5 repaired checkpoints. Joint overlap went from 50/50 to 49/50 audit reasons. Overlap alone cannot establish migration. [Seed results](../f2.log).
+
+## Constrained last-layer follow-up
+
+See the [I12 protocol](../../docs/decisions/003-head.md), [solver results](../head.log) and [exact update vectors, constraints and query traces](../head). Head optimization uses a separate compute budget.
 
 ## Next questions
 
