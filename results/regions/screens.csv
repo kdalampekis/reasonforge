@@ -1,0 +1,11 @@
+errors,seed,task,vary
+43,11,fashion,59
+28,23,fashion,43
+29,37,fashion,43
+29,53,fashion,52
+44,71,fashion,65
+61,11,mnist,76
+63,23,mnist,73
+38,37,mnist,51
+44,53,mnist,64
+49,71,mnist,62

@@ -4,7 +4,9 @@ Formal explanations into better learning.
 
 [Measured pilot](results/pilot/report.md) · [Progress ledger](docs/progress.md) · [Original research program](docs/architecture.md) · [Pilot protocol](docs/decisions/001-pilot.md)
 
-ReasonForge trains classifiers, searches for sufficient reasons, constructs independently checked semantic counterexamples and compares repairs from a common parent. The current offline runner is a fixed policy. No language model supplies a result or accesses evaluation data.
+ReasonForge trains classifiers, searches for sufficient reasons, constructs independently checked semantic counterexamples and compares repairs from a common parent. The offline benchmark runs deterministic mock policies through typed mathematical tools. No language model supplies a result or accesses evaluation data.
+
+[Region and feasibility experiments](results/regions/report.md) · [Reproduction](docs/regions-reproduction.md) · [Roadmap status](docs/experiment_catalog.md)
 
 ## Local reproduction
 
