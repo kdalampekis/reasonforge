@@ -1,0 +1,5 @@
+11 {'query': '2a7e7c462b078ff33e78131108f582f87fdf817c262bbaa5388398b56080b340', 'stable': 8, 'ms': 30000, 'z3': '5.5.0', 'elapsed': 2.6421758751384914, 'status': 'PROVED'}
+23 {'query': 'c86ad636a89e648a0fb332616ed7f92e0d7792913caa1033230b35a2f4b02066', 'stable': 8, 'ms': 30000, 'z3': '5.5.0', 'elapsed': 1.4580773753114045, 'status': 'PROVED'}
+37 {'query': 'ae3b03caf78e52d18108ad231b668cdc440b655f341451dfac1f13fd7216be8d', 'stable': 13, 'ms': 30000, 'z3': '5.5.0', 'elapsed': 0.9267394999042153, 'status': 'PROVED'}
+53 {'query': '813224fb4ccbb94f5e426bc0960fe1907b2442a6ac5b3036a1d04cd0a388d1ff', 'stable': 7, 'ms': 30000, 'z3': '5.5.0', 'elapsed': 21.912858958821744, 'status': 'PROVED'}
+71 {'query': 'c16a5df417f7ddaff1675a52867739ba31313a02c7d42b670fca8f77edd53402', 'stable': 11, 'ms': 30000, 'z3': '5.5.0', 'elapsed': 0.6462712907232344, 'status': 'PROVED'}
