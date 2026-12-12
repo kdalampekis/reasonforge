@@ -1,0 +1,4 @@
+D0_planted_11 [('I0', 'PROVED', 0.5)]
+D0_clean_11 [('I0', 'PROVED', 0.5)]
+D1_planted_11 [('I0', 'PROVED', 0.505), ('I1', 'PROVED', 0.509), ('I2', 'PROVED', 0.509), ('I3', 'REFUTED', 0.5095), ('I4', 'PROVED', 0.51), ('I5', 'PROVED', 0.509), ('I6', 'REFUTED', 0.5115)]
+D1_clean_11 [('I0', 'PROVED', 0.4825), ('I1', 'PROVED', 0.486), ('I2', 'REFUTED', 0.498), ('I3', 'REFUTED', 0.5005), ('I4', 'PROVED', 0.4985), ('I5', 'PROVED', 0.486), ('I6', 'REFUTED', 0.497)]
