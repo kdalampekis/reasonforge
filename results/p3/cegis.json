@@ -1,0 +1,1167 @@
+[
+  {
+    "seed": 11,
+    "trace": [
+      {
+        "l1": 397,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "28": 1
+        },
+        "remaining": 151,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          397,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "0c34a3bd218b1b310528943b61121ee775ede19976072a95abb21ba9743aaa67"
+          ],
+          [
+            2047,
+            "sat",
+            "f3cee923ae2bfb623fde94da279b28deb462430a12d2c30cf757236c82ad3370"
+          ],
+          [
+            1023,
+            "sat",
+            "160806493411a9e9db117146eb90aaddc6a1c5f73422f4658e87017e1bdf0997"
+          ],
+          [
+            511,
+            "sat",
+            "20529b82964ecd78a39cb5ea3aad83ac7ccfed5ab5d9a8d33b77d0bbde69b9c1"
+          ],
+          [
+            255,
+            "unsat",
+            "43a0a4583fc0729bc69e22c36a1da4f2b315dac4ba583403dc389eb041a392f9"
+          ],
+          [
+            383,
+            "unsat",
+            "efb5395b3a08867ff310d1fb27f6a7cf3ad8ba55f8dfe7433cee84fe936e7470"
+          ],
+          [
+            447,
+            "sat",
+            "234837e06813dbcf95928071f66543012940cb403b38b7bab2323f5485808769"
+          ],
+          [
+            415,
+            "sat",
+            "5fadaa823f0321fe12ae5b125c779045028c6fddc9ef676e6c93a20f2c457358"
+          ],
+          [
+            399,
+            "sat",
+            "a5c65ba95046d6b3d475e7749452d07fec29a6890e3ead8fce51676d64fdd5f0"
+          ],
+          [
+            391,
+            "unsat",
+            "c72a770c1153c271877cb2610ced5815c92f9302628f6c005f1b59e630397f05"
+          ],
+          [
+            395,
+            "unsat",
+            "7144d582a137691f065e1c8e3bdc5b62ff3cc8c0ab98da35ef144361c8363c33"
+          ],
+          [
+            397,
+            "sat",
+            "fdacb651ee445d68db380fb6c1c7258b93148e060aa4a70de76a3c1e64b97084"
+          ],
+          [
+            396,
+            "unsat",
+            "21125cf22cee31255a73229da058c37cbb231d5fee0409053cee9adcd41cc91f"
+          ]
+        ]
+      },
+      {
+        "l1": 965,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "18": 0,
+          "21": 0,
+          "25": 0,
+          "26": 0,
+          "28": 1
+        },
+        "remaining": 126,
+        "status": "OPTIMAL",
+        "step": [
+          -1,
+          0,
+          0,
+          -486,
+          0,
+          377,
+          0,
+          0,
+          101
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "83b9b77c83ac20e5a458f2276f6822e2a065ec0dc5d9031cd9ac57e0b709a72f"
+          ],
+          [
+            547,
+            "unsat",
+            "9fe5379130434261db4c213aa50fef7d778536141fa55cd6c241349049e78cca"
+          ],
+          [
+            821,
+            "unsat",
+            "60c49290368d5c7a022b7e8503a7497b250ed6795783d62eae76ebedba2b7789"
+          ],
+          [
+            958,
+            "unsat",
+            "592d2f0f54797bfc0722b67b08a378a76a0c25e689ab8920c566b20cc4359a32"
+          ],
+          [
+            1026,
+            "sat",
+            "d6ae78fe7b1ab4a44b998a09e7c492afa677c675ed39fb92b28ccbd0221c0ed1"
+          ],
+          [
+            992,
+            "sat",
+            "b7646fdf066c708e43d51d6c277b7ece8faff7cc63d711dd1eeb9187de9abeaa"
+          ],
+          [
+            975,
+            "sat",
+            "6abb80ae89dd4b581a67a24f31eb2ece217dfd6f189494cba3541919b4e9c274"
+          ],
+          [
+            966,
+            "sat",
+            "bd9decfb3eb443be16876be035994264aac26dc63d0c497956b8a5bba07e7cc9"
+          ],
+          [
+            962,
+            "unsat",
+            "04da2b5e69897d93a998bd6906e8f01d8349d3822ffaed5cc98d8cc0e8a65dfc"
+          ],
+          [
+            964,
+            "unsat",
+            "48ed5aa41bf37ec573a0fb3a40e0d2ed4cbf16aaae3ba0633a1b6d7ccbebf5de"
+          ],
+          [
+            965,
+            "sat",
+            "ac4ede3faa5a9f0a6ec9709b448e7cd1ecebef9cdb29f6db7bbda2e7320cd1fe"
+          ]
+        ]
+      },
+      {
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "18": 0,
+          "21": 0,
+          "25": 0,
+          "26": 0,
+          "28": 1,
+          "37": 0,
+          "42": 0,
+          "49": 0,
+          "57": 0
+        },
+        "status": "INFEASIBLE_WITHIN_CAP",
+        "trace": [
+          [
+            4096,
+            "unsat",
+            "0e19ec745c31e909e1aca4e24ff3034d835d682afc68b0ba8f7ec6f4d2e64c8b"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "trace": [
+      {
+        "l1": 59,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "75": 1
+        },
+        "remaining": 16,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          58,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "01ba87fc120b64fdbe00cbc4eab7247cd179d523c117c8fa046c02e3f727d88c"
+          ],
+          [
+            1486,
+            "sat",
+            "0e1626e0df4f12fd3106f96690cfb78d8feaa45d738d41b9a8f376fe6648822f"
+          ],
+          [
+            717,
+            "sat",
+            "64af951f954724519082751b0bab78b5c0b95233ceb7b6e5fbe439fdba1529e9"
+          ],
+          [
+            96,
+            "sat",
+            "3c6ed825349b0f8a591b40e372b50976a5c1260a12678df75cd1587f0279bcd7"
+          ],
+          [
+            47,
+            "unsat",
+            "b8f359c9225eff1a0ce0a29df20245079716bb43528364731745e9cf8b656e96"
+          ],
+          [
+            71,
+            "sat",
+            "a15bf2ae1c3f27063528c3a4a09058afe8816d4f3defeec1b335793a96b02404"
+          ],
+          [
+            59,
+            "sat",
+            "e448fa06ac52f57cfedc323a1bc48a6c703a1275452dd7032774a84a8f6aa1b6"
+          ],
+          [
+            53,
+            "unsat",
+            "fa4daec3a7e389e994a8be4bd53e0cd22d9eab55d713f175292f39944b079461"
+          ],
+          [
+            56,
+            "unsat",
+            "e2660ffc55f1f33db27453e663a712920131c222c13beff329520d6be8bd1ffc"
+          ],
+          [
+            57,
+            "unsat",
+            "1b05753a4f4a0cf2a66e39fbc7dc2352b0e82c842d8a624146226cfc25c83227"
+          ],
+          [
+            58,
+            "unsat",
+            "e64932f94b2b9dc99ca32ce34cb53661132becbd9b19a79f398c71c79238bf1b"
+          ]
+        ]
+      },
+      {
+        "l1": 270,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "75": 1,
+          "140": 1,
+          "204": 1,
+          "221": 1,
+          "236": 1
+        },
+        "remaining": 29,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          270,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "c6d6f160279ee940ba230c2565021fcdfbf3801a827fba480781068ab814747a"
+          ],
+          [
+            1805,
+            "sat",
+            "e780b186cd51b75b979352b8503cc461227c5f3deb83430155792085e9aa473a"
+          ],
+          [
+            902,
+            "sat",
+            "244b3c443943449964d57a804f5c320fbde5607d7139c9d1bbbe4074dac1a0fe"
+          ],
+          [
+            450,
+            "sat",
+            "f2717e036db4b18608933553bff2b228788e38db8c938a61f70a644a5db8a6bb"
+          ],
+          [
+            224,
+            "unsat",
+            "58da696425a0ec5dbba59f24807e1836d97397b797e41b3689cbea55f25a8c93"
+          ],
+          [
+            337,
+            "sat",
+            "c4d3b83625b26f415a98d4b6efcce4457d12c59bf08fc6f7e95ded2256036c86"
+          ],
+          [
+            272,
+            "sat",
+            "7cf26704c8e06351d318dd5da1adb45d3ee28d7d50fedfb46bca3a068ce28b27"
+          ],
+          [
+            247,
+            "unsat",
+            "80ffa7810adb404df2db825dc564c3ec9a89472b780660ec95f474674e169f43"
+          ],
+          [
+            258,
+            "unsat",
+            "9e19ead81cb50b201ec572bb46d967a7a956675c0311101b06ead2210c4a4d21"
+          ],
+          [
+            264,
+            "unsat",
+            "34f7b47217898b7dfdd594b3e5c2c0acb9a4397262096db66c286e2352d94792"
+          ],
+          [
+            267,
+            "unsat",
+            "45e9480675011b56450b24326eb19b0ce3c493f1e4302738b245d402f71e431e"
+          ],
+          [
+            268,
+            "unsat",
+            "7cc228482a9b89711d2990320f1823fff017cb8f5f4aaa7f9aa8b9b57f8b245d"
+          ],
+          [
+            269,
+            "unsat",
+            "f493ac767c060676765e495f745a33f89b57df9d1e30f55208cb6e727adf3bf0"
+          ]
+        ]
+      },
+      {
+        "detail": "canceled",
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "75": 1,
+          "117": 0,
+          "140": 1,
+          "181": 0,
+          "204": 1,
+          "221": 1,
+          "236": 1,
+          "245": 0,
+          "497": 0
+        },
+        "status": "UNKNOWN",
+        "trace": [
+          [
+            4096,
+            "sat",
+            "fd92488ad289acdbdf850b6c83b7d1d74f8fa913049c802c23fd71a0547de356"
+          ],
+          [
+            676,
+            "unsat",
+            "fea12a3f414dcca2f04d491946f77e10d1d89f9271a79c062632e7862960cb58"
+          ],
+          [
+            1014,
+            "unsat",
+            "17ebbc33b47b654d25d244bd6d14ab48da89db1bb9293c1527a3929131fa53d1"
+          ],
+          [
+            1183,
+            "sat",
+            "8cc6d5069ce409c0566774496f2b91bb53757997ddbcf868fe00a260e4587027"
+          ],
+          [
+            1070,
+            "sat",
+            "cd25833759b2357ba1f969ebcd04c9da86ca9ac2d300b6d890fc60a57b5901d4"
+          ],
+          [
+            1041,
+            "unsat",
+            "0c23bf14cb1b6eb56ce2f1337ef1f6582066d9284abbe5c5ec060163a257d9cb"
+          ],
+          [
+            1055,
+            "sat",
+            "8955e0ee63fc8ffc12bdc074dcf42fcde24c294fdedff68280a3bc7f80e8cca9"
+          ],
+          [
+            1048,
+            "unsat",
+            "0fecc70f014c3baeacff8141b00b23182df32de3960a4364eeec73b2c69de411"
+          ],
+          [
+            1051,
+            "unsat",
+            "817ed6def3f4854e4f9ed67ac2d78b65fc833656a674788aa32511db66439959"
+          ],
+          [
+            1053,
+            "unknown",
+            "5ed5ae9dbdb3518570a674a51486a2c279ec294ccf920f990e5e8e9da16474c6"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "trace": [
+      {
+        "l1": 427,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "83": 1
+        },
+        "remaining": 24,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          0,
+          0,
+          427,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "3f55da626527b4a2c3bc3456d10e305a9d4857ad6eeff512b7c9e4272f6e0e8e"
+          ],
+          [
+            222,
+            "unsat",
+            "50be12b78bf85e2f25b322f793669c1c1eba56d58c202e9763e9f7489f0f35b5"
+          ],
+          [
+            334,
+            "unsat",
+            "34f6accb3b3c5ce5e04f1d214cfee96f7b15892f41eb422484aa289d2d21863a"
+          ],
+          [
+            390,
+            "unsat",
+            "a426f6640ae456ebe4ad6ef35ebe4e4ac678e26edcf193724b1d2bad9ef91263"
+          ],
+          [
+            418,
+            "unsat",
+            "4caf796ceb9c48098f48261165cb56962b44f472b12382d27d38b65e16c14763"
+          ],
+          [
+            432,
+            "sat",
+            "553d6677e1406fd23468739fe53fecda0d74493041453c5e619c6d46e2aadb17"
+          ],
+          [
+            422,
+            "unsat",
+            "062ee7ba3a692f12d177cc0b441ffff54653bfc008d627c9853c40bc5eb66f9a"
+          ],
+          [
+            424,
+            "unsat",
+            "4c4b9cb17f43c58b3b4b85439c4cf34b2d6d964af96dc76b185caa90714f3d18"
+          ],
+          [
+            425,
+            "unsat",
+            "feb366984e3a10c540bca7bc526b07d2621e203719cdcb3fda3bccd0ca1eff5c"
+          ],
+          [
+            426,
+            "unsat",
+            "98be4f2a23d64f14a9bfc11541ab7f634b93a79b1bab5d1d19c620fa6d9e6354"
+          ]
+        ]
+      },
+      {
+        "l1": 1431,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "83": 1,
+          "856": 0,
+          "1545": 0,
+          "1908": 0,
+          "1960": 0
+        },
+        "remaining": 22,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          0,
+          0,
+          -348,
+          1,
+          -1,
+          1081,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "f20b0f08582a0375d8a7b5212e2849db96549b89cdd20024debe10192e7c1b56"
+          ],
+          [
+            1007,
+            "unsat",
+            "3cf3ef90abcede9817f06d4b98fa5b4dbf7a54773a2b506844a94936d48830a9"
+          ],
+          [
+            1511,
+            "sat",
+            "023f79b8506acd31aec604b1903b5eb79b189a5db588159267afe5d3155a2a86"
+          ],
+          [
+            1259,
+            "unsat",
+            "31328cba01a8c37eeda9d002b58feaa22f6bbef97b6391220f8f7d3229a0232a"
+          ],
+          [
+            1385,
+            "unsat",
+            "ef3607771dc77a5252867480fbd2519f7995962a10ea1d4154084bb60f4d3d4d"
+          ],
+          [
+            1448,
+            "sat",
+            "17ad9f23769fff38b992b9b286e33cb8d9cfd3b23752b361a3acadf273e2da98"
+          ],
+          [
+            1416,
+            "unsat",
+            "21ff0916c6d18dd19cd103aad6070c8d9dfccfbc3a523d53195196ce28c982db"
+          ],
+          [
+            1432,
+            "sat",
+            "166feccab6cfedee86ddef6f283d58a354b8127e894ea1c0b72f00a504313c6f"
+          ],
+          [
+            1424,
+            "unsat",
+            "ad9098029617a7651331aaeb16b0fd16a743998a4a862819af7113a3c7ddc01a"
+          ],
+          [
+            1428,
+            "unsat",
+            "a91a9b704dba063334e3f1b4ea203d5fcdb9c0c189f71da360608845ae2123e7"
+          ],
+          [
+            1430,
+            "unsat",
+            "b3edfe2c297937cfdf4e714a62799d5cbf7e808b07a6a8e06475ea74f038c948"
+          ],
+          [
+            1431,
+            "sat",
+            "9887afca52639edcfa488f864e715ba3fe5a22d9cdc7dead768b3f537fd96828"
+          ]
+        ]
+      },
+      {
+        "l1": 1544,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "83": 1,
+          "122": 0,
+          "856": 0,
+          "1114": 0,
+          "1545": 0,
+          "1908": 0,
+          "1960": 0,
+          "1961": 0,
+          "1976": 0
+        },
+        "remaining": 16,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          0,
+          3,
+          0,
+          -391,
+          0,
+          0,
+          945,
+          205
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "57aebfdd96c38eaa9126353700d8fd9d5d288f8a9f28f453997bdc8bfe823afc"
+          ],
+          [
+            2047,
+            "sat",
+            "ac6c7c6421c0ab797ea4e2355115204165baad9f4ab8acf937d5fbcc461e5241"
+          ],
+          [
+            1023,
+            "unsat",
+            "7b15cbdcc96ee278d5bf6a9b13f16017ca1e916a84161b7a406fa9b42f99996d"
+          ],
+          [
+            1535,
+            "unsat",
+            "36637a308db63962acde2a92b1a8a869de5cdbec50c7ef62177ddbac35a00d09"
+          ],
+          [
+            1791,
+            "sat",
+            "226874d5ec06dd39b5e1d11ad318b0cc13f1757e6c8a83da558967049f55e68c"
+          ],
+          [
+            1660,
+            "sat",
+            "c81843a2ee8b67bb532f3efac8982ce0ea5aef21de94f55e1d29ba5296a0a1c6"
+          ],
+          [
+            1597,
+            "sat",
+            "35b72eea69f310a8d4063275e287c8511a416fc9211c65610e24e88960651251"
+          ],
+          [
+            1564,
+            "sat",
+            "6a3b4a11e6b6003aa9c8fc1860439ea3cedb75632f1e0f0e4553d8eead8e7d0d"
+          ],
+          [
+            1549,
+            "sat",
+            "a7180428f9c70a762dbe25e9546141e7e50a50f9340166db9ed25ac872f8a900"
+          ],
+          [
+            1542,
+            "unsat",
+            "0f9ebe02ee43cd52953a825552131ace2a6b540ad09016071258bfad1cdea362"
+          ],
+          [
+            1545,
+            "sat",
+            "31cf7e90a8a2ac65a4107ecafab96fb015ca4597e2d345c3382e7eb2fee7cbdd"
+          ],
+          [
+            1543,
+            "unsat",
+            "298bf0a6931877a558efd84846a2c2294675d395d792ebcc2b6495f6579f3293"
+          ],
+          [
+            1544,
+            "sat",
+            "42d36123d57d04e6454fd76c0b2a844d1370c3f896dfc3e5480d5639626f4374"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 53,
+    "trace": [
+      {
+        "l1": 1011,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "71": 1
+        },
+        "remaining": 18,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          1011,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "98644dd992501cb94a3a24e8aee0c0fd9b944496690f4f51338f1e18e5a15203"
+          ],
+          [
+            1695,
+            "sat",
+            "81810de24cfbdb050d280b60ba64e9a2029ec578462146304d71f071613db384"
+          ],
+          [
+            575,
+            "unsat",
+            "6d2460c154681eb28c72f4bc6f5a5c499971636dd5a792672e5a9629956ef72f"
+          ],
+          [
+            863,
+            "unsat",
+            "18ed54d428c4f5d459f5d5019c315ffb4dd4e22795436cf537db180739338ee4"
+          ],
+          [
+            1007,
+            "unsat",
+            "77e54c8f27ae2bc813e59775cab2ad6d8e460579a62d6b3b09a9ad5c3fc9ec4e"
+          ],
+          [
+            1079,
+            "sat",
+            "a98443b2283dc77ecf74c77add0b9f8f50b07ab8ad96e497a050b7d4f9c1f39e"
+          ],
+          [
+            1034,
+            "sat",
+            "6676b10db2f0c3c313933118f5a7531636daa2388bca107d278076e94b35f5b7"
+          ],
+          [
+            1019,
+            "sat",
+            "f698abf98a0f6705de1c90f43ba82250f5d0294aa463b13141b2a6fc8fcd9a73"
+          ],
+          [
+            1011,
+            "sat",
+            "50fb6079921eaa406cf10d17d1cdca49c1474d896e3795dc3673cb30b496ded3"
+          ],
+          [
+            1009,
+            "unsat",
+            "176b54c48e78f997ba90188959278647ee55b4145140c8324fb56981cac75c59"
+          ],
+          [
+            1010,
+            "unsat",
+            "5c1b3fa5dc84979c86cf2796fb54e0838f9257f7e01fa1bdb7da54d878c531d2"
+          ]
+        ]
+      },
+      {
+        "l1": 2962,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "71": 1,
+          "103": 1,
+          "1814": 0,
+          "1830": 0,
+          "1846": 0
+        },
+        "remaining": 134,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          1007,
+          0,
+          0,
+          0,
+          960,
+          0,
+          0,
+          -995
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "68c6e3dfee1826349e32691aca75c936f23bf9a7582e3e6c1c5ba599d0559dea"
+          ],
+          [
+            1693,
+            "unsat",
+            "7e272a2ca44f47526b3c9d8c48673185d5156b7ce9365d54854868a2fbb0d9ad"
+          ],
+          [
+            2540,
+            "unsat",
+            "012089a280cc738a229066d8f1aff2bff4e8852c3c64a8a856a7adb99422aef6"
+          ],
+          [
+            2964,
+            "sat",
+            "aadcb310de63e80da15c75ec93e45b17f27cac26c43b657e72c615f0530d5b5a"
+          ],
+          [
+            2752,
+            "unsat",
+            "93d87ae2d6a14551c4bf74b577bb041ed26e2cfe4106a48f569c0db9afbad31a"
+          ],
+          [
+            2858,
+            "unsat",
+            "3f1413006a7368458b86f97d55fdadb5a410004e68289a35568ea8d6908e3564"
+          ],
+          [
+            2911,
+            "unsat",
+            "2037b7e9d852214d14c31f02cfe9cd9e2e2b5004201abb3ea47c9ceac88e38a2"
+          ],
+          [
+            2937,
+            "unsat",
+            "2a397a8cbdf4936155f28efacd5cdd78d5720d50bc6497c05d25da3726d5a693"
+          ],
+          [
+            2950,
+            "unsat",
+            "e420630e8311df0dbcf53cb39879748c03d31d219ebdc521b0d21732d488ebbf"
+          ],
+          [
+            2957,
+            "unsat",
+            "7a3d4de058d2b53311ec57f268700a646bb938c5b208f774ab280bd0d71cb8c9"
+          ],
+          [
+            2960,
+            "unsat",
+            "1d795a05926f4a417d1946dbda6043af3b52870e16c3ce179f58910824279f26"
+          ],
+          [
+            2962,
+            "sat",
+            "f88739e0d26c43f3920ae79a4e28480651c28f091d934d59d10d13938a4d9d54"
+          ],
+          [
+            2961,
+            "unsat",
+            "59a7690b139bd54b569e94375ab1b7099e0910be6f0e19eb068f816fb75efaee"
+          ]
+        ]
+      },
+      {
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "71": 1,
+          "103": 1,
+          "155": 1,
+          "203": 1,
+          "955": 1,
+          "1180": 1,
+          "1814": 0,
+          "1830": 0,
+          "1846": 0
+        },
+        "status": "INFEASIBLE_WITHIN_CAP",
+        "trace": [
+          [
+            4096,
+            "unsat",
+            "629baa6599464724253301cde101eaad68608098921fd03dd9447ef4098374cd"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 71,
+    "trace": [
+      {
+        "l1": 124,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "71": 1
+        },
+        "remaining": 29,
+        "status": "OPTIMAL",
+        "step": [
+          0,
+          124,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "5feefa365a7a36aa09b98b8ee7274f61c6b66070f4c93ced17dd75ca7c06cff0"
+          ],
+          [
+            1978,
+            "sat",
+            "39b28f423d45f9b82f1c4f1c29de7e3fc3c32d3836f2717e9feb73118760c36d"
+          ],
+          [
+            980,
+            "sat",
+            "bfd59c9510b6eb78731574c9626d91424a431cbac821b621e77b409c576fdc90"
+          ],
+          [
+            482,
+            "sat",
+            "1ab50c396da18ee6f7617feec4cf4354f9cf5a271227ee781f6860579f2ecb26"
+          ],
+          [
+            240,
+            "sat",
+            "8e8a83625a89507f4e3aff8167e98c53336ff597dc1b153fb31c9be405dffb14"
+          ],
+          [
+            119,
+            "unsat",
+            "6eebe47160debb43f282d991ea84a01ed70f3ce70b4b0f08676afa60c21f35c0"
+          ],
+          [
+            179,
+            "sat",
+            "ed7b8698bef297f83847ae1e791113b3c4183ba7a368434125e0da400809aa01"
+          ],
+          [
+            138,
+            "sat",
+            "a84112e7c462275da50256c81a4440d2c03f15a0a19346f0dd99e611b1396e99"
+          ],
+          [
+            124,
+            "sat",
+            "37f81745cca80f541d67ac278f0b80fd443f5dea72d9294127fed9ba23896407"
+          ],
+          [
+            121,
+            "unsat",
+            "6bda02a3cc7b369a9d65274ba70a67e92f8fa4dac54fbfe44b748b8f6648c48e"
+          ],
+          [
+            122,
+            "unsat",
+            "32cf7d189af162054244111004a0ffbbc06a6c4fec4c14fe2c61232472f7ffae"
+          ],
+          [
+            123,
+            "unsat",
+            "acc8d804953f6144d31c2a9be3bd276b7820de51ad1f393269990a62eb8573aa"
+          ]
+        ]
+      },
+      {
+        "l1": 1704,
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "71": 1,
+          "83": 1,
+          "629": 0,
+          "790": 0,
+          "822": 0
+        },
+        "remaining": 238,
+        "status": "OPTIMAL",
+        "step": [
+          -882,
+          429,
+          0,
+          0,
+          0,
+          -33,
+          -359,
+          -1,
+          0
+        ],
+        "trace": [
+          [
+            4096,
+            "sat",
+            "5f51d791dbee46f1565d008bd0c76e98bfa79c3b21b1f9ffd9e1e63a940cf39b"
+          ],
+          [
+            1253,
+            "unsat",
+            "b0cee87cb2622e2af063bdcede271b66a80d7ed9fc813e10969671c0787e0df3"
+          ],
+          [
+            1880,
+            "sat",
+            "47168bc24e9a685b41ca76b5aeda5ea8cbfe28f7c51522a805e1532b5b784f2a"
+          ],
+          [
+            1566,
+            "unsat",
+            "6f6cd613260fd3b60e1d6ad43318b06ca31cbf41e98d0124714f2fb30ed7ca6a"
+          ],
+          [
+            1723,
+            "sat",
+            "61efb2d66b6db09d96eeb001ce3b57d0be08f9ceb7dbbba5fdd5c17d1dc4ad2a"
+          ],
+          [
+            1644,
+            "unsat",
+            "f95da56c1eacebcc9c56096bc9c32fe047cf739a13080a916098379ca73aaff4"
+          ],
+          [
+            1683,
+            "unsat",
+            "5d1b1db82dfd8731d681ba67f209fe225e9eb3fab832601357decae395c47384"
+          ],
+          [
+            1703,
+            "unsat",
+            "6110fbb8553d28bf5c39a0bc3efbe4cb968b0d16222cb17769c8707847a68ec1"
+          ],
+          [
+            1713,
+            "sat",
+            "30d0d5a05394d581d02b385fd2fa012a201e04818ed954aab7e0a5860e793b81"
+          ],
+          [
+            1707,
+            "sat",
+            "8e59ea77200d69c2bcb1891ea55c13226b93e8e54d7174d62a44b3c897e17424"
+          ],
+          [
+            1705,
+            "sat",
+            "ec93ccf6c02b4a6d9bf220a19ca371921392cf10112c2b79b5b4288899bce6f8"
+          ],
+          [
+            1704,
+            "sat",
+            "47b9b98e64e51371dce15166cfbf94512156cdd106e597738c2ef24863cccc34"
+          ]
+        ]
+      },
+      {
+        "detail": "canceled",
+        "labels": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "6": 0,
+          "16": 0,
+          "21": 0,
+          "32": 0,
+          "37": 0,
+          "71": 1,
+          "83": 1,
+          "629": 0,
+          "790": 0,
+          "822": 0
+        },
+        "status": "UNKNOWN",
+        "trace": [
+          [
+            4096,
+            "sat",
+            "eede5f5f6883d1014f39b50e81b36e31d7a3dbbb469e6f906d9fdedc46cb7f26"
+          ],
+          [
+            2047,
+            "sat",
+            "947a2c38846c4b8072466a18448aadfd7b084f4aa1cb1bb49eda95c3bd2ded80"
+          ],
+          [
+            1022,
+            "unsat",
+            "afb6d278e8fc406dd6c8df1b1da12ae8da6156958782ea42457b279e5734da71"
+          ],
+          [
+            1534,
+            "unsat",
+            "5fc7440943fac1d783d572228914532f3903f22265426ab23e1a5490d9f14b56"
+          ],
+          [
+            1790,
+            "sat",
+            "8e1c4b849a69e6128e097962da90b40fbdeb8703315ef4b32889604c13d5ed25"
+          ],
+          [
+            1662,
+            "unsat",
+            "028ae109af89d16453e7847f7f589c76669cd2537fdb77b30779e3ba5fadf168"
+          ],
+          [
+            1726,
+            "unsat",
+            "51cae8da70d28ec673d991752d0034cacedf6ad5790ef913fb070956d9f82c38"
+          ],
+          [
+            1758,
+            "unknown",
+            "eadbda080aa6aa1159da55ebb145f6258dac6b86d6d16e73bfbf3325ce102c61"
+          ]
+        ]
+      }
+    ]
+  }
+]

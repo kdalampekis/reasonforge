@@ -16,4 +16,4 @@ ignore_missing_imports=true
 check_untyped_defs=true
 
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = [".","scripts"]

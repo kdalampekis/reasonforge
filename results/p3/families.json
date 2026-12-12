@@ -1,0 +1,1364 @@
+[
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "mlp",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.7508690614136733
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.8537414965986394
+        ],
+        [
+          1,
+          true,
+          118,
+          1.0
+        ]
+      ],
+      "iid": 0.998,
+      "independent": 0.828,
+      "macro_f1": 0.8276813828769394,
+      "new_failures": [],
+      "precision": [
+        0.8588621444201313,
+        0.8020257826887661
+      ],
+      "recall": [
+        0.785,
+        0.871
+      ],
+      "reverse": 0.371,
+      "worst": 0.7508690614136733
+    },
+    "real": {
+      "detail": "timeout",
+      "ms": 2000,
+      "query": "9f370ebcea162759f5560cd599bd5b11f834f9cc07055298cbdbccfe939e336d",
+      "seconds": 2.006521792151034,
+      "status": "UNKNOWN",
+      "version": "5.5.0"
+    },
+    "reason": [
+      0,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sample": 54,
+    "seconds": 0.009720583446323872,
+    "seed": 11,
+    "table": "7d30b8cf7ed264d317a063f57774e22d5f34506afc073b3b94979eed659cc61c",
+    "grid": {
+      "status": "UNKNOWN",
+      "budget": 65536
+    }
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "linear",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.46697566628041715
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.4909297052154195
+        ],
+        [
+          1,
+          true,
+          118,
+          1.0
+        ]
+      ],
+      "iid": 0.995,
+      "independent": 0.5455,
+      "macro_f1": 0.5454862509590914,
+      "new_failures": [],
+      "precision": [
+        0.5460060667340748,
+        0.5450049455984174
+      ],
+      "recall": [
+        0.54,
+        0.551
+      ],
+      "reverse": 0.0,
+      "worst": 0.46697566628041715
+    },
+    "real": {
+      "ms": 2000,
+      "query": "dc8961a3fbdc0b1f1ba7df20090858575da9bf092ebe2e13b9699e4a90216b9d",
+      "seconds": 0.0007517077028751373,
+      "status": "PROVED",
+      "version": "5.5.0"
+    },
+    "reason": [
+      8,
+      9,
+      10
+    ],
+    "sample": 54,
+    "seconds": 0.21170979226008058,
+    "seed": 11,
+    "table": "0931f341f6d93b1aea8e9a678e63bad2dd0ce6acbd5e48b3fc369e9b057e6933"
+  },
+  {
+    "dependence": {
+      "pair": [
+        8,
+        264
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "tree",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.5365005793742758
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.4614512471655329
+        ],
+        [
+          1,
+          true,
+          118,
+          1.0
+        ]
+      ],
+      "iid": 0.998,
+      "independent": 0.5625,
+      "macro_f1": 0.5618838992332968,
+      "new_failures": [],
+      "precision": [
+        0.5581395348837209,
+        0.5675675675675675
+      ],
+      "recall": [
+        0.6,
+        0.525
+      ],
+      "reverse": 0.0,
+      "worst": 0.4614512471655329
+    },
+    "reason": [
+      8,
+      10
+    ],
+    "sample": 54,
+    "seconds": 0.0070184580981731415,
+    "seed": 11,
+    "table": "3fb7cf40954e1afea95d8e8cf6807454e863fb48f48b777a3f782cbe2e5e39ea"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "forest",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.7473928157589803
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.7709750566893424
+        ],
+        [
+          1,
+          true,
+          118,
+          1.0
+        ]
+      ],
+      "iid": 0.999,
+      "independent": 0.79,
+      "macro_f1": 0.789986559139785,
+      "new_failures": [],
+      "precision": [
+        0.7947154471544715,
+        0.7854330708661418
+      ],
+      "recall": [
+        0.782,
+        0.798
+      ],
+      "reverse": 0.164,
+      "worst": 0.7473928157589803
+    },
+    "reason": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sample": 54,
+    "seconds": 0.023451833985745907,
+    "seed": 11,
+    "table": "e03452abe60392e5a2307847aaaf833bc31f76ee1c177fcea81228e99267920d"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "mlp",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.8809523809523809
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.8648648648648649
+        ],
+        [
+          1,
+          true,
+          112,
+          1.0
+        ]
+      ],
+      "iid": 0.999,
+      "independent": 0.8875,
+      "macro_f1": 0.8874936715190229,
+      "new_failures": [],
+      "precision": [
+        0.8817733990147784,
+        0.8934010152284264
+      ],
+      "recall": [
+        0.895,
+        0.88
+      ],
+      "reverse": 0.464,
+      "worst": 0.8648648648648649
+    },
+    "real": {
+      "detail": "timeout",
+      "ms": 2000,
+      "query": "15b0dffddcb6fe443da82bd112201e54abd064ccb6898a322b26848e5c9b63f1",
+      "seconds": 2.0027526658959687,
+      "status": "UNKNOWN",
+      "version": "5.5.0"
+    },
+    "reason": [
+      2,
+      6,
+      8,
+      9,
+      10
+    ],
+    "sample": 98,
+    "seconds": 0.004942708183079958,
+    "seed": 23,
+    "table": "ec3f26fd9dd300a3043b67e44766adfad5ffad9b6ff9c39b3709676c507657cb",
+    "grid": {
+      "status": "UNKNOWN",
+      "budget": 65536
+    }
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "linear",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.47845804988662133
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.5472972972972973
+        ],
+        [
+          1,
+          true,
+          112,
+          1.0
+        ]
+      ],
+      "iid": 0.991,
+      "independent": 0.569,
+      "macro_f1": 0.5686372239053044,
+      "new_failures": [],
+      "precision": [
+        0.5732484076433121,
+        0.5652173913043478
+      ],
+      "recall": [
+        0.54,
+        0.598
+      ],
+      "reverse": 0.0,
+      "worst": 0.47845804988662133
+    },
+    "real": {
+      "ms": 2000,
+      "query": "83a5b1a9f6d28f6951dc01d81c0a6795d3aacb61e449543df04e584a7c89c9aa",
+      "seconds": 0.0005440833047032356,
+      "status": "PROVED",
+      "version": "5.5.0"
+    },
+    "reason": [
+      8,
+      9,
+      10
+    ],
+    "sample": 98,
+    "seconds": 0.1797064170241356,
+    "seed": 23,
+    "table": "0c41912ddbef0dad1817d5207f6ed0cb1efc62687bc19497a77d8c25aaf87d13"
+  },
+  {
+    "dependence": {
+      "pair": [
+        2,
+        1026
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "tree",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.7494331065759637
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.17905405405405406
+        ],
+        [
+          1,
+          true,
+          112,
+          1.0
+        ]
+      ],
+      "iid": 0.995,
+      "independent": 0.525,
+      "macro_f1": 0.492241449346007,
+      "new_failures": [],
+      "precision": [
+        0.51657824933687,
+        0.5508130081300813
+      ],
+      "recall": [
+        0.779,
+        0.271
+      ],
+      "reverse": 0.0,
+      "worst": 0.17905405405405406
+    },
+    "reason": [
+      10
+    ],
+    "sample": 98,
+    "seconds": 0.004786041099578142,
+    "seed": 23,
+    "table": "08398328792f170431983b30371d595ee3d5f480884ff8266e80292ca9ea1ae7"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "forest",
+    "label": 0,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.8321995464852607
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.42905405405405406
+        ],
+        [
+          1,
+          true,
+          112,
+          1.0
+        ]
+      ],
+      "iid": 0.996,
+      "independent": 0.6725,
+      "macro_f1": 0.6615965564478901,
+      "new_failures": [],
+      "precision": [
+        0.6269315673289183,
+        0.7691107644305772
+      ],
+      "recall": [
+        0.852,
+        0.493
+      ],
+      "reverse": 0.1605,
+      "worst": 0.42905405405405406
+    },
+    "reason": [
+      3,
+      8,
+      9,
+      10
+    ],
+    "sample": 98,
+    "seconds": 0.023902375251054764,
+    "seed": 23,
+    "table": "b4205a9ab0be1726eda7f5bfd5ae7ebada8219e3a623b554daf1f0d2a5981166"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "mlp",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.7754868270332188
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.8901869158878505
+        ],
+        [
+          1,
+          true,
+          144,
+          1.0
+        ]
+      ],
+      "iid": 0.999,
+      "independent": 0.855,
+      "macro_f1": 0.8546218714877396,
+      "new_failures": [],
+      "precision": [
+        0.8953229398663697,
+        0.822141560798548
+      ],
+      "recall": [
+        0.804,
+        0.906
+      ],
+      "reverse": 0.3815,
+      "worst": 0.7754868270332188
+    },
+    "real": {
+      "detail": "timeout",
+      "ms": 2000,
+      "query": "ab187c92f0368a5474384c2b46f8d3face721b957be6a163417e15ea0beb74c4",
+      "seconds": 2.006629124749452,
+      "status": "UNKNOWN",
+      "version": "5.5.0"
+    },
+    "reason": [
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sample": 3935,
+    "seconds": 0.005261166952550411,
+    "seed": 37,
+    "table": "97077da7b1b7f04c94cbbe8d7f2fa2fa8cf0849fac23642ef0ad43865009b758",
+    "grid": {
+      "status": "UNKNOWN",
+      "budget": 65536
+    }
+  },
+  {
+    "dependence": {
+      "pair": [
+        2,
+        258
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "linear",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.45017182130584193
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.5689252336448598
+        ],
+        [
+          1,
+          true,
+          144,
+          1.0
+        ]
+      ],
+      "iid": 0.996,
+      "independent": 0.5755,
+      "macro_f1": 0.5741883938000025,
+      "new_failures": [],
+      "precision": [
+        0.5849268841394826,
+        0.5679567956795679
+      ],
+      "recall": [
+        0.52,
+        0.631
+      ],
+      "reverse": 0.0,
+      "worst": 0.45017182130584193
+    },
+    "real": {
+      "ms": 2000,
+      "query": "04e4c101e995bc070af5b2481a2da86a12d0acd1557f814fa9517ca3fd0d4c91",
+      "seconds": 0.00048724981024861336,
+      "status": "PROVED",
+      "version": "5.5.0"
+    },
+    "reason": [
+      8,
+      9,
+      10
+    ],
+    "sample": 3935,
+    "seconds": 0.18485158309340477,
+    "seed": 37,
+    "table": "9a15abffb20dcf0307c32d291a82a05ed75f547e2c5ab857bca0e926a84351cf"
+  },
+  {
+    "dependence": {
+      "pair": [
+        2,
+        258
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "tree",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.3928980526918671
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.7792056074766355
+        ],
+        [
+          1,
+          true,
+          144,
+          1.0
+        ]
+      ],
+      "iid": 0.997,
+      "independent": 0.6405,
+      "macro_f1": 0.6297363429228531,
+      "new_failures": [],
+      "precision": [
+        0.7132018209408194,
+        0.604772557792692
+      ],
+      "recall": [
+        0.47,
+        0.811
+      ],
+      "reverse": 0.2635,
+      "worst": 0.3928980526918671
+    },
+    "reason": [
+      8,
+      10
+    ],
+    "sample": 3935,
+    "seconds": 0.004905291832983494,
+    "seed": 37,
+    "table": "041bc7351f36008aabef2e4b847bc072aac12e39701a54ccdf6656eea90ff8af"
+  },
+  {
+    "dependence": {
+      "pair": [
+        2,
+        258
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "forest",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.6483390607101948
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.5969626168224299
+        ],
+        [
+          1,
+          true,
+          144,
+          1.0
+        ]
+      ],
+      "iid": 0.996,
+      "independent": 0.674,
+      "macro_f1": 0.6738822715000115,
+      "new_failures": [],
+      "precision": [
+        0.6676300578034682,
+        0.6808731808731808
+      ],
+      "recall": [
+        0.693,
+        0.655
+      ],
+      "reverse": 0.064,
+      "worst": 0.5969626168224299
+    },
+    "reason": [
+      3,
+      8,
+      9,
+      10
+    ],
+    "sample": 3935,
+    "seconds": 0.02449700003489852,
+    "seed": 37,
+    "table": "848d25384f918d0932b050dad7332b7f25f7950a9d9824ac09185c900cd4c243"
+  },
+  {
+    "dependence": {
+      "pair": [
+        7,
+        263
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "mlp",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.7921787709497207
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.7472035794183445
+        ],
+        [
+          1,
+          true,
+          106,
+          1.0
+        ]
+      ],
+      "iid": 1.0,
+      "independent": 0.794,
+      "macro_f1": 0.7939175670268108,
+      "new_failures": [],
+      "precision": [
+        0.7826923076923077,
+        0.80625
+      ],
+      "recall": [
+        0.814,
+        0.774
+      ],
+      "reverse": 0.278,
+      "worst": 0.7472035794183445
+    },
+    "real": {
+      "detail": "timeout",
+      "ms": 2000,
+      "query": "a3d403d04a3adeb566a4b88aa7561c77a74e39f47b85ba22a7eb02c4e9e54e1f",
+      "seconds": 2.0017517912201583,
+      "status": "UNKNOWN",
+      "version": "5.5.0"
+    },
+    "reason": [
+      1,
+      2,
+      8,
+      9,
+      10
+    ],
+    "sample": 3943,
+    "seconds": 0.00536029227077961,
+    "seed": 53,
+    "table": "82de93cd6e38e9b5d43f3ed32aa8f26c2dfbf904a09e594f9cf83cf45a06ec4e",
+    "grid": {
+      "status": "UNKNOWN",
+      "budget": 65536
+    }
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "linear",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.4569832402234637
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.5592841163310962
+        ],
+        [
+          1,
+          true,
+          106,
+          1.0
+        ]
+      ],
+      "iid": 0.996,
+      "independent": 0.56,
+      "macro_f1": 0.5590669857418296,
+      "new_failures": [],
+      "precision": [
+        0.566079295154185,
+        0.554945054945055
+      ],
+      "recall": [
+        0.514,
+        0.606
+      ],
+      "reverse": 0.0,
+      "worst": 0.4569832402234637
+    },
+    "real": {
+      "ms": 2000,
+      "query": "549a656c3e491d5d732b8e8e1692a9e5e2f496d43a6e43b17abe7a55e9bc9704",
+      "seconds": 0.0005371253937482834,
+      "status": "PROVED",
+      "version": "5.5.0"
+    },
+    "reason": [
+      8,
+      9,
+      10
+    ],
+    "sample": 3943,
+    "seconds": 0.1782875843346119,
+    "seed": 53,
+    "table": "4f4faca2aead62039fbfd33bc0d6fcf2e1e45e05c674ab2a36b800350c063646"
+  },
+  {
+    "dependence": {
+      "pair": [
+        1,
+        257
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "tree",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.5027932960893855
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.569351230425056
+        ],
+        [
+          1,
+          true,
+          106,
+          1.0
+        ]
+      ],
+      "iid": 0.997,
+      "independent": 0.585,
+      "macro_f1": 0.5846261635471925,
+      "new_failures": [],
+      "precision": [
+        0.5904255319148937,
+        0.5801886792452831
+      ],
+      "recall": [
+        0.555,
+        0.615
+      ],
+      "reverse": 0.0,
+      "worst": 0.5027932960893855
+    },
+    "reason": [
+      8,
+      10
+    ],
+    "sample": 3943,
+    "seconds": 0.006019707769155502,
+    "seed": 53,
+    "table": "1c7d1726993a0245380651d1e2966e96fb4c9f1a71fde050715bfde094762e88"
+  },
+  {
+    "dependence": {
+      "pair": [
+        11,
+        267
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "forest",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.8156424581005587
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.7002237136465325
+        ],
+        [
+          1,
+          true,
+          106,
+          1.0
+        ]
+      ],
+      "iid": 1.0,
+      "independent": 0.7835,
+      "macro_f1": 0.7829242608708948,
+      "new_failures": [],
+      "precision": [
+        0.757026291931097,
+        0.8160535117056856
+      ],
+      "recall": [
+        0.835,
+        0.732
+      ],
+      "reverse": 0.172,
+      "worst": 0.7002237136465325
+    },
+    "reason": [
+      2,
+      8,
+      9,
+      10
+    ],
+    "sample": 3943,
+    "seconds": 0.08660091599449515,
+    "seed": 53,
+    "table": "f75b5b34500ce59d1c72003c116671800e279d0d65fef15b60d9c9190cf57927"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "mlp",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.714123006833713
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.8208430913348946
+        ],
+        [
+          1,
+          true,
+          146,
+          1.0
+        ]
+      ],
+      "iid": 0.997,
+      "independent": 0.798,
+      "macro_f1": 0.7975138307075289,
+      "new_failures": [],
+      "precision": [
+        0.8303769401330376,
+        0.7714025500910747
+      ],
+      "recall": [
+        0.749,
+        0.847
+      ],
+      "reverse": 0.3985,
+      "worst": 0.714123006833713
+    },
+    "real": {
+      "detail": "timeout",
+      "ms": 2000,
+      "query": "7306b0d4d1a397dba8bfd5c54e7189a3bb5301bb7bf3cc64ff9b09ef5ea07259",
+      "seconds": 2.0024890420027077,
+      "status": "UNKNOWN",
+      "version": "5.5.0"
+    },
+    "reason": [
+      2,
+      4,
+      8,
+      9,
+      11
+    ],
+    "sample": 1885,
+    "seconds": 0.009842999745160341,
+    "seed": 71,
+    "table": "786fb9e90f003fc7f302214714a831862e191d76b935c77347d942bce224a496",
+    "grid": {
+      "status": "UNKNOWN",
+      "budget": 65536
+    }
+  },
+  {
+    "dependence": {
+      "pair": [
+        1,
+        257
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "linear",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.4396355353075171
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.5257611241217799
+        ],
+        [
+          1,
+          true,
+          146,
+          1.0
+        ]
+      ],
+      "iid": 0.992,
+      "independent": 0.5515,
+      "macro_f1": 0.5506497169268549,
+      "new_failures": [],
+      "precision": [
+        0.556407447973713,
+        0.547378104875805
+      ],
+      "recall": [
+        0.508,
+        0.595
+      ],
+      "reverse": 0.0,
+      "worst": 0.4396355353075171
+    },
+    "real": {
+      "ms": 2000,
+      "query": "40af6a0b5ff0a2bacc5adece7dbb6d2f443fced0565396be9c614c864d9a016b",
+      "seconds": 0.0005310410633683205,
+      "status": "PROVED",
+      "version": "5.5.0"
+    },
+    "reason": [
+      9,
+      10,
+      11
+    ],
+    "sample": 1885,
+    "seconds": 0.1699843341484666,
+    "seed": 71,
+    "table": "35e0c7319473ba73a772dcee55bf5fa7d5a81a8c787070ea59475713f347d5ab"
+  },
+  {
+    "dependence": {
+      "pair": [
+        0,
+        256
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "tree",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.3211845102505695
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.667447306791569
+        ],
+        [
+          1,
+          true,
+          146,
+          1.0
+        ]
+      ],
+      "iid": 0.993,
+      "independent": 0.56,
+      "macro_f1": 0.5490250742058742,
+      "new_failures": [],
+      "precision": [
+        0.5872093023255814,
+        0.5457317073170732
+      ],
+      "recall": [
+        0.404,
+        0.716
+      ],
+      "reverse": 0.0,
+      "worst": 0.3211845102505695
+    },
+    "reason": [
+      8
+    ],
+    "sample": 1885,
+    "seconds": 0.004914416931569576,
+    "seed": 71,
+    "table": "8f5984faec152b6145b446b7c86b9eabd6d84f4f68b69400f3e7a590d31bb50f"
+  },
+  {
+    "dependence": {
+      "pair": [
+        3,
+        259
+      ],
+      "status": "REFUTED"
+    },
+    "kind": "forest",
+    "label": 1,
+    "metrics": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.37585421412300685
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.8688524590163934
+        ],
+        [
+          1,
+          true,
+          146,
+          1.0
+        ]
+      ],
+      "iid": 0.995,
+      "independent": 0.67,
+      "macro_f1": 0.6535345772491906,
+      "new_failures": [],
+      "precision": [
+        0.8014184397163121,
+        0.6183844011142061
+      ],
+      "recall": [
+        0.452,
+        0.888
+      ],
+      "reverse": 0.067,
+      "worst": 0.37585421412300685
+    },
+    "reason": [
+      8,
+      9
+    ],
+    "sample": 1885,
+    "seconds": 0.022184167057275772,
+    "seed": 71,
+    "table": "cf2b35baa61878c0b1306a6c57043c2d0efac54cb3a90ca51f054af189fb28a4"
+  }
+]

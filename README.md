@@ -39,3 +39,7 @@ Under `artifacts/pilot_v1/D0_planted_11/`, inspect:
 Reconstruct with `training.network`, load local state with weights_only=True, then apply `training.quantize` and `solver.exact`. [Replay code](scripts/audit.py) documents all steps. The finite decision function and the float training network are distinct. See [semantics](docs/theory.md).
 
 The original research scope, all experiment IDs, and references remain in §§8–16 of the architecture. P3 is underway. Agent providers, sealed evaluation, real datasets and dashboard remain future stages.
+
+## P3 research release
+
+Read the [P3 research report](results/p3/report.md), [paired comparisons](results/p3/tables.md) and [reproduction guide](docs/p3-reproduction.md). The expanded study covers multi-reason, iterative, complete, dependency, influence, constrained and hybrid repairs, decision-by-decision audits, MNIST and Fashion-MNIST. The offline pilot above remains unchanged. P3 image experiments require the separate training-only dataset fetch described in the guide.

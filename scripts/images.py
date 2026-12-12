@@ -3,11 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
-
-if __package__:
-    from .fetch_idx import read
-else:
-    from fetch_idx import read
+from fetch_idx import read
 from torch import nn
 from torch.nn import functional as F
 

@@ -1,0 +1,732 @@
+[
+  {
+    "seed": 11,
+    "parent": "c9cce6567ea687295ccb59865193add20353fa95c8e9ef5c31693d380c01c242",
+    "deleted": [
+      2,
+      31,
+      57
+    ],
+    "table": "88031797cdbd5138bec87b718e729b1d1638ff0cc762c469219e29c35fe8ddb6",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "1d567740ba44e9e82bea770ad8be83494362d2492882ccca0e4c3c092fb27d42",
+      "backend": "finite-v1",
+      "seconds": 0.0004387502558529377,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      0,
+      11528
+    ],
+    "witnesses": [
+      null,
+      [
+        0,
+        48
+      ]
+    ],
+    "metrics": {
+      "iid": 0.866,
+      "independent": 0.526,
+      "recall": [
+        0.817,
+        0.235
+      ],
+      "precision": [
+        0.5164348925410872,
+        0.562200956937799
+      ],
+      "macro_f1": 0.48214775395244713,
+      "drift": 0.416,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.816917728852839
+        ],
+        [
+          0,
+          true,
+          137,
+          0.8175182481751825
+        ],
+        [
+          1,
+          false,
+          882,
+          0.23242630385487528
+        ],
+        [
+          1,
+          true,
+          118,
+          0.2542372881355932
+        ]
+      ],
+      "worst": 0.23242630385487528,
+      "reverse": 0.172,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 11,
+    "parent": "c9cce6567ea687295ccb59865193add20353fa95c8e9ef5c31693d380c01c242",
+    "deleted": [
+      5,
+      16,
+      61
+    ],
+    "table": "461c095a941a2282e15c595e6ffeed1d1fbd1b3bbf1b914eda0ba5689015e14d",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "c2eca49e54c9b27cd7b86995ba0831c9d0f9a5f26d62f00c364b3d6f37d5c6ab",
+      "backend": "finite-v1",
+      "seconds": 0.0002703750506043434,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      9536,
+      0
+    ],
+    "witnesses": [
+      [
+        0,
+        7
+      ],
+      null
+    ],
+    "metrics": {
+      "iid": 0.866,
+      "independent": 0.5415,
+      "recall": [
+        0.858,
+        0.225
+      ],
+      "precision": [
+        0.5254133496631965,
+        0.6130790190735694
+      ],
+      "macro_f1": 0.4904580348850099,
+      "drift": 0.4415,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.8354577056778679
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.14965986394557823
+        ],
+        [
+          1,
+          true,
+          118,
+          0.788135593220339
+        ]
+      ],
+      "worst": 0.14965986394557823,
+      "reverse": 0.172,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 23,
+    "parent": "ce43e368d735ed591cf25722535d098bda2ee47026ad9691cd33d7eff4ad34ec",
+    "deleted": [
+      2,
+      31,
+      57
+    ],
+    "table": "c7fd1f3a5fe021d4b402c33ce140722cad758fb0cded03446e7e74b9917f9b9d",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "72d1f27e6d10486cba76ef27cbe4c575766f3145b00b77f68a470b73208fef74",
+      "backend": "finite-v1",
+      "seconds": 0.00023220805451273918,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      0,
+      9296
+    ],
+    "witnesses": [
+      null,
+      [
+        0,
+        56
+      ]
+    ],
+    "metrics": {
+      "iid": 0.911,
+      "independent": 0.565,
+      "recall": [
+        0.88,
+        0.25
+      ],
+      "precision": [
+        0.5398773006134969,
+        0.6756756756756757
+      ],
+      "macro_f1": 0.5170825122810914,
+      "drift": 0.4115,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.8764172335600907
+        ],
+        [
+          0,
+          true,
+          118,
+          0.9067796610169492
+        ],
+        [
+          1,
+          false,
+          888,
+          0.2533783783783784
+        ],
+        [
+          1,
+          true,
+          112,
+          0.22321428571428573
+        ]
+      ],
+      "worst": 0.22321428571428573,
+      "reverse": 0.193,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 23,
+    "parent": "ce43e368d735ed591cf25722535d098bda2ee47026ad9691cd33d7eff4ad34ec",
+    "deleted": [
+      5,
+      16,
+      61
+    ],
+    "table": "b1f98b97e855ea9ca41887fb67c8d3dcc88b651153b97c6fcb634fdf8dfb6957",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "39023dc3085a36f9b75810e001dddcd647373db4058aed70aa823339c9a135c7",
+      "backend": "finite-v1",
+      "seconds": 0.00021529244258999825,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      8096,
+      0
+    ],
+    "witnesses": [
+      [
+        0,
+        7
+      ],
+      null
+    ],
+    "metrics": {
+      "iid": 0.882,
+      "independent": 0.549,
+      "recall": [
+        0.894,
+        0.204
+      ],
+      "precision": [
+        0.5289940828402366,
+        0.6580645161290323
+      ],
+      "macro_f1": 0.4880671982746389,
+      "drift": 0.4415,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.8798185941043084
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.12837837837837837
+        ],
+        [
+          1,
+          true,
+          112,
+          0.8035714285714286
+        ]
+      ],
+      "worst": 0.12837837837837837,
+      "reverse": 0.193,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 37,
+    "parent": "40a1e6a65549f58ff10c0564f8ba9bac1c7fc493d1eb6ee2dcca8c16460a71ef",
+    "deleted": [
+      2,
+      31,
+      57
+    ],
+    "table": "c135e9775deb6bfc79cb1fb60eb7fb2f97e91081b6b2e0dae63102ea70960aad",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "cd34063012e4aa92772c04d0edbaf19c36c4eadab4b6dff92bfba8dfd360b5d7",
+      "backend": "finite-v1",
+      "seconds": 0.0004114997573196888,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      0,
+      8952
+    ],
+    "witnesses": [
+      null,
+      [
+        0,
+        56
+      ]
+    ],
+    "metrics": {
+      "iid": 0.874,
+      "independent": 0.546,
+      "recall": [
+        0.858,
+        0.234
+      ],
+      "precision": [
+        0.5283251231527094,
+        0.6223404255319149
+      ],
+      "macro_f1": 0.4970398468519569,
+      "drift": 0.402,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.8556701030927835
+        ],
+        [
+          0,
+          true,
+          127,
+          0.8740157480314961
+        ],
+        [
+          1,
+          false,
+          856,
+          0.2383177570093458
+        ],
+        [
+          1,
+          true,
+          144,
+          0.20833333333333334
+        ]
+      ],
+      "worst": 0.20833333333333334,
+      "reverse": 0.2055,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 37,
+    "parent": "40a1e6a65549f58ff10c0564f8ba9bac1c7fc493d1eb6ee2dcca8c16460a71ef",
+    "deleted": [
+      5,
+      16,
+      61
+    ],
+    "table": "fef4522f906803f7cc26ed5d6c5bc350741cb1ebc14426cc9f441bdd8a15e30b",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "30aef867f47850aa120a656575c951103a454c248a9ff8c998a14e9cd96c2602",
+      "backend": "finite-v1",
+      "seconds": 0.00037233298644423485,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      9480,
+      0
+    ],
+    "witnesses": [
+      [
+        0,
+        7
+      ],
+      null
+    ],
+    "metrics": {
+      "iid": 0.906,
+      "independent": 0.552,
+      "recall": [
+        0.851,
+        0.253
+      ],
+      "precision": [
+        0.532540675844806,
+        0.6293532338308457
+      ],
+      "macro_f1": 0.5080161520054383,
+      "drift": 0.389,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.8293241695303551
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.1658878504672897
+        ],
+        [
+          1,
+          true,
+          144,
+          0.7708333333333334
+        ]
+      ],
+      "worst": 0.1658878504672897,
+      "reverse": 0.2055,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 53,
+    "parent": "724b9b1c0aad81a2ba7b3e8303bb380b7ff9cefb1cc7261849c7db613f027709",
+    "deleted": [
+      2,
+      31,
+      57
+    ],
+    "table": "b98f3d66751224b5069198fdc7605c3ecb642c0e2df3e054241989774034f591",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "60896e94ac43d261eca19a4d2604c1a84db520aab5c59b0d2b79571a7ceba55b",
+      "backend": "finite-v1",
+      "seconds": 0.00023183273151516914,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      0,
+      9696
+    ],
+    "witnesses": [
+      null,
+      [
+        0,
+        40
+      ]
+    ],
+    "metrics": {
+      "iid": 0.86,
+      "independent": 0.5435,
+      "recall": [
+        0.879,
+        0.208
+      ],
+      "precision": [
+        0.526032315978456,
+        0.6322188449848024
+      ],
+      "macro_f1": 0.4855988815015329,
+      "drift": 0.425,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.8849162011173184
+        ],
+        [
+          0,
+          true,
+          105,
+          0.8285714285714286
+        ],
+        [
+          1,
+          false,
+          894,
+          0.20693512304250558
+        ],
+        [
+          1,
+          true,
+          106,
+          0.2169811320754717
+        ]
+      ],
+      "worst": 0.20693512304250558,
+      "reverse": 0.2015,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 53,
+    "parent": "724b9b1c0aad81a2ba7b3e8303bb380b7ff9cefb1cc7261849c7db613f027709",
+    "deleted": [
+      5,
+      16,
+      61
+    ],
+    "table": "f16e8a9b1ce495e76307054e57b07c9d7eedb05f2c5de3b7fd9711b86c79abb3",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "da0453868a05885973ddf1d1d570cd1148600159aa744c5f24c797b4183237d1",
+      "backend": "finite-v1",
+      "seconds": 0.00026004156097769737,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      10912,
+      0
+    ],
+    "witnesses": [
+      [
+        0,
+        3
+      ],
+      null
+    ],
+    "metrics": {
+      "iid": 0.86,
+      "independent": 0.512,
+      "recall": [
+        0.821,
+        0.203
+      ],
+      "precision": [
+        0.507416563658838,
+        0.5314136125654451
+      ],
+      "macro_f1": 0.4604867338331201,
+      "drift": 0.3985,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.8
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.14093959731543623
+        ],
+        [
+          1,
+          true,
+          106,
+          0.7264150943396226
+        ]
+      ],
+      "worst": 0.14093959731543623,
+      "reverse": 0.1625,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 71,
+    "parent": "621ea291e73eea590737e9b12309584ea51db9e8be0680227ac8ef4a7dcd335f",
+    "deleted": [
+      2,
+      31,
+      57
+    ],
+    "table": "ad16cfaa29ac736362d8fb000b9d82511fbe6b9c5e50f654d9a7fe58b9a68cb3",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "608715971d7d31748f8f06ecb2c73bc3b08ff8cdfa21c8b4d03ebf2567ba0eb7",
+      "backend": "finite-v1",
+      "seconds": 0.00044454168528318405,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      0,
+      8160
+    ],
+    "witnesses": [
+      null,
+      [
+        0,
+        56
+      ]
+    ],
+    "metrics": {
+      "iid": 0.887,
+      "independent": 0.5645,
+      "recall": [
+        0.924,
+        0.205
+      ],
+      "precision": [
+        0.537521815008726,
+        0.7295373665480427
+      ],
+      "macro_f1": 0.4998620457594646,
+      "drift": 0.4435,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.9214123006833713
+        ],
+        [
+          0,
+          true,
+          122,
+          0.9426229508196722
+        ],
+        [
+          1,
+          false,
+          854,
+          0.2189695550351288
+        ],
+        [
+          1,
+          true,
+          146,
+          0.1232876712328767
+        ]
+      ],
+      "worst": 0.1232876712328767,
+      "reverse": 0.2505,
+      "new_failures": []
+    }
+  },
+  {
+    "seed": 71,
+    "parent": "621ea291e73eea590737e9b12309584ea51db9e8be0680227ac8ef4a7dcd335f",
+    "deleted": [
+      5,
+      16,
+      61
+    ],
+    "table": "56d14cf29bda2643bcdfe31ec608cf2c0e47964c720ed5617b6629e36838d5eb",
+    "target": {
+      "schema_version": 1,
+      "status": "PROVED",
+      "query": "02fd5f066cbd7f3bb3a17eac6eb6cb39ad33cce12f8b442ece5368e67ab3b881",
+      "backend": "finite-v1",
+      "seconds": 0.00034012505784630775,
+      "witness": null,
+      "detail": "9600"
+    },
+    "pairs": [
+      9904,
+      0
+    ],
+    "witnesses": [
+      [
+        0,
+        7
+      ],
+      null
+    ],
+    "metrics": {
+      "iid": 0.887,
+      "independent": 0.576,
+      "recall": [
+        0.892,
+        0.26
+      ],
+      "precision": [
+        0.5465686274509803,
+        0.7065217391304348
+      ],
+      "macro_f1": 0.5289642546081516,
+      "drift": 0.4,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.876993166287016
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.1686182669789227
+        ],
+        [
+          1,
+          true,
+          146,
+          0.7945205479452054
+        ]
+      ],
+      "worst": 0.1686182669789227,
+      "reverse": 0.1755,
+      "new_failures": []
+    }
+  }
+]
