@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "selected": "multi",
+  "evaluated": [
+    {
+      "schema_version": 1,
+      "method": "continued",
+      "checkpoint": "d09b8502be1d0f91f350b158c3abc9c1293bb27377e9edbdc6db54f4b2b446da",
+      "independent": 0.8225,
+      "iid": 0.998,
+      "new_failures": 1,
+      "eliminated": false,
+      "accepted": false
+    },
+    {
+      "schema_version": 1,
+      "method": "multi",
+      "checkpoint": "cee80c790f63e0919352635abbe006b393abf42caae4dfd4bc6e534fa1751bb4",
+      "independent": 0.855,
+      "iid": 0.999,
+      "new_failures": 0,
+      "eliminated": true,
+      "accepted": true
+    },
+    {
+      "schema_version": 1,
+      "method": "keep_1",
+      "checkpoint": "569bd4a97f9a00940842e114593a41ce3c6c97799ab6623839d9f3082da9d906",
+      "independent": 0.8435,
+      "iid": 0.999,
+      "new_failures": 0,
+      "eliminated": true,
+      "accepted": true
+    }
+  ]
+}
