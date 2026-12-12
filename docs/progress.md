@@ -11,3 +11,6 @@ Ordered work queue (spec §§11–15 governs all gates)
 6. P5 autonomous budgets and memory
 7. P6 real data and scaling
 8. P7 read-only lab
+
+P0 d697e36 • uv sync --python 3.12, uv run ruff check src tests, uv run mypy src, uv run pytest -q, uv run reasonforge fixture. Initial C408 lint fixed, 3 passed. Darwin arm64 MPS present, CUDA absent.
+P1 • same lint/type/test sequence (results/p1.log). Initial B023 lint resolved by binding test closures. 8 passed including 240 exhaustive comparisons (80 networks, 80 binary trees, 80 truth functions), analytic neighbors for 64-pixel fixture, triple minimum and semantic failure on row 1792. No disagreement. V0/V1 only, independent SAT/BDD still queued. Added finite MaxSAT prototype toward I11. No portable proof objects.
