@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Blind discovery, distribution shift and agent robustness](results/iteration/report.md) · [Reproduction and stronger-model proposal](docs/iteration-reproduction.md)
+
 [Integrated experiments and real RGB results](results/integration/report.md) · [Local campaign and reproduction](docs/integration-reproduction.md) · [Experiment register](docs/experiment_catalog.md)
 
 [Discovery and probabilistic experiments](results/discovery/report.md) · [Probability tools](docs/probability.md) · [Offline reproduction](docs/discovery-reproduction.md)

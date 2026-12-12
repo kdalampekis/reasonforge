@@ -1,8 +1,8 @@
-# Experiment ledger after integrated studies
+# Experiment ledger after transfer and robustness studies
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/integration/report.md) and [replay procedure](integration-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/iteration/report.md) and [replay procedure](iteration-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
@@ -97,3 +97,14 @@ These six studies extend the 51 original families, X1–X6 and PR1–PR12. Earli
 |Y4|Generative, discriminative and neural hybrids|100 model-task-seed evaluations|Finite missing-input replay. Positive support, no scale guarantee.|
 |Y5|Constrained local model bridge|30 episodes, 90 training branches, 15 menu reversals|One model. Menu reversal removes discovery advantage.|
 |Y6|RGB border probes and sampling|15 parents, 30 continuations, 25 balancing fits|Training pools only. Tiny minority group and privileged oracle.|
+
+## Discovery and robustness, 12 December 2026
+
+Four new study families extend the existing 75. The stronger-provider comparison is pending within Z4.
+
+|ID|Implementation|Execution|Validation and limits|
+|---|---|---|---|
+|Z1|Group-blind vision diagnosis, finite masks, proxy risks and repairs|15 CNNs, 918,320 intervention decisions, 60 additional Waterbirds fits|Checked stored mask lattices, sampled reconstruction and development predictions. Real background causality unresolved.|
+|Z2|Reason intersection and minimality controls|Archived and deeper parents, 160 anchors, 26 rankings per anchor|Replayed 14 historical hits and 17 deeper hits. Same Boolean domain.|
+|Z3|Bayesian priors, shifted reliability, minimax and preservation|Five deeper parents, 30 fitted branches, four evaluation distributions|Exact finite reliability, empirical optimization and preservation.|
+|Z4|Presentation stress and bounded provider bridge|75 local episodes, 225 candidate fits and 225 Qwen calls|Ledger and action replay. Paid adapter tested offline only.|

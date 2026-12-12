@@ -5,3 +5,7 @@ artifacts/
 data/
 *.egg-info/
 .DS_Store
+
+# Local provider secrets
+.env
+.env.*

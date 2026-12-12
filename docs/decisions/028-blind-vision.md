@@ -1,0 +1,7 @@
+# Z1 vision protocol · December 12
+
+Use training archives and unchanged Y6 splits only. Five paired seeds 11,23,37,53,71. New three convolution batch-normalized CNNs, 1,000 updates for pets and Waterbirds and 1,800 for CIFAR, 64 examples with reflection crops and flips, cosine learning rate, no early stopping or evaluation input. Preserve traces and final checkpoints. Use final checkpoint only. Monitor training, report limitations even if convergence poor.
+
+For each dataset run all four-quadrant gray interventions on repair examples. Measure exact finite prediction-flip supports, compare confidence, true-class errors, representation and conditional risk. Probe same-class changes with disjoint donor images, compare peripheral and center edits. No guaranteed label retention on composites. Treat observed labels on intact examples as independent validation. Waterbirds group metadata forbidden to discovery, used only in held-out analysis and named oracle.
+
+Compare continued training, class balancing, high-loss replay, minimal-mask sensitivity replay, hidden representation clusters and probabilistic group risk. Use class-balanced replay for a fraction of each batch with matched steps. Separate privileged Waterbirds group comparator. Evaluate development accuracy, class balance, worst group and regressions. No tuning to development. Preserve prior oracle results. Additional contrasts to be fixed before acquisition.

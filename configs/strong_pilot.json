@@ -1,0 +1,39 @@
+{
+  "enabled": false,
+  "approved_model": null,
+  "approved_host": null,
+  "approved_usd": 0,
+  "proposal": "gpt-4.1",
+  "protocol": "chat-completions",
+  "arms": [
+    "single",
+    "team",
+    "memory"
+  ],
+  "conditions": [
+    "plain",
+    "shuffle",
+    "synonym",
+    "lean",
+    "distractor"
+  ],
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "request_seconds": 25,
+  "episode_seconds": 195,
+  "requests_per_episode": 9,
+  "max_input": 4096,
+  "max_output": 96,
+  "planning_usd_per_million": [
+    10,
+    40
+  ],
+  "reserve_micro_usd": 44800,
+  "arm_cap_micro_usd": 10080000,
+  "total_cap_micro_usd": 30240000
+}

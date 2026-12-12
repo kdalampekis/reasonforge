@@ -1,0 +1,3 @@
+# Post-inspection conditional explanation audit
+
+Take the first historical formal hit per seed in source order as recorded, use its center as anchor and the deeper classifier. Evaluate the exact 95% same-decision criterion under the declared three-variable Bayesian network lifted onto all 14-bit assignments with equal mass within each cell. Use a full-support uniform comparison and adversarially reversed majority prior. Search increasing cardinalities and report classifier stability, semantic reliability, and changes of support under prior shift. Evaluate joint decision and label reliability under all three distributions at once. Retrospective finite census only. No outcome influences training.
