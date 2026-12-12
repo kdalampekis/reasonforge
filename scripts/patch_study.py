@@ -1,3 +1,4 @@
+import argparse
 import copy
 import json
 import time
@@ -15,7 +16,9 @@ from reasonforge.memory import atomic, lock
 from reasonforge.training import checkpoint
 
 
-def trial(src: Path, out: Path, raw: np.ndarray, y: np.ndarray) -> dict:
+def trial(
+    src: Path, out: Path, raw: np.ndarray, y: np.ndarray, controls: bool = False
+) -> dict:
     data = json.loads((src / "done.json").read_text())
     seed = data["seed"]
     parent = model(data["architecture"])
@@ -70,7 +73,24 @@ def trial(src: Path, out: Path, raw: np.ndarray, y: np.ndarray) -> dict:
     ids = [i for i, _ in chosen]
     aligned = paint(u[ids], 7 * (v[ids] % 2))
     old = np.load(src / "base.npy")
-    for method in ["continued", *chosen[0][1]]:
+    methods = ["continued", *chosen[0][1]]
+    if controls:
+        history = json.loads(
+            (Path("artifacts/patch_v2") / src.name / "done.json").read_text()
+        )
+        assert json.loads(json.dumps(chosen)) == history["selected"]
+        methods = ["random_size", "occlusion_size", "failure_pair"]
+        for i, r in chosen:
+            label = int(v[i])
+            a = 7 * (label % 2)
+            k = (a ^ r["verified"]).bit_count()
+            order = sorted([1, 2, 4], key=lambda j: q[a ^ j, i, label])
+            r.update(
+                random_size=a ^ int(rng.choice([1, 2, 4], size=k, replace=False).sum()),
+                occlusion_size=a ^ sum(order[:k]),
+                failure_pair=r["failure"],
+            )
+    for method in methods:
         net = copy.deepcopy(parent)
         opt = torch.optim.AdamW(net.parameters(), lr=0.0003, weight_decay=0.0001)
         gen = torch.Generator().manual_seed(seed + 91)
@@ -83,14 +103,14 @@ def trial(src: Path, out: Path, raw: np.ndarray, y: np.ndarray) -> dict:
         tick = time.perf_counter()
         for _ in range(2):
             for idx in torch.randperm(len(x), generator=gen).split(128):
-                i = torch.randint(len(ids), (32,), generator=gen)
+                draw = torch.randint(len(ids), (32,), generator=gen)
                 inputs, target = x[idx], t[idx]
                 if method != "continued":
-                    inputs[:32], target[:32] = extra[i], v[ids][i]
+                    inputs[:32], target[:32] = extra[draw], v[ids][draw]
                 logits = net(inputs)
                 loss = F.cross_entropy(logits, target)
-                if method == "hybrid":
-                    loss = loss + F.mse_loss(logits[:32], net(aligned[i]))
+                if method in ("hybrid", "failure_pair"):
+                    loss = loss + F.mse_loss(logits[:32], net(aligned[draw]))
                 opt.zero_grad()
                 loss.backward()
                 nnorm = torch.nn.utils.clip_grad_norm_(
@@ -132,7 +152,10 @@ def trial(src: Path, out: Path, raw: np.ndarray, y: np.ndarray) -> dict:
 def main() -> None:
     torch.set_num_threads(2)
     torch.use_deterministic_algorithms(True)
-    root = Path("artifacts/patch_v2")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--controls", action="store_true")
+    controls = parser.parse_args().controls
+    root = Path("artifacts/patch_controls" if controls else "artifacts/patch_v2")
     with lock(root):
         for task in ("mnist", "fashion"):
             raw, y = read(task)
@@ -141,7 +164,7 @@ def main() -> None:
                 if (out / "done.json").exists():
                     continue
                 out.mkdir()
-                result = trial(src, out, raw, y)
+                result = trial(src, out, raw, y, controls)
                 result.update(
                     environment=environment(),
                     script=digest(Path(__file__).read_bytes()),

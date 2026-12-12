@@ -1,0 +1,32 @@
+/Users/kostasbekis/Research_Projects/reasonforge/scripts/blind_probe.py:23: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:214.)
+  z = torch.Tensor(t.X[i]).repeat(64, 1)
+xor 11 0.8885416666666667
+background 11 0.5
+redundant 11 0.5296875
+marker 11 1.0
+clean 11 0.8901041666666667
+digits 11 0.9035532994923858
+xor 23 0.9015625
+background 23 0.5
+redundant 23 0.5635416666666667
+marker 23 1.0
+clean 23 0.9010416666666666
+digits 23 0.8781725888324873
+xor 37 0.8916666666666667
+background 37 0.5
+redundant 37 0.5765625
+marker 37 1.0
+clean 37 0.9
+digits 37 0.8730964467005076
+xor 53 0.9
+background 53 0.5
+redundant 53 0.553125
+marker 53 1.0
+clean 53 0.9
+digits 53 0.8883248730964467
+xor 71 0.9
+background 71 0.5
+redundant 71 0.5765625
+marker 71 1.0
+clean 71 0.9
+digits 71 0.8730964467005076

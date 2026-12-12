@@ -20,11 +20,11 @@ def discover(t: Table, net: nn.Sequential, ids: np.ndarray) -> list:
     rows = []
     for i in ids.tolist():
         s = greedy(t, i)
-        z = torch.Tensor(t.X[i]).repeat(64, 1)
+        z = torch.Tensor(t.X[i].copy()).repeat(64, 1)
         z[range(64), range(64)] = 0
         with torch.no_grad():
             rank = (
-                (net(z) - net(torch.Tensor(t.X[i])))
+                (net(z) - net(torch.Tensor(t.X[i].copy())))
                 .abs()[:, int(t.y[i])]
                 .argsort(descending=True)
             )
