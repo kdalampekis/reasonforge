@@ -2,11 +2,13 @@
 
 Formal explanations into better learning.
 
+[Integrated experiments and real RGB results](results/integration/report.md) · [Local campaign and reproduction](docs/integration-reproduction.md) · [Experiment register](docs/experiment_catalog.md)
+
 [Discovery and probabilistic experiments](results/discovery/report.md) · [Probability tools](docs/probability.md) · [Offline reproduction](docs/discovery-reproduction.md)
 
 [Measured pilot](results/pilot/report.md) · [Progress ledger](docs/progress.md) · [Original research program](docs/architecture.md) · [Pilot protocol](docs/decisions/001-pilot.md)
 
-ReasonForge trains classifiers, searches for sufficient reasons, constructs independently checked semantic counterexamples and compares repairs from a common parent. The offline benchmark runs deterministic mock policies through typed mathematical tools. No language model supplies a result or accesses evaluation data.
+ReasonForge trains classifiers, searches for sufficient reasons, constructs independently checked semantic counterexamples and compares repairs from a common parent. The offline benchmark includes deterministic policies and a local language model choosing typed tool actions. Only the mathematical and training tools supply outcomes. Official evaluation data stays outside the experiments.
 
 [Region and feasibility experiments](results/regions/report.md) · [Reproduction](docs/regions-reproduction.md) · [Roadmap status](docs/experiment_catalog.md)
 

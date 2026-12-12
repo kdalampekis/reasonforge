@@ -1,0 +1,34 @@
+{
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "provider_requests": 9,
+  "max_input_tokens": 3072,
+  "max_output_tokens": 96,
+  "timeout": 25,
+  "api_usd": 0,
+  "temperature": 0,
+  "policies": [
+    "fixed",
+    "random",
+    "heuristic",
+    "single",
+    "team",
+    "memory"
+  ],
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "base": "configs/scientist.json",
+  "roles": {
+    "generalist": "Choose scientific experiments and judge measured evidence.",
+    "xai": "Discover classifier failures using mathematical explanations and decision evidence.",
+    "domain": "Assess semantic validity of proposed counterexamples.",
+    "verifier": "Check constraints and reason about representation feasibility.",
+    "evaluator": "Detect degeneracy and harmful regressions.",
+    "neural": "Optimize repair while preserving correct decisions."
+  }
+}

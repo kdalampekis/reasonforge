@@ -1,23 +1,23 @@
-# Experiment ledger after discovery and probabilistic studies
+# Experiment ledger after integrated studies
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/discovery/report.md) and [replay procedure](discovery-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/integration/report.md) and [replay procedure](integration-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
 |A1|Subset|Partial|Scoped checks|Exact hand-built triple and learned composites. No spontaneous pure three-pixel reproduction established.|
 |A2|Subset|Partial|Scoped checks|Blind R0, matched-size random masks and oracle checks on D1. D2 margins are known.|
-|A3|Subset|Partial|Scoped checks|Uniform border background. RGB importer and metadata split passed fixture tests. Real RGB remains pending.|
+|A3|Subset|Partial|Scoped checks|Uniform border background. RGB importer and metadata split passed fixture tests. Y6 adds real RGB border interventions.|
 |A4|Subset|Partial|Scoped checks|Redundant and XOR training, overlap and paired dependence. Additional three-bit mixed differences and cross-layer ablations executed.|
-|A5|Subset|Partial|Scoped checks|Unplanted handwriting and Fashion translation screens, 25-point dyadic grids. Natural shortcut claims remain unconfirmed.|
+|A5|Subset|Partial|Scoped checks|Unplanted handwriting and Fashion translation screens, 25-point dyadic grids. Y6 adds Waterbirds group analysis. Natural shortcut claims remain unconfirmed.|
 |A6|Subset|Partial|Scoped checks|Finite, SMT and occlusion comparisons. Matched occlusion regions and blind acquisition also evaluated. Broader portfolio pending.|
 |B1|Pending|None|None|Multimodal diagnosis.|
 |B2|Implemented|Development|Scoped checks|Marker, nuisance and constant controls.|
 |B3|Pending|None|None|Matched diagnosis yield by correctness.|
 |B4|Tool only|No comparison|Interface tests|Fabricated-claim rejection tested. No agent benefit evaluation.|
-|B5|Subset|Partial|Scoped checks|Read-only summary retrieval, paired sequential mock comparison on five seeds.|
-|B6|Subset|Partial|Scoped checks|Mock generalist and specialist policies compared. No language model evaluation.|
+|B5|Subset|Partial|Scoped checks|Read-only summary retrieval, paired sequential mock comparison and Y5 local model summaries on five seeds.|
+|B6|Subset|Partial|Scoped checks|Mock generalist and specialist policies compared. Y5 adds role prompts and menu reversal.|
 |C1|Implemented|Development|Scoped checks|Same-source transplants with replay and oracle checks.|
 |C2|Implemented|Development|Scoped checks|Mutable-literal reversal and paired endpoints.|
 |C3|Subset|Partial|Scoped checks|Finite constraint searches. Solver versus random yield study pending.|
@@ -46,7 +46,7 @@ The execution and validation columns describe the scope of the listed evidence a
 |F5|Implemented|Development|Scoped checks|C/I partitions, anchors and newly failing source audit.|
 |F6|Pending|None|None|Learned selection.|
 |G1|Subset|Partial|Scoped checks|D0 linear, tree, forest and MLP. D2 MLP and CNN, new D1 CNN and D4 MLP.|
-|G2|Subset|Partial|Scoped checks|Synthetic to MNIST and Fashion-MNIST. Local transfer completed, D3 RGB pending.|
+|G2|Subset|Partial|Scoped checks|Synthetic to MNIST and Fashion-MNIST. Local transfer completed, Y6 adds D3 RGB training from scratch. RGB transfer pending.|
 |G3|Subset|Partial|Scoped checks|Binary and ten-class runs, no task-matched sweep across class counts.|
 |G4|Implemented|Development|Scoped checks|Same dyadic reasons on binary and real unit boxes.|
 |G5|Subset|Partial|Scoped checks|D1 CNN, D4 MLP and learned circuits executed with scoped checks. No public tabular runs.|
@@ -55,8 +55,8 @@ The execution and validation columns describe the scope of the listed evidence a
 |H2|Tool only|No comparison|Interface tests|Allowlisted proposals only. Novel agent code not enabled.|
 |H3|Pending|None|None|Adaptive experiment ordering.|
 |H4|Pending|None|None|Strategy transfer.|
-|H5|Subset|Partial|Scoped checks|Mock invalid claims, timeout, conflicts and tamper tests. No noisy-label campaign.|
-|H6|Subset|Partial|Scoped checks|20 one-round mock campaigns and 15 adaptive-budget offline campaigns. Autonomous campaign comparison pending.|
+|H5|Subset|Partial|Scoped checks|Mock invalid claims, timeout, conflicts and tamper tests. Y5 adds menu sensitivity. No noisy-label campaign.|
+|H6|Subset|Partial|Scoped checks|20 one-round mock campaigns and 15 adaptive-budget offline campaigns. Y5 adds 30 bounded episodes. Open-ended autonomy pending.|
 
 Evidence is distributed across [P2](../results/pilot/report.md), [P3](../results/p3/report.md) and [the follow-up](../results/next/report.md). Remaining P3 variants stay open. P4 is offline infrastructure. P5–P7 have no release or autonomy claim.
 
@@ -70,8 +70,8 @@ These IDs extend the original 51. [Measurements and limitations](../results/disc
 |X2|Gradient and region coverage audit|Ten prior CNN parents|Double-precision reductions recomputed. No causal identification.|
 |X3|Layer diagnostics, collision, margins, additions|Five D0 parents, 25 gradient trials|Exact branch and bound certificates replayed for restricted problems.|
 |X4|Gate differences, Shapley, derivatives, patching|1,280 coalitions, 15 trained models|All ablations replayed via activation masking. Restricted eight-gate game.|
-|X5|Transfer and local RGB import|40 native classifiers, no real RGB|Replayed grids, import fixture only.|
-|X6|Adaptive JSON provider bridge|15 local baseline campaigns|SQLite and checkpoint checks, all three live arms disabled.|
+|X5|Transfer and local RGB import|40 native classifiers before Y6|Replayed grids, import fixture only.|
+|X6|Adaptive JSON provider bridge|15 local baseline campaigns|SQLite and checkpoint checks, live arms disabled until Y5.|
 |PR1|Threshold search|15 target and prior pairs|Exact probability replay, greedy logical reference.|
 |PR2|SAT, SMT, right-linear SDD and PSDD|Five targets|Class countermodels excluded, weighted mass checked.|
 |PR3|Joint risk ranking|Eight regions per parent over three priors|Independent Boolean labels, overlapping supports.|
@@ -83,4 +83,17 @@ These IDs extend the original 51. [Measurements and limitations](../results/disc
 |PR9|PSDD parameter repair|Ten learned constrained models|Positive tilting, exact support equality.|
 |PR10|Neural and circuit comparison|Ten paired tasks|Shared development rows, unmatched training histories.|
 |PR11|Hybrid circuit with frozen neural feature|Ten paired tasks|Replay on development inputs, no end-to-end joint learning.|
-|PR12|Deterministic logical and probability selectors|Paired PR5 trials|Pilot only. No LLM comparison.|
+|PR12|Deterministic logical and probability selectors|Paired PR5 trials|Y5 adds model-selected tools on separate tasks. Direct PR5 LLM replication pending.|
+
+## Integrated comparisons, 12 December 2026
+
+These six studies extend the 51 original families, X1–X6 and PR1–PR12. Earlier rows retain their historical scope.
+
+|ID|Implementation|Execution|Validation and limits|
+|---|---|---|---|
+|Y1|Six discovery signals|340 paired fits|Replayed witnesses and reachable ceiling. Shared exhaustive enumeration.|
+|Y2|Conditional envelopes and minimax training|Five parents, 30 fits, 25 small circuit audits|Finite prior family and oracle labels.|
+|Y3|Information, head feasibility and added bits|Three layers per D0 parent|Independent connectivity check. Eight-bit library only.|
+|Y4|Generative, discriminative and neural hybrids|100 model-task-seed evaluations|Finite missing-input replay. Positive support, no scale guarantee.|
+|Y5|Constrained local model bridge|30 episodes, 90 training branches, 15 menu reversals|One model. Menu reversal removes discovery advantage.|
+|Y6|RGB border probes and sampling|15 parents, 30 continuations, 25 balancing fits|Training pools only. Tiny minority group and privileged oracle.|
