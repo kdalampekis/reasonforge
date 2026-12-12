@@ -1,0 +1,41 @@
+{
+  "commit": "df79542eab8ed25050268f8dc886c457eae8ce2a",
+  "config": {
+    "epochs": 5,
+    "id": "pilot_v1",
+    "instances": 8,
+    "schema_version": 1,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "smoke": false
+  },
+  "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "environment": {
+    "cuda": false,
+    "device": "cpu",
+    "mps": true,
+    "numpy": "2.5.5",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.12 (main, Jan 27 2026, 23:41:44) [Clang 21.1.4 ]",
+    "torch": "2.15.0",
+    "z3": "5.5.0"
+  },
+  "lock": "a00292913c210be2cf1d5c647419dba3470b9c53851b3bd58bf58dbfc45f3a50",
+  "src": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cli.py": "57e5d59f79d381e2514fa6de5d39fe739ac0e7daa67af33549740f9042af0909",
+    "core.py": "846433d750872a402d80353541a8da004f64a2ef5378cd2d728e337f16a1fe90",
+    "counterexamples.py": "a57e5e02b7d3b03d5e51a3c612439f2b43626cbfcb58604148a045f213c542a4",
+    "data.py": "45686f1943933cf8adef76bc71ca162e2f2b247f433e1153f0f0d2c53c70cb44",
+    "experiment.py": "1143f751fc04ee42ca104549c9b2e9094756d6bc9005ec3f696956699d5d4e96",
+    "explain.py": "a4ab6686562365b0e0cea97ac0ba10f41f999f0c5b627f8c3e7ce2398f18425c",
+    "memory.py": "2778105039a0f309a11b4c134286b7246db005de1ac6f0b3a908f76ff6781eae",
+    "solver.py": "46bfb8118eaed78c1018aee92d137e33562b77393ef9d3dcc735359430e3eab0",
+    "training.py": "2a4e77a6095b265c40da80f9a27ff8a1c3822d233f10dd98aa0862940f6ccc54"
+  }
+}
