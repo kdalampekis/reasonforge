@@ -1,0 +1,3 @@
+# Forensic replay before P3
+
+Never edit prior runs. Check hashes and recompute the finite predictions with independent float64 dyadic arithmetic after bounding integer intermediates below 2^53. Verify all stored box SAT witnesses, finite target and greedy re-extractions, original minimality, dependence and metric records, plus the old F2 and I12 outputs. For the seven historical 500 ms UNKNOWNs try finite inclusion, then 32,768 seeded binary completions satisfying the literals, then 10 s Z3 if unresolved. Only a replayed countermodel refutes a universal claim. Preserve historical timing and outcome separately. No evaluation labels in search.
