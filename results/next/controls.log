@@ -1,0 +1,24 @@
+data/mnist/train-images-idx3-ubyte.gz 440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609
+data/mnist/train-labels-idx1-ubyte.gz 3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c
+mnist_cnn_11_0 32 [0.662, 0.668, 0.754]
+mnist_cnn_23_0 32 [0.728, 0.72, 0.766]
+mnist_cnn_37_0 32 [0.688, 0.684, 0.752]
+mnist_cnn_53_0 32 [0.794, 0.794, 0.83]
+mnist_cnn_71_0 32 [0.712, 0.716, 0.816]
+mnist_mlp_11_0 32 [0.624, 0.622, 0.616]
+mnist_mlp_23_0 32 [0.578, 0.576, 0.482]
+mnist_mlp_37_0 32 [0.606, 0.61, 0.692]
+mnist_mlp_53_0 32 [0.656, 0.652, 0.686]
+mnist_mlp_71_0 32 [0.596, 0.592, 0.594]
+data/fashion/train-images-idx3-ubyte.gz 3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84
+data/fashion/train-labels-idx1-ubyte.gz a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845
+fashion_cnn_11_0 22 [0.658, 0.652, 0.704]
+fashion_cnn_23_0 27 [0.576, 0.57, 0.602]
+fashion_cnn_37_0 22 [0.722, 0.718, 0.726]
+fashion_cnn_53_0 27 [0.678, 0.678, 0.742]
+fashion_cnn_71_0 31 [0.664, 0.662, 0.72]
+fashion_mlp_11_0 32 [0.62, 0.614, 0.492]
+fashion_mlp_23_0 32 [0.564, 0.564, 0.542]
+fashion_mlp_37_0 32 [0.648, 0.644, 0.67]
+fashion_mlp_53_0 32 [0.61, 0.608, 0.482]
+fashion_mlp_71_0 32 [0.63, 0.63, 0.588]

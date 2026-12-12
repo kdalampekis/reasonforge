@@ -1,0 +1,31 @@
+11 geometry
+23 geometry
+37 geometry
+globally invariant 53 step [0, -270, 0, -939, -1301, -95, 0, 0, -973] class counts [4096] edits 1775
+53 geometry
+71 geometry
+Operator equivalence multi
+data/mnist/train-images-idx3-ubyte.gz 440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609
+data/mnist/train-labels-idx1-ubyte.gz 3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c
+mnist_cnn_11_0 patches replayed
+mnist_cnn_23_0 patches replayed
+mnist_cnn_37_0 patches replayed
+mnist_cnn_53_0 patches replayed
+mnist_cnn_71_0 patches replayed
+mnist_mlp_11_0 patches replayed
+mnist_mlp_23_0 patches replayed
+mnist_mlp_37_0 patches replayed
+mnist_mlp_53_0 patches replayed
+mnist_mlp_71_0 patches replayed
+data/fashion/train-images-idx3-ubyte.gz 3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84
+data/fashion/train-labels-idx1-ubyte.gz a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845
+fashion_cnn_11_0 patches replayed
+fashion_cnn_23_0 patches replayed
+fashion_cnn_37_0 patches replayed
+fashion_cnn_53_0 patches replayed
+fashion_cnn_71_0 patches replayed
+fashion_mlp_11_0 patches replayed
+fashion_mlp_23_0 patches replayed
+fashion_mlp_37_0 patches replayed
+fashion_mlp_53_0 patches replayed
+fashion_mlp_71_0 patches replayed

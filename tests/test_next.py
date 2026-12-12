@@ -181,3 +181,20 @@ def test_operator_end_to_end(pilot):
     (folder / "multi.pt").write_bytes(b"corrupt")
     with pytest.raises(ValueError, match="tampered"):
         run(pilot, b, DeterministicPolicy())
+
+
+def test_dual_condition_and_pareto():
+    from fractions import Fraction
+
+    from dual import validate
+    from next_tables import pareto
+
+    assert validate([[1], [-1]], [0, -1], [Fraction(1), Fraction(1)])
+    assert not validate([[1], [-1]], [0, 1], [Fraction(1), Fraction(1)])
+    assert not validate([[1], [1]], [-1, -1], [Fraction(1), Fraction(1)])
+    assert pareto(np.array([[1, 2], [2, 1], [2, 2], [1, 2]])).tolist() == [
+        True,
+        True,
+        False,
+        True,
+    ]

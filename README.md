@@ -43,3 +43,11 @@ The original research scope, all experiment IDs, and references remain in §§8�
 ## P3 research release
 
 Read the [P3 research report](results/p3/report.md), [paired comparisons](results/p3/tables.md) and [reproduction guide](docs/p3-reproduction.md). The expanded study covers multi-reason, iterative, complete, dependency, influence, constrained and hybrid repairs, decision-by-decision audits, MNIST and Fashion-MNIST. The offline pilot above remains unchanged. P3 image experiments require the separate training-only dataset fetch described in the guide.
+
+## Repair geometry and offline operator pilot
+
+- [Research findings, counterexamples and proof boundaries](results/next/report.md)
+- [All measured comparisons](results/next/tables.md) and [experiment status](docs/experiment_catalog.md)
+- [Reproduction and evidence guide](docs/next-reproduction.md)
+
+With the original D0 pilot artifacts present, run `uv run --offline python -m reasonforge.lab.operators` to execute the bounded deterministic policy. It validates evidence, trains real candidates, evaluates on development sources and resumes completed results with hash checks. No API key or agent subscription is required.

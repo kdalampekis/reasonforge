@@ -1,0 +1,2982 @@
+[
+  {
+    "base": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          863,
+          0.7508690614136733
+        ],
+        [
+          0,
+          true,
+          137,
+          1.0
+        ],
+        [
+          1,
+          false,
+          882,
+          0.8537414965986394
+        ],
+        [
+          1,
+          true,
+          118,
+          1.0
+        ]
+      ],
+      "iid": 0.998,
+      "independent": 0.828,
+      "macro_f1": 0.8276813828769394,
+      "new_failures": [],
+      "precision": [
+        0.8588621444201313,
+        0.8020257826887661
+      ],
+      "recall": [
+        0.785,
+        0.871
+      ],
+      "reverse": 0.371,
+      "worst": 0.7508690614136733
+    },
+    "conflict": [
+      "negative_0",
+      "invariant",
+      "positive_256"
+    ],
+    "diagnosis": {
+      "condition": 3.7358768612286726,
+      "cosine": 0.2312605082988739,
+      "layers": [
+        [
+          0.2724441885948181,
+          7.996084690093994,
+          0.03937326744198799
+        ],
+        [
+          0.34609395265579224,
+          3.1707992553710938,
+          0.027642419561743736
+        ],
+        [
+          -0.13203537464141846,
+          2.777238607406616,
+          0.019886408001184464
+        ]
+      ],
+      "neurons": [
+        {
+          "changed": 207,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.09775951504707336
+        },
+        {
+          "changed": 355,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 1,
+          "variance": 0.07680697739124298
+        },
+        {
+          "changed": 176,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 2,
+          "variance": 0.010971968062222004
+        },
+        {
+          "changed": 459,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 8,
+          "unit": 3,
+          "variance": 0.013922862708568573
+        },
+        {
+          "changed": 361,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 4,
+          "variance": 0.04715617001056671
+        },
+        {
+          "changed": 254,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 5,
+          "variance": 0.06538908183574677
+        },
+        {
+          "changed": 233,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.1454889178276062
+        },
+        {
+          "changed": 521,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 7,
+          "variance": 0.025963719934225082
+        },
+        {
+          "changed": 487,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 8,
+          "variance": 0.007406255230307579
+        },
+        {
+          "changed": 198,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 9,
+          "variance": 0.06493528932332993
+        },
+        {
+          "changed": 325,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 10,
+          "variance": 0.1049896776676178
+        },
+        {
+          "changed": 188,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 11,
+          "variance": 0.06678695976734161
+        },
+        {
+          "changed": 164,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 12,
+          "variance": 0.1447923481464386
+        },
+        {
+          "changed": 376,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 13,
+          "variance": 0.011427627876400948
+        },
+        {
+          "changed": 80,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 14,
+          "variance": 0.04390166699886322
+        },
+        {
+          "changed": 320,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 15,
+          "variance": 0.04897405952215195
+        },
+        {
+          "changed": 433,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 1,
+          "unit": 0,
+          "variance": 0.5335933566093445
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 1,
+          "variance": 0.0
+        },
+        {
+          "changed": 356,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 1,
+          "unit": 2,
+          "variance": 0.37667879462242126
+        },
+        {
+          "changed": 364,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 1,
+          "unit": 3,
+          "variance": 0.291446328163147
+        },
+        {
+          "changed": 505,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 2,
+          "unit": 4,
+          "variance": 0.2363266944885254
+        },
+        {
+          "changed": 1607,
+          "corrected": 8,
+          "invariant": false,
+          "layer": 2,
+          "lost": 72,
+          "unit": 5,
+          "variance": 0.47077134251594543
+        },
+        {
+          "changed": 353,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 1,
+          "unit": 6,
+          "variance": 0.2696656286716461
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 7,
+          "variance": 0.0
+        }
+      ],
+      "top": [
+        4020,
+        3529,
+        2031,
+        4079,
+        1839,
+        3887,
+        1967,
+        4015,
+        3903,
+        1999,
+        4047,
+        3855,
+        1855,
+        2015,
+        4063,
+        1807,
+        3999,
+        1951,
+        3871,
+        3823,
+        2027,
+        3947,
+        4075,
+        1823,
+        3759,
+        1963,
+        4011,
+        3883,
+        1899,
+        4091,
+        4043,
+        1995
+      ]
+    },
+    "rules": [
+      {
+        "fixed": [
+          1,
+          2,
+          3
+        ],
+        "label": 0,
+        "sample": 0
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "label": 0,
+        "sample": 20
+      },
+      {
+        "fixed": [
+          1,
+          3,
+          4
+        ],
+        "label": 0,
+        "sample": 36
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "label": 0,
+        "sample": 40
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "label": 0,
+        "sample": 52
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5,
+          7
+        ],
+        "label": 0,
+        "sample": 88
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "label": 0,
+        "sample": 136
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        "label": 0,
+        "sample": 152
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        "label": 1,
+        "sample": 299
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "label": 1,
+        "sample": 1143
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "label": 1,
+        "sample": 1531
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label": 1,
+        "sample": 1551
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "label": 1,
+        "sample": 1671
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "label": 1,
+        "sample": 1879
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": 1,
+        "sample": 1917
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "label": 1,
+        "sample": 1981
+      }
+    ],
+    "solver": {
+      "core": [
+        "label_28",
+        "label_0",
+        "label_1",
+        "label_6",
+        "label_26",
+        "pair_0_1_1793",
+        "pair_0_6_262",
+        "pair_0_10_266",
+        "pair_0_22_278",
+        "pair_1_10_522",
+        "pair_1_22_2070",
+        "pair_1_284_28"
+      ],
+      "ms": 1500,
+      "required": [
+        28,
+        0,
+        1,
+        2,
+        6,
+        9,
+        16,
+        18,
+        20,
+        21,
+        25,
+        26,
+        32,
+        34,
+        36,
+        37,
+        40
+      ],
+      "rounds": [
+        {
+          "elapsed": 0.015906416811048985,
+          "outcome": "sat",
+          "pairs": [
+            [
+              1,
+              1793
+            ],
+            [
+              2,
+              770
+            ],
+            [
+              4,
+              772
+            ],
+            [
+              5,
+              261
+            ],
+            [
+              6,
+              262
+            ],
+            [
+              8,
+              776
+            ],
+            [
+              9,
+              265
+            ],
+            [
+              10,
+              266
+            ],
+            [
+              16,
+              3856
+            ],
+            [
+              17,
+              785
+            ],
+            [
+              18,
+              786
+            ],
+            [
+              20,
+              788
+            ],
+            [
+              21,
+              277
+            ],
+            [
+              22,
+              278
+            ],
+            [
+              24,
+              792
+            ],
+            [
+              25,
+              281
+            ]
+          ],
+          "query": "8841d7c8517f459ee6bfe7f0a900b61ab3e769a2408dc8e7d524ced646daed43",
+          "step": [
+            1,
+            1840,
+            1,
+            -614,
+            1,
+            376,
+            55,
+            1101,
+            107
+          ],
+          "violating": 83
+        },
+        {
+          "elapsed": 0.07926600007340312,
+          "outcome": "sat",
+          "pairs": [
+            [
+              259,
+              3
+            ],
+            [
+              4,
+              1284
+            ],
+            [
+              5,
+              2053
+            ],
+            [
+              9,
+              521
+            ],
+            [
+              10,
+              522
+            ],
+            [
+              16,
+              1808
+            ],
+            [
+              18,
+              3090
+            ],
+            [
+              275,
+              19
+            ],
+            [
+              20,
+              276
+            ],
+            [
+              22,
+              2070
+            ],
+            [
+              24,
+              1560
+            ],
+            [
+              25,
+              537
+            ],
+            [
+              26,
+              282
+            ],
+            [
+              284,
+              28
+            ],
+            [
+              34,
+              546
+            ],
+            [
+              40,
+              2600
+            ]
+          ],
+          "query": "d15ad3108f9b589bef6b76533ba817319b94bca643b698e2fef87211d1425458",
+          "step": [
+            -617,
+            1,
+            1,
+            1,
+            757,
+            376,
+            -2235,
+            1,
+            107
+          ],
+          "violating": 77
+        },
+        {
+          "elapsed": 0.06860320828855038,
+          "outcome": "unsat",
+          "query": "97234b9e18eb7150cb1fa173daae0d89119b971d26cdcd4f45c10a0ec08a12e2"
+        }
+      ],
+      "status": "INFEASIBLE_WITHIN_CAP",
+      "z3": "5.5.0"
+    }
+  },
+  {
+    "base": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          882,
+          0.8809523809523809
+        ],
+        [
+          0,
+          true,
+          118,
+          1.0
+        ],
+        [
+          1,
+          false,
+          888,
+          0.8648648648648649
+        ],
+        [
+          1,
+          true,
+          112,
+          1.0
+        ]
+      ],
+      "iid": 0.999,
+      "independent": 0.8875,
+      "macro_f1": 0.8874936715190229,
+      "new_failures": [],
+      "precision": [
+        0.8817733990147784,
+        0.8934010152284264
+      ],
+      "recall": [
+        0.895,
+        0.88
+      ],
+      "reverse": 0.464,
+      "worst": 0.8648648648648649
+    },
+    "conflict": [
+      "negative_0",
+      "positive_256",
+      "invariant"
+    ],
+    "diagnosis": {
+      "condition": 3.4870397063551315,
+      "cosine": 0.38152769207954407,
+      "layers": [
+        [
+          0.3164062201976776,
+          9.679019927978516,
+          0.022724304348230362
+        ],
+        [
+          0.7775428295135498,
+          5.951643943786621,
+          0.006914990954101086
+        ],
+        [
+          0.4137173593044281,
+          5.439422607421875,
+          0.009463808499276638
+        ]
+      ],
+      "neurons": [
+        {
+          "changed": 314,
+          "corrected": 6,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 0,
+          "variance": 0.023877352476119995
+        },
+        {
+          "changed": 315,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 8,
+          "unit": 1,
+          "variance": 0.02185547724366188
+        },
+        {
+          "changed": 448,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 2,
+          "variance": 0.03160136193037033
+        },
+        {
+          "changed": 170,
+          "corrected": 7,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 3,
+          "variance": 0.13244909048080444
+        },
+        {
+          "changed": 268,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 4,
+          "variance": 0.05856068432331085
+        },
+        {
+          "changed": 353,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 5,
+          "variance": 0.054964665323495865
+        },
+        {
+          "changed": 123,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.05127447471022606
+        },
+        {
+          "changed": 61,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 7,
+          "variance": 0.029057471081614494
+        },
+        {
+          "changed": 176,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 8,
+          "variance": 0.07376715540885925
+        },
+        {
+          "changed": 375,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 9,
+          "variance": 0.045332759618759155
+        },
+        {
+          "changed": 459,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 4,
+          "unit": 10,
+          "variance": 0.04843100160360336
+        },
+        {
+          "changed": 559,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 23,
+          "unit": 11,
+          "variance": 0.004055931232869625
+        },
+        {
+          "changed": 354,
+          "corrected": 7,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 12,
+          "variance": 0.10003051161766052
+        },
+        {
+          "changed": 210,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 13,
+          "variance": 0.03427223488688469
+        },
+        {
+          "changed": 516,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 14,
+          "variance": 0.058912746608257294
+        },
+        {
+          "changed": 262,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 5,
+          "unit": 15,
+          "variance": 0.010453238151967525
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.0
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 1,
+          "variance": 2.2357870221867415e-08
+        },
+        {
+          "changed": 368,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 2,
+          "unit": 2,
+          "variance": 0.2827402949333191
+        },
+        {
+          "changed": 491,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 4,
+          "unit": 3,
+          "variance": 0.42462554574012756
+        },
+        {
+          "changed": 414,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 4,
+          "unit": 4,
+          "variance": 0.2849060297012329
+        },
+        {
+          "changed": 1474,
+          "corrected": 15,
+          "invariant": false,
+          "layer": 2,
+          "lost": 52,
+          "unit": 5,
+          "variance": 0.6281238198280334
+        },
+        {
+          "changed": 465,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 3,
+          "unit": 6,
+          "variance": 0.5175719261169434
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 7,
+          "variance": 0.0
+        }
+      ],
+      "top": [
+        2173,
+        387,
+        2087,
+        3203,
+        892,
+        119,
+        3548,
+        3484,
+        1651,
+        3719,
+        4092,
+        4060,
+        2012,
+        4012,
+        3996,
+        1964,
+        1948,
+        4075,
+        4091,
+        3964,
+        1987,
+        1859,
+        3932,
+        1884,
+        1795,
+        4035,
+        1923,
+        3907,
+        2044,
+        1063,
+        3947,
+        1916
+      ]
+    },
+    "rules": [
+      {
+        "fixed": [
+          0,
+          1,
+          2
+        ],
+        "label": 0,
+        "sample": 0
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "label": 0,
+        "sample": 1
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3
+        ],
+        "label": 0,
+        "sample": 2
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3
+        ],
+        "label": 0,
+        "sample": 20
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "label": 1,
+        "sample": 119
+      },
+      {
+        "fixed": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "label": 0,
+        "sample": 133
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "label": 0,
+        "sample": 233
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "label": 1,
+        "sample": 1063
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "label": 1,
+        "sample": 1799
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "label": 1,
+        "sample": 1806
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label": 1,
+        "sample": 1807
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "label": 1,
+        "sample": 1837
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "label": 1,
+        "sample": 1902
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "label": 1,
+        "sample": 1917
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "label": 1,
+        "sample": 1966
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": 1,
+        "sample": 1981
+      }
+    ],
+    "solver": {
+      "detail": "canceled",
+      "ms": 1500,
+      "required": [
+        75,
+        0,
+        1,
+        2,
+        6,
+        9,
+        16,
+        18,
+        20,
+        21,
+        25,
+        26,
+        32,
+        34,
+        36,
+        37,
+        40
+      ],
+      "rounds": [
+        {
+          "elapsed": 0.004973916802555323,
+          "outcome": "sat",
+          "pairs": [
+            [
+              3,
+              259
+            ],
+            [
+              5,
+              1797
+            ],
+            [
+              6,
+              1798
+            ],
+            [
+              9,
+              777
+            ],
+            [
+              10,
+              1546
+            ],
+            [
+              12,
+              268
+            ],
+            [
+              17,
+              1297
+            ],
+            [
+              21,
+              1301
+            ],
+            [
+              22,
+              1302
+            ],
+            [
+              25,
+              793
+            ],
+            [
+              26,
+              1306
+            ],
+            [
+              28,
+              284
+            ],
+            [
+              33,
+              1825
+            ],
+            [
+              35,
+              291
+            ],
+            [
+              37,
+              1317
+            ],
+            [
+              38,
+              1318
+            ]
+          ],
+          "query": "a447423603452fdea58b87a6c99ddc35d821864b11066dbe6d141d023925cba5",
+          "step": [
+            0,
+            -2623,
+            0,
+            0,
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          "violating": 126
+        },
+        {
+          "elapsed": 1.3417156250216067,
+          "outcome": "sat",
+          "pairs": [
+            [
+              6,
+              3846
+            ],
+            [
+              12,
+              2060
+            ],
+            [
+              21,
+              2069
+            ],
+            [
+              278,
+              22
+            ],
+            [
+              2339,
+              35
+            ],
+            [
+              38,
+              1830
+            ],
+            [
+              43,
+              555
+            ],
+            [
+              44,
+              1836
+            ],
+            [
+              48,
+              2096
+            ],
+            [
+              50,
+              2098
+            ],
+            [
+              52,
+              2100
+            ],
+            [
+              53,
+              1333
+            ],
+            [
+              54,
+              566
+            ],
+            [
+              56,
+              2104
+            ],
+            [
+              59,
+              571
+            ],
+            [
+              60,
+              572
+            ]
+          ],
+          "query": "9b9c1ff72628b7e9c75aeb69abbfed15937696b418588dce96d437e13ad01e76",
+          "step": [
+            2,
+            1,
+            154,
+            -1873,
+            1130,
+            438,
+            1,
+            1,
+            -495
+          ],
+          "violating": 87
+        },
+        {
+          "elapsed": 1.515919332858175,
+          "outcome": "unknown",
+          "query": "b0312393ffffc4097bc9a2f05220e310ee113201be2af47e93b02cddbf0473a7"
+        }
+      ],
+      "status": "UNKNOWN",
+      "z3": "5.5.0"
+    }
+  },
+  {
+    "base": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          873,
+          0.7754868270332188
+        ],
+        [
+          0,
+          true,
+          127,
+          1.0
+        ],
+        [
+          1,
+          false,
+          856,
+          0.8901869158878505
+        ],
+        [
+          1,
+          true,
+          144,
+          1.0
+        ]
+      ],
+      "iid": 0.999,
+      "independent": 0.855,
+      "macro_f1": 0.8546218714877396,
+      "new_failures": [],
+      "precision": [
+        0.8953229398663697,
+        0.822141560798548
+      ],
+      "recall": [
+        0.804,
+        0.906
+      ],
+      "reverse": 0.3815,
+      "worst": 0.7754868270332188
+    },
+    "conflict": [
+      "positive_256",
+      "negative_0",
+      "invariant"
+    ],
+    "diagnosis": {
+      "condition": 1.6501488550576142,
+      "cosine": 0.5179505944252014,
+      "layers": [
+        [
+          0.5699279308319092,
+          11.745584487915039,
+          0.014008816331624985
+        ],
+        [
+          0.6290430426597595,
+          3.8744170665740967,
+          0.004515158943831921
+        ],
+        [
+          -0.30463317036628723,
+          2.5083885192871094,
+          0.004771064966917038
+        ]
+      ],
+      "neurons": [
+        {
+          "changed": 177,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.06191776320338249
+        },
+        {
+          "changed": 454,
+          "corrected": 9,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 1,
+          "variance": 0.10556758940219879
+        },
+        {
+          "changed": 706,
+          "corrected": 10,
+          "invariant": false,
+          "layer": 0,
+          "lost": 7,
+          "unit": 2,
+          "variance": 0.08983200788497925
+        },
+        {
+          "changed": 330,
+          "corrected": 9,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 3,
+          "variance": 0.07978952676057816
+        },
+        {
+          "changed": 745,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 19,
+          "unit": 4,
+          "variance": 0.024444926530122757
+        },
+        {
+          "changed": 156,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 5,
+          "variance": 0.006858428940176964
+        },
+        {
+          "changed": 16,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.01879759132862091
+        },
+        {
+          "changed": 154,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 7,
+          "variance": 0.027659978717565536
+        },
+        {
+          "changed": 186,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 8,
+          "variance": 0.10284532606601715
+        },
+        {
+          "changed": 292,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 9,
+          "variance": 0.027060534805059433
+        },
+        {
+          "changed": 71,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 10,
+          "variance": 0.04244551062583923
+        },
+        {
+          "changed": 325,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 11,
+          "variance": 0.03954698517918587
+        },
+        {
+          "changed": 22,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 12,
+          "variance": 0.013378765434026718
+        },
+        {
+          "changed": 148,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 13,
+          "variance": 0.07012748718261719
+        },
+        {
+          "changed": 374,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 14,
+          "variance": 0.0880158394575119
+        },
+        {
+          "changed": 295,
+          "corrected": 3,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 15,
+          "variance": 0.03495297580957413
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.0
+        },
+        {
+          "changed": 509,
+          "corrected": 10,
+          "invariant": false,
+          "layer": 2,
+          "lost": 4,
+          "unit": 1,
+          "variance": 0.5941457152366638
+        },
+        {
+          "changed": 264,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 2,
+          "variance": 0.13231982290744781
+        },
+        {
+          "changed": 184,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 3,
+          "variance": 0.2157905101776123
+        },
+        {
+          "changed": 750,
+          "corrected": 10,
+          "invariant": false,
+          "layer": 2,
+          "lost": 6,
+          "unit": 4,
+          "variance": 0.7588140964508057
+        },
+        {
+          "changed": 282,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 5,
+          "variance": 0.17520055174827576
+        },
+        {
+          "changed": 160,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.14265155792236328
+        },
+        {
+          "changed": 251,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 7,
+          "variance": 0.19884571433067322
+        }
+      ],
+      "top": [
+        1908,
+        1545,
+        3348,
+        2937,
+        856,
+        3158,
+        1114,
+        3717,
+        2506,
+        3829,
+        3700,
+        2170,
+        3044,
+        122,
+        2090,
+        488,
+        2297,
+        42,
+        2073,
+        249,
+        153,
+        233,
+        2281,
+        2201,
+        324,
+        2105,
+        2057,
+        2169,
+        2153,
+        1076,
+        2106,
+        2121
+      ]
+    },
+    "rules": [
+      {
+        "fixed": [
+          0,
+          1,
+          3
+        ],
+        "label": 0,
+        "sample": 0
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3
+        ],
+        "label": 0,
+        "sample": 1
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "label": 1,
+        "sample": 39
+      },
+      {
+        "fixed": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "label": 0,
+        "sample": 117
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "label": 1,
+        "sample": 123
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "label": 1,
+        "sample": 669
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "label": 1,
+        "sample": 1134
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label": 1,
+        "sample": 1247
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "label": 1,
+        "sample": 1799
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "label": 1,
+        "sample": 1803
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        "label": 1,
+        "sample": 1805
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "label": 1,
+        "sample": 1995
+      }
+    ],
+    "solver": {
+      "detail": "canceled",
+      "ms": 1500,
+      "required": [
+        3864,
+        0,
+        1,
+        2,
+        6,
+        9,
+        16,
+        18,
+        20,
+        21,
+        25,
+        26,
+        32,
+        34,
+        36,
+        37,
+        39
+      ],
+      "rounds": [
+        {
+          "elapsed": 0.004736083094030619,
+          "outcome": "sat",
+          "pairs": [
+            [
+              2,
+              1794
+            ],
+            [
+              3,
+              259
+            ],
+            [
+              6,
+              774
+            ],
+            [
+              8,
+              1800
+            ],
+            [
+              9,
+              1289
+            ],
+            [
+              10,
+              778
+            ],
+            [
+              12,
+              268
+            ],
+            [
+              13,
+              269
+            ],
+            [
+              14,
+              270
+            ],
+            [
+              18,
+              1810
+            ],
+            [
+              19,
+              275
+            ],
+            [
+              22,
+              790
+            ],
+            [
+              23,
+              279
+            ],
+            [
+              25,
+              1305
+            ],
+            [
+              26,
+              1818
+            ],
+            [
+              27,
+              283
+            ]
+          ],
+          "query": "a4918f35db211b1e3773f95c301803cc95169bd54968b0f769ec241c5eb802ee",
+          "step": [
+            0,
+            -146,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "violating": 146
+        },
+        {
+          "elapsed": 1.5109296669252217,
+          "outcome": "unknown",
+          "query": "2168fb287bf37a70af7b41d2d552ac7f6f80c652efe62296ad9b5e048e5a1520"
+        }
+      ],
+      "status": "UNKNOWN",
+      "z3": "5.5.0"
+    }
+  },
+  {
+    "base": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          895,
+          0.7921787709497207
+        ],
+        [
+          0,
+          true,
+          105,
+          1.0
+        ],
+        [
+          1,
+          false,
+          894,
+          0.7472035794183445
+        ],
+        [
+          1,
+          true,
+          106,
+          1.0
+        ]
+      ],
+      "iid": 1.0,
+      "independent": 0.794,
+      "macro_f1": 0.7939175670268108,
+      "new_failures": [],
+      "precision": [
+        0.7826923076923077,
+        0.80625
+      ],
+      "recall": [
+        0.814,
+        0.774
+      ],
+      "reverse": 0.278,
+      "worst": 0.7472035794183445
+    },
+    "conflict": [
+      "invariant",
+      "negative_0",
+      "positive_256"
+    ],
+    "diagnosis": {
+      "condition": 2.078066840450823,
+      "cosine": 0.3488924503326416,
+      "layers": [
+        [
+          0.631115734577179,
+          8.854795455932617,
+          0.010240528732538223
+        ],
+        [
+          0.6372523307800293,
+          2.2779054641723633,
+          0.00340252579189837
+        ],
+        [
+          -0.39805617928504944,
+          1.1674429178237915,
+          0.013605580665171146
+        ]
+      ],
+      "neurons": [
+        {
+          "changed": 35,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.02125094085931778
+        },
+        {
+          "changed": 204,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 1,
+          "variance": 0.03214645013213158
+        },
+        {
+          "changed": 72,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 2,
+          "variance": 0.035841602832078934
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 3,
+          "variance": 0.00016379680891986936
+        },
+        {
+          "changed": 571,
+          "corrected": 3,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 4,
+          "variance": 0.02931916154921055
+        },
+        {
+          "changed": 107,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 5,
+          "variance": 0.025922229513525963
+        },
+        {
+          "changed": 221,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.09010876715183258
+        },
+        {
+          "changed": 694,
+          "corrected": 8,
+          "invariant": false,
+          "layer": 0,
+          "lost": 4,
+          "unit": 7,
+          "variance": 0.06529994308948517
+        },
+        {
+          "changed": 435,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 8,
+          "variance": 0.10105748474597931
+        },
+        {
+          "changed": 423,
+          "corrected": 3,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 9,
+          "variance": 0.0647408589720726
+        },
+        {
+          "changed": 103,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 10,
+          "variance": 0.051510248333215714
+        },
+        {
+          "changed": 456,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 11,
+          "variance": 0.053861767053604126
+        },
+        {
+          "changed": 545,
+          "corrected": 6,
+          "invariant": false,
+          "layer": 0,
+          "lost": 10,
+          "unit": 12,
+          "variance": 0.009607959538698196
+        },
+        {
+          "changed": 105,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 13,
+          "variance": 0.023171711713075638
+        },
+        {
+          "changed": 581,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 14,
+          "variance": 0.041649363934993744
+        },
+        {
+          "changed": 192,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 15,
+          "variance": 0.02099744789302349
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 0,
+          "variance": 0.0
+        },
+        {
+          "changed": 66,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 1,
+          "variance": 0.2607100009918213
+        },
+        {
+          "changed": 119,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 2,
+          "variance": 0.23414716124534607
+        },
+        {
+          "changed": 148,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 3,
+          "variance": 0.25984081625938416
+        },
+        {
+          "changed": 146,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 4,
+          "variance": 0.30511975288391113
+        },
+        {
+          "changed": 134,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 5,
+          "variance": 0.3070542514324188
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 6,
+          "variance": 0.0
+        },
+        {
+          "changed": 114,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 7,
+          "variance": 0.22513356804847717
+        }
+      ],
+      "top": [
+        203,
+        1180,
+        2859,
+        3091,
+        2160,
+        2080,
+        112,
+        2104,
+        2088,
+        2208,
+        2224,
+        2272,
+        32,
+        2084,
+        224,
+        176,
+        2152,
+        36,
+        2128,
+        160,
+        2100,
+        2064,
+        56,
+        52,
+        2164,
+        2048,
+        2136,
+        2082,
+        80,
+        116,
+        2200,
+        104
+      ]
+    },
+    "rules": [
+      {
+        "fixed": [
+          0,
+          1,
+          2
+        ],
+        "label": 0,
+        "sample": 0
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "label": 0,
+        "sample": 1
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "label": 0,
+        "sample": 9
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          5,
+          7
+        ],
+        "label": 0,
+        "sample": 25
+      },
+      {
+        "fixed": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "label": 0,
+        "sample": 34
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "label": 0,
+        "sample": 36
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": 0,
+        "sample": 228
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label": 1,
+        "sample": 1807
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "label": 1,
+        "sample": 2007
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": 1,
+        "sample": 2014
+      }
+    ],
+    "solver": {
+      "ms": 1500,
+      "required": [
+        1814,
+        0,
+        1,
+        2,
+        6,
+        9,
+        16,
+        18,
+        20,
+        21,
+        25,
+        26,
+        32,
+        34,
+        36,
+        37,
+        40
+      ],
+      "rounds": [
+        {
+          "elapsed": 0.004699707962572575,
+          "outcome": "sat",
+          "pairs": [],
+          "query": "9df1ba520322af5270aeb3559ea5341da40a080f5baad60061eddcc7fcf7c983",
+          "step": [
+            0,
+            -270,
+            0,
+            -939,
+            -1301,
+            -95,
+            0,
+            0,
+            -973
+          ],
+          "violating": 0
+        }
+      ],
+      "status": "PROVED",
+      "z3": "5.5.0"
+    }
+  },
+  {
+    "base": {
+      "drift": 0.0,
+      "groups": [
+        [
+          0,
+          false,
+          878,
+          0.714123006833713
+        ],
+        [
+          0,
+          true,
+          122,
+          1.0
+        ],
+        [
+          1,
+          false,
+          854,
+          0.8208430913348946
+        ],
+        [
+          1,
+          true,
+          146,
+          1.0
+        ]
+      ],
+      "iid": 0.997,
+      "independent": 0.798,
+      "macro_f1": 0.7975138307075289,
+      "new_failures": [],
+      "precision": [
+        0.8303769401330376,
+        0.7714025500910747
+      ],
+      "recall": [
+        0.749,
+        0.847
+      ],
+      "reverse": 0.3985,
+      "worst": 0.714123006833713
+    },
+    "conflict": [
+      "positive_256",
+      "negative_0",
+      "invariant"
+    ],
+    "diagnosis": {
+      "condition": 3.3959369280152707,
+      "cosine": -0.714744508266449,
+      "layers": [
+        [
+          -0.541877269744873,
+          14.590714454650879,
+          0.06260392814874649
+        ],
+        [
+          -0.9538962841033936,
+          9.512853622436523,
+          0.04796498268842697
+        ],
+        [
+          -0.975626528263092,
+          6.314647197723389,
+          0.031748898327350616
+        ]
+      ],
+      "neurons": [
+        {
+          "changed": 590,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 7,
+          "unit": 0,
+          "variance": 0.056995511054992676
+        },
+        {
+          "changed": 537,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 8,
+          "unit": 1,
+          "variance": 0.023102162405848503
+        },
+        {
+          "changed": 314,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 2,
+          "unit": 2,
+          "variance": 0.039983004331588745
+        },
+        {
+          "changed": 639,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 11,
+          "unit": 3,
+          "variance": 0.04756408929824829
+        },
+        {
+          "changed": 459,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 4,
+          "variance": 0.04315412789583206
+        },
+        {
+          "changed": 527,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 7,
+          "unit": 5,
+          "variance": 0.03990956023335457
+        },
+        {
+          "changed": 289,
+          "corrected": 3,
+          "invariant": false,
+          "layer": 0,
+          "lost": 4,
+          "unit": 6,
+          "variance": 0.02669338509440422
+        },
+        {
+          "changed": 227,
+          "corrected": 3,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 7,
+          "variance": 0.05713628605008125
+        },
+        {
+          "changed": 139,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 8,
+          "variance": 0.02071979083120823
+        },
+        {
+          "changed": 429,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 0,
+          "lost": 4,
+          "unit": 9,
+          "variance": 0.09499409794807434
+        },
+        {
+          "changed": 354,
+          "corrected": 1,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 10,
+          "variance": 0.030518822371959686
+        },
+        {
+          "changed": 346,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 0,
+          "lost": 4,
+          "unit": 11,
+          "variance": 0.04779202491044998
+        },
+        {
+          "changed": 138,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 12,
+          "variance": 0.07859497517347336
+        },
+        {
+          "changed": 173,
+          "corrected": 2,
+          "invariant": false,
+          "layer": 0,
+          "lost": 1,
+          "unit": 13,
+          "variance": 0.05482017993927002
+        },
+        {
+          "changed": 67,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 0,
+          "unit": 14,
+          "variance": 0.060700953006744385
+        },
+        {
+          "changed": 282,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 0,
+          "lost": 3,
+          "unit": 15,
+          "variance": 0.00046842641313560307
+        },
+        {
+          "changed": 565,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 2,
+          "lost": 8,
+          "unit": 0,
+          "variance": 0.3722594380378723
+        },
+        {
+          "changed": 1304,
+          "corrected": 5,
+          "invariant": false,
+          "layer": 2,
+          "lost": 41,
+          "unit": 1,
+          "variance": 0.49624407291412354
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 2,
+          "variance": 0.0
+        },
+        {
+          "changed": 370,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 6,
+          "unit": 3,
+          "variance": 0.21066269278526306
+        },
+        {
+          "changed": 0,
+          "corrected": 0,
+          "invariant": false,
+          "layer": 2,
+          "lost": 0,
+          "unit": 4,
+          "variance": 0.0
+        },
+        {
+          "changed": 284,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 3,
+          "unit": 5,
+          "variance": 0.25333112478256226
+        },
+        {
+          "changed": 322,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 4,
+          "unit": 6,
+          "variance": 0.42000913619995117
+        },
+        {
+          "changed": 364,
+          "corrected": 4,
+          "invariant": false,
+          "layer": 2,
+          "lost": 6,
+          "unit": 7,
+          "variance": 0.2664577066898346
+        }
+      ],
+      "top": [
+        3498,
+        629,
+        1702,
+        1353,
+        3590,
+        2033,
+        1670,
+        90,
+        1049,
+        2134,
+        86,
+        26,
+        154,
+        181,
+        122,
+        2214,
+        138,
+        2250,
+        2138,
+        2186,
+        3078,
+        21,
+        58,
+        186,
+        202,
+        2074,
+        2202,
+        2069,
+        42,
+        245,
+        170,
+        2170
+      ]
+    },
+    "rules": [
+      {
+        "fixed": [
+          1,
+          2,
+          3
+        ],
+        "label": 0,
+        "sample": 0
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "label": 0,
+        "sample": 40
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        "label": 0,
+        "sample": 68
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "label": 0,
+        "sample": 88
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "label": 1,
+        "sample": 159
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "label": 1,
+        "sample": 222
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "label": 1,
+        "sample": 1803
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "label": 1,
+        "sample": 1879
+      },
+      {
+        "fixed": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "label": 1,
+        "sample": 1995
+      },
+      {
+        "fixed": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "label": 1,
+        "sample": 2046
+      }
+    ],
+    "solver": {
+      "detail": "canceled",
+      "ms": 1500,
+      "required": [
+        790,
+        0,
+        1,
+        2,
+        6,
+        9,
+        16,
+        18,
+        20,
+        21,
+        25,
+        26,
+        32,
+        34,
+        36,
+        37,
+        40
+      ],
+      "rounds": [
+        {
+          "elapsed": 0.004876499995589256,
+          "outcome": "sat",
+          "pairs": [
+            [
+              3,
+              771
+            ],
+            [
+              5,
+              3845
+            ],
+            [
+              7,
+              775
+            ],
+            [
+              10,
+              778
+            ],
+            [
+              11,
+              267
+            ],
+            [
+              12,
+              780
+            ],
+            [
+              13,
+              781
+            ],
+            [
+              14,
+              782
+            ],
+            [
+              15,
+              271
+            ],
+            [
+              19,
+              787
+            ],
+            [
+              20,
+              3860
+            ],
+            [
+              21,
+              789
+            ],
+            [
+              22,
+              1814
+            ],
+            [
+              23,
+              279
+            ],
+            [
+              26,
+              794
+            ],
+            [
+              27,
+              283
+            ]
+          ],
+          "query": "f7478146f4ae2f7c0f35621ebba05ab48c3dab040733799cb7807e5a651a190f",
+          "step": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -642,
+            0,
+            0
+          ],
+          "violating": 131
+        },
+        {
+          "elapsed": 1.5106882089748979,
+          "outcome": "unknown",
+          "query": "8b2383b1164218e73e89e1f1f01662efbcfdd8e730cb989e1a5c09e6f4fa3e1e"
+        }
+      ],
+      "status": "UNKNOWN",
+      "z3": "5.5.0"
+    }
+  }
+]

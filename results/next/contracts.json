@@ -1,0 +1,975 @@
+{
+  "request": {
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "const": 1,
+        "default": 1,
+        "title": "Schema Version",
+        "type": "integer"
+      },
+      "tool": {
+        "title": "Tool",
+        "type": "string"
+      },
+      "method": {
+        "anyOf": [
+          {
+            "enum": [
+              "continued",
+              "multi",
+              "keep_1",
+              "hard",
+              "rank2",
+              "projected",
+              "distill"
+            ],
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Method"
+      }
+    },
+    "required": [
+      "tool"
+    ],
+    "title": "Request",
+    "type": "object"
+  },
+  "budget": {
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "const": 1,
+        "default": 1,
+        "title": "Schema Version",
+        "type": "integer"
+      },
+      "seed": {
+        "default": 11,
+        "enum": [
+          11,
+          23,
+          37,
+          53,
+          71
+        ],
+        "title": "Seed",
+        "type": "integer"
+      },
+      "calls": {
+        "default": 32,
+        "maximum": 40,
+        "minimum": 1,
+        "title": "Calls",
+        "type": "integer"
+      },
+      "jobs": {
+        "default": 3,
+        "maximum": 4,
+        "minimum": 1,
+        "title": "Jobs",
+        "type": "integer"
+      },
+      "updates": {
+        "default": 60,
+        "maximum": 60,
+        "minimum": 1,
+        "title": "Updates",
+        "type": "integer"
+      },
+      "seconds": {
+        "default": 120,
+        "maximum": 300,
+        "minimum": 1,
+        "title": "Seconds",
+        "type": "integer"
+      },
+      "rounds": {
+        "const": 1,
+        "default": 1,
+        "title": "Rounds",
+        "type": "integer"
+      },
+      "api_usd": {
+        "const": 0,
+        "default": 0,
+        "title": "Api Usd",
+        "type": "integer"
+      }
+    },
+    "title": "Budget",
+    "type": "object"
+  },
+  "proposal": {
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "const": 1,
+        "default": 1,
+        "title": "Schema Version",
+        "type": "integer"
+      },
+      "methods": {
+        "items": {
+          "enum": [
+            "continued",
+            "multi",
+            "keep_1",
+            "hard",
+            "rank2",
+            "projected",
+            "distill"
+          ],
+          "type": "string"
+        },
+        "maxItems": 4,
+        "minItems": 1,
+        "title": "Methods",
+        "type": "array"
+      }
+    },
+    "required": [
+      "methods"
+    ],
+    "title": "Proposal",
+    "type": "object"
+  },
+  "tools": {
+    "inspect_model": {
+      "role": "pi",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "domain": {
+            "title": "Domain",
+            "type": "string"
+          },
+          "precision": {
+            "const": "dyadic-256-first",
+            "default": "dyadic-256-first",
+            "title": "Precision",
+            "type": "string"
+          }
+        },
+        "required": [
+          "model",
+          "table",
+          "domain"
+        ],
+        "title": "Identity",
+        "type": "object"
+      }
+    },
+    "predict": {
+      "role": "xai",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "sample": {
+            "title": "Sample",
+            "type": "integer"
+          },
+          "label": {
+            "title": "Label",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "sample",
+          "label"
+        ],
+        "title": "Prediction",
+        "type": "object"
+      }
+    },
+    "extract_reason": {
+      "role": "xai",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "sample": {
+            "title": "Sample",
+            "type": "integer"
+          },
+          "label": {
+            "title": "Label",
+            "type": "integer"
+          },
+          "fixed": {
+            "items": {
+              "type": "integer"
+            },
+            "title": "Fixed",
+            "type": "array"
+          },
+          "values": {
+            "items": {
+              "type": "integer"
+            },
+            "title": "Values",
+            "type": "array"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sample",
+          "label",
+          "fixed",
+          "values",
+          "table"
+        ],
+        "title": "Explanation",
+        "type": "object"
+      }
+    },
+    "enumerate_reasons": {
+      "role": "xai",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "terms": {
+            "items": {
+              "items": {
+                "type": "integer"
+              },
+              "type": "array"
+            },
+            "title": "Terms",
+            "type": "array"
+          },
+          "complete": {
+            "title": "Complete",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "terms",
+          "complete"
+        ],
+        "title": "Family",
+        "type": "object"
+      }
+    },
+    "verify_property": {
+      "role": "verifier",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "PROVED",
+              "REFUTED",
+              "UNKNOWN",
+              "ERROR"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "query": {
+            "title": "Query",
+            "type": "string"
+          },
+          "backend": {
+            "title": "Backend",
+            "type": "string"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "witness": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Witness"
+          },
+          "detail": {
+            "default": "",
+            "title": "Detail",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "query",
+          "backend",
+          "seconds"
+        ],
+        "title": "Result",
+        "type": "object"
+      }
+    },
+    "diagnose_bias": {
+      "role": "verifier",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "PROVED",
+              "REFUTED"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "pair": {
+            "anyOf": [
+              {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ],
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pair"
+          }
+        },
+        "required": [
+          "table",
+          "status",
+          "pair"
+        ],
+        "title": "Diagnosis",
+        "type": "object"
+      }
+    },
+    "discover_counterexamples": {
+      "role": "counterexample",
+      "response": {
+        "$defs": {
+          "Witness": {
+            "additionalProperties": false,
+            "properties": {
+              "schema_version": {
+                "const": 1,
+                "default": 1,
+                "title": "Schema Version",
+                "type": "integer"
+              },
+              "row": {
+                "title": "Row",
+                "type": "integer"
+              },
+              "source": {
+                "title": "Source",
+                "type": "integer"
+              },
+              "truth": {
+                "title": "Truth",
+                "type": "integer"
+              },
+              "predicted": {
+                "title": "Predicted",
+                "type": "integer"
+              },
+              "matched": {
+                "items": {
+                  "type": "integer"
+                },
+                "title": "Matched",
+                "type": "array"
+              },
+              "split": {
+                "const": "repair",
+                "default": "repair",
+                "title": "Split",
+                "type": "string"
+              }
+            },
+            "required": [
+              "row",
+              "source",
+              "truth",
+              "predicted",
+              "matched"
+            ],
+            "title": "Witness",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "examples": {
+            "items": {
+              "$ref": "#/$defs/Witness"
+            },
+            "title": "Examples",
+            "type": "array"
+          },
+          "oracle": {
+            "const": "D0-v1",
+            "default": "D0-v1",
+            "title": "Oracle",
+            "type": "string"
+          }
+        },
+        "required": [
+          "examples"
+        ],
+        "title": "Evidence",
+        "type": "object"
+      }
+    },
+    "validate_semantics": {
+      "role": "domain",
+      "response": {
+        "$defs": {
+          "Witness": {
+            "additionalProperties": false,
+            "properties": {
+              "schema_version": {
+                "const": 1,
+                "default": 1,
+                "title": "Schema Version",
+                "type": "integer"
+              },
+              "row": {
+                "title": "Row",
+                "type": "integer"
+              },
+              "source": {
+                "title": "Source",
+                "type": "integer"
+              },
+              "truth": {
+                "title": "Truth",
+                "type": "integer"
+              },
+              "predicted": {
+                "title": "Predicted",
+                "type": "integer"
+              },
+              "matched": {
+                "items": {
+                  "type": "integer"
+                },
+                "title": "Matched",
+                "type": "array"
+              },
+              "split": {
+                "const": "repair",
+                "default": "repair",
+                "title": "Split",
+                "type": "string"
+              }
+            },
+            "required": [
+              "row",
+              "source",
+              "truth",
+              "predicted",
+              "matched"
+            ],
+            "title": "Witness",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "examples": {
+            "items": {
+              "$ref": "#/$defs/Witness"
+            },
+            "title": "Examples",
+            "type": "array"
+          },
+          "oracle": {
+            "const": "D0-v1",
+            "default": "D0-v1",
+            "title": "Oracle",
+            "type": "string"
+          }
+        },
+        "required": [
+          "examples"
+        ],
+        "title": "Evidence",
+        "type": "object"
+      }
+    },
+    "propose_training": {
+      "role": "neural",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "method": {
+            "enum": [
+              "continued",
+              "multi",
+              "keep_1",
+              "hard",
+              "rank2",
+              "projected",
+              "distill"
+            ],
+            "title": "Method",
+            "type": "string"
+          },
+          "parent": {
+            "title": "Parent",
+            "type": "string"
+          },
+          "evidence": {
+            "title": "Evidence",
+            "type": "string"
+          },
+          "seed": {
+            "title": "Seed",
+            "type": "integer"
+          },
+          "steps": {
+            "title": "Steps",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "method",
+          "parent",
+          "evidence",
+          "seed",
+          "steps"
+        ],
+        "title": "Intervention",
+        "type": "object"
+      }
+    },
+    "train_candidate": {
+      "role": "neural",
+      "response": {
+        "$defs": {
+          "Intervention": {
+            "additionalProperties": false,
+            "properties": {
+              "schema_version": {
+                "const": 1,
+                "default": 1,
+                "title": "Schema Version",
+                "type": "integer"
+              },
+              "method": {
+                "enum": [
+                  "continued",
+                  "multi",
+                  "keep_1",
+                  "hard",
+                  "rank2",
+                  "projected",
+                  "distill"
+                ],
+                "title": "Method",
+                "type": "string"
+              },
+              "parent": {
+                "title": "Parent",
+                "type": "string"
+              },
+              "evidence": {
+                "title": "Evidence",
+                "type": "string"
+              },
+              "seed": {
+                "title": "Seed",
+                "type": "integer"
+              },
+              "steps": {
+                "title": "Steps",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "method",
+              "parent",
+              "evidence",
+              "seed",
+              "steps"
+            ],
+            "title": "Intervention",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "config": {
+            "$ref": "#/$defs/Intervention"
+          },
+          "trace_hash": {
+            "title": "Trace Hash",
+            "type": "string"
+          }
+        },
+        "required": [
+          "model",
+          "table",
+          "config",
+          "trace_hash"
+        ],
+        "title": "Candidate",
+        "type": "object"
+      }
+    },
+    "evaluate_candidate": {
+      "role": "evaluator",
+      "response": {
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "method": {
+            "enum": [
+              "continued",
+              "multi",
+              "keep_1",
+              "hard",
+              "rank2",
+              "projected",
+              "distill"
+            ],
+            "title": "Method",
+            "type": "string"
+          },
+          "checkpoint": {
+            "title": "Checkpoint",
+            "type": "string"
+          },
+          "independent": {
+            "title": "Independent",
+            "type": "number"
+          },
+          "iid": {
+            "title": "Iid",
+            "type": "number"
+          },
+          "new_failures": {
+            "title": "New Failures",
+            "type": "integer"
+          },
+          "eliminated": {
+            "title": "Eliminated",
+            "type": "boolean"
+          },
+          "accepted": {
+            "title": "Accepted",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "method",
+          "checkpoint",
+          "independent",
+          "iid",
+          "new_failures",
+          "eliminated",
+          "accepted"
+        ],
+        "title": "Evaluation",
+        "type": "object"
+      }
+    },
+    "compare_candidates": {
+      "role": "evaluator",
+      "response": {
+        "$defs": {
+          "Evaluation": {
+            "additionalProperties": false,
+            "properties": {
+              "schema_version": {
+                "const": 1,
+                "default": 1,
+                "title": "Schema Version",
+                "type": "integer"
+              },
+              "method": {
+                "enum": [
+                  "continued",
+                  "multi",
+                  "keep_1",
+                  "hard",
+                  "rank2",
+                  "projected",
+                  "distill"
+                ],
+                "title": "Method",
+                "type": "string"
+              },
+              "checkpoint": {
+                "title": "Checkpoint",
+                "type": "string"
+              },
+              "independent": {
+                "title": "Independent",
+                "type": "number"
+              },
+              "iid": {
+                "title": "Iid",
+                "type": "number"
+              },
+              "new_failures": {
+                "title": "New Failures",
+                "type": "integer"
+              },
+              "eliminated": {
+                "title": "Eliminated",
+                "type": "boolean"
+              },
+              "accepted": {
+                "title": "Accepted",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "method",
+              "checkpoint",
+              "independent",
+              "iid",
+              "new_failures",
+              "eliminated",
+              "accepted"
+            ],
+            "title": "Evaluation",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "selected": {
+            "anyOf": [
+              {
+                "enum": [
+                  "continued",
+                  "multi",
+                  "keep_1",
+                  "hard",
+                  "rank2",
+                  "projected",
+                  "distill"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Selected"
+          },
+          "evaluated": {
+            "items": {
+              "$ref": "#/$defs/Evaluation"
+            },
+            "title": "Evaluated",
+            "type": "array"
+          }
+        },
+        "required": [
+          "selected",
+          "evaluated"
+        ],
+        "title": "Ranking",
+        "type": "object"
+      }
+    },
+    "search_memory": {
+      "role": "pi",
+      "response": {
+        "$defs": {
+          "Evaluation": {
+            "additionalProperties": false,
+            "properties": {
+              "schema_version": {
+                "const": 1,
+                "default": 1,
+                "title": "Schema Version",
+                "type": "integer"
+              },
+              "method": {
+                "enum": [
+                  "continued",
+                  "multi",
+                  "keep_1",
+                  "hard",
+                  "rank2",
+                  "projected",
+                  "distill"
+                ],
+                "title": "Method",
+                "type": "string"
+              },
+              "checkpoint": {
+                "title": "Checkpoint",
+                "type": "string"
+              },
+              "independent": {
+                "title": "Independent",
+                "type": "number"
+              },
+              "iid": {
+                "title": "Iid",
+                "type": "number"
+              },
+              "new_failures": {
+                "title": "New Failures",
+                "type": "integer"
+              },
+              "eliminated": {
+                "title": "Eliminated",
+                "type": "boolean"
+              },
+              "accepted": {
+                "title": "Accepted",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "method",
+              "checkpoint",
+              "independent",
+              "iid",
+              "new_failures",
+              "eliminated",
+              "accepted"
+            ],
+            "title": "Evaluation",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "records": {
+            "items": {
+              "$ref": "#/$defs/Evaluation"
+            },
+            "title": "Records",
+            "type": "array"
+          }
+        },
+        "required": [
+          "records"
+        ],
+        "title": "History",
+        "type": "object"
+      }
+    }
+  }
+}
