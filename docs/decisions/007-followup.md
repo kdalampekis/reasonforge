@@ -1,0 +1,7 @@
+# Predeclared follow-ups
+
+D0 eight-reason repair pools saturated below 30. Repeat C6 with the larger F2 pool of all distinct, validated mistakes with a correct same-source completion. Compare concentrated and round-robin ordering, 1/5/20/100/500 unique errors, same 60 steps as ADR 006. These are dependence-guided failures with privileged source grouping. Hypothesis: spread matters most before reaching 30 sources. No tuning.
+
+E3 partial synthesis: require x0 & x1 ⇒ 1 and ¬x0 & ¬x2 ⇒ 0. Minimize decision changes, hold the rest fixed. For exact local alignment use the oracle spec (x0 & x1) OR (x2 & x3) as the complete positive reason at the all-ones input only. It forces two upward cubes and a negative witness for every other minimal candidate, so no additional sufficient prime persists at this input. Solve this condition by its monotone downset of free-coordinate differences. Check equality by complete enumeration. Compare a restricted neural update setting one code to a canonical value via weight deletion and joint zeroing only where already frozen. Report oracle access separately from learned repairs.
+
+D2 scaling: quantify all eight patch codes conditional on each of 500 unmodified development interiors for planted MLPs. Deploy separate rounded 1/256 weights and exact native integer pixel numerators over 255. Select code 000, minimum reason among code bits only. Compare paired variants to float predictions and record domain size and per-example uncertainty. No unrestricted digit proof. No further use of dev labels in fitting.
