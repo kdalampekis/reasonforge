@@ -7,8 +7,16 @@ from .data import fixture, world
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("command", choices=["fixture"])
-    p.parse_args()
+    p.add_argument("command", choices=["fixture", "run"])
+    p.add_argument("--config", type=argparse.FileType("r"))
+    a = p.parse_args()
+    if a.command == "run":
+        from .experiment import Config, run
+
+        if not a.config:
+            p.error("--config required")
+        run(Config.model_validate_json(a.config.read()))
+        return
     d = world("D0")
     t = Table(d.X, fixture(d.X))
     print(
