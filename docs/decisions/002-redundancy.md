@@ -1,0 +1,3 @@
+# F2 development follow-up
+
+D1 planted v1 yielded edits on three of five seeds and composite reasons. Test whether perfect redundant correlation makes blind discovery easier, and whether eliminating one sufficient reason leaves a second shortcut. Freeze five seeds, standard D1 parent, two disjoint three-bit codes both perfectly aligned. Reuse v1 source split, independent shift over all six bits, reverse both codes. Audit ten repair draws before and after one I3 branch, 5 epochs at 0.0001. Select as v1. Compare paired independence over each code separately and count first-only, second-only, both and neither overlaps of R0. Changed overlap alone does not prove migration. This is diagnostic, no candidate selection or generalization claims. No changes to the original pilot.
