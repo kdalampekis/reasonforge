@@ -1,6 +1,8 @@
 # ReasonForge
 
-Formal explanations into better learning.
+[Scientific synthesis and claims audit](docs/scientific-synthesis.md) · [Decision 043 closed after Stage A](docs/decisions/043-closure.md)
+
+The experimental program is paused. Stage B and Stage C remain unauthorized. Both paid campaigns remain disabled.
 
 [Counterexample interactions and Stage A stop decision](results/interaction/report.md) · [Preregistration](docs/decisions/043-conditional-utility.md) · [Replay](docs/interaction-reproduction.md)
 

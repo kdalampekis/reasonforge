@@ -140,3 +140,11 @@ Checked protocol links, the frozen selector digest, repair counts, assessment de
 3. Verified 336 score references by two integer forward passes and independently calculated weights. Rechecked directions and norms at 3,840 steps. Standard and projected branches had identical checkpoint hashes in all 48 comparisons. No projection fired. The factorial result cannot resolve conflict relief.
 4. Late positive interactions above 0.5 points occurred on zero of 24 parents. Only seeds 203, 209 and 210 exceeded the absolute threshold, all negatively. Independent rational arithmetic confirmed three qualifying seeds against four required. Terminate progression. Stage B, Stage C and paid campaigns remain disabled. No transfer or sealed data used.
 5. [Scientific report](../results/interaction/report.md) and [replay record](interaction-reproduction.md) include architecture effects, exact counts, paired uncertainty, limitations and measured costs. No protocol threshold changes. All 79 families preserved. Ruff lint and formatting, mypy and 91 tests passed.
+
+## 2026-12-12 · Owner closure and scientific synthesis
+
+The owner accepted Stage A and [closed Decision 043](decisions/043-closure.md). Three qualifying seeds out of 12 fell short of four required. The preregistration and all thresholds remain frozen. Stages B and C remain unauthorized. Both paid campaigns remain disabled. Expansion of the 79-family program is paused.
+
+The finite violations stand. The shift in signed mean interaction does not establish general disappearance with set size. Projection never activated, leaving conflict relief unresolved. The failed progression gate concerns the specific predictor proposal.
+
+Consolidated the [scientific synthesis and claims audit](scientific-synthesis.md) from existing records. Checked the original protocol digest, six audited file hashes, 745 local Stage A artifacts and 855 development artifacts. No changes to experiments, measurements, code, checkpoints or archived corrections. No new training, model evaluation, data collection or paid calls.
