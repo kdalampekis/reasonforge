@@ -1,0 +1,436 @@
+{"begin": "0/vision/0"}
+{"key": "0/vision/0", "wall": 1.0132811656221747, "pred": "d738059b2a4f19b0e605c10f9cb8657f837bcb38aacd636761efae98bb7d4c45", "present": true, "tokens": 33, "text_hash": "640e4170fcbdcc27afc64ab72b6a65d72a868325957848e266d7ed2c87de764e"}
+{"begin": "0/tess/0"}
+{"key": "0/tess/0", "wall": 0.16071574995294213, "pred": "", "present": false, "tokens": 0, "text_hash": "0ce1750845c5f1767a04bcb14cbcdc338675ecf3ce8948c9dda13c12fe6de2fb"}
+{"begin": "1/vision/0"}
+{"key": "1/vision/0", "wall": 0.11054970789700747, "pred": "40400a465f3459c6e46790687478b9e1a3d0018f42c49e689f5c279baee58037", "present": true, "tokens": 15, "text_hash": "c0149c79f21ffbe22ff2d85d828eb3ab87a8319bca6c2705ffc8b686c41acfbd"}
+{"begin": "1/tess/0"}
+{"key": "1/tess/0", "wall": 0.3039514170959592, "pred": "", "present": false, "tokens": 10, "text_hash": "27c5f04d22d3cf0368b39aa53a766cbc7bc27ccbc481cff45e2c5acbd13adf8d"}
+{"begin": "2/vision/0"}
+{"key": "2/vision/0", "wall": 0.0870124171487987, "pred": "", "present": true, "tokens": 15, "text_hash": "209f2bacadb88caa0263637002b9dd3072ff7e53d99f1e83ec7ffe9a0e860e95"}
+{"begin": "2/tess/0"}
+{"key": "2/tess/0", "wall": 0.2796762092038989, "pred": "89de4a41cc832f5687f7dc547d27eb404f4be92cae9eb3b315aaeaa8ebb3a717", "present": true, "tokens": 16, "text_hash": "b2ca67f5d60cb42e0c46513c12169e4a99b5cb459820206594ee46fa037e1d3c"}
+{"begin": "3/vision/0"}
+{"key": "3/vision/0", "wall": 0.11142579186707735, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 10, "text_hash": "f89f28e7ea34524676347f7f822c964208d2fcf70f57ad7c4835b4a6a1bfb969"}
+{"begin": "3/tess/0"}
+{"key": "3/tess/0", "wall": 0.21198379201814532, "pred": "716deaf9e225c0b8493cfc85b0f749f000fa9549249484402df3bb40d4bd31fe", "present": true, "tokens": 11, "text_hash": "0baab1e7d940507c4ec4faa9d6cc64ed9d491b1407ce013817e3e3204f582988"}
+{"begin": "4/vision/0"}
+{"key": "4/vision/0", "wall": 0.08965679118409753, "pred": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58", "present": true, "tokens": 9, "text_hash": "fcbf138e55de66868b43daaf9190145bd0e577ca43a0f869a84da876942e79ce"}
+{"begin": "4/tess/0"}
+{"key": "4/tess/0", "wall": 0.1940951249562204, "pred": "d2e33e9f03d4fe2f8d8e524f04677f0aa4ace3ed47a2735d731dc7a44b995619", "present": false, "tokens": 8, "text_hash": "35280022f861e5896961d8680109a89580d42e80f15eb041242f051493dd77b2"}
+{"begin": "5/vision/0"}
+{"key": "5/vision/0", "wall": 0.22284054197371006, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 17, "text_hash": "9d2cc70605547cfcc131b066740b7c0ee8f89e5f9bc9efcc22405c6bb0f6528e"}
+{"begin": "5/tess/0"}
+{"key": "5/tess/0", "wall": 0.6348092081025243, "pred": "", "present": false, "tokens": 3, "text_hash": "f9dea667c6e09dc2d9e6adc2e46af130328781b5fa5cd0f2f67988cb3935ee0c"}
+{"begin": "7/vision/0"}
+{"key": "7/vision/0", "wall": 0.08338874997571111, "pred": "", "present": true, "tokens": 8, "text_hash": "9f239d9780448eca0f8fe3731a766c4ce597d4679741622c3da7036d85b429dd"}
+{"begin": "7/tess/0"}
+{"key": "7/tess/0", "wall": 0.1557100829668343, "pred": "983bd614bb5afece5ab3b6023f71147cd7b6bc2314f9d27af7422541c6558389", "present": false, "tokens": 9, "text_hash": "d1c010ed36bcbe67a2613b43c45059d49f98ebb62f0a0a06c33fd78c68bfe000"}
+{"begin": "8/vision/0"}
+{"key": "8/vision/0", "wall": 0.08508620783686638, "pred": "", "present": true, "tokens": 9, "text_hash": "d1d17f80aba008181045d04ef59d66d36e6cdaa4fba4fecc8f812b7619006904"}
+{"begin": "8/tess/0"}
+{"key": "8/tess/0", "wall": 0.2873651669360697, "pred": "", "present": true, "tokens": 11, "text_hash": "63d147ca90aeaa75b9b49f0a2de0e3ebbd9c0c0e3d24f77cd0eb7550de9b3810"}
+{"begin": "9/vision/0"}
+{"key": "9/vision/0", "wall": 0.07988366717472672, "pred": "", "present": true, "tokens": 7, "text_hash": "1325eaac6745f7fe353b98eb6051fe14953ade1c694547285e4db7d55f3ad292"}
+{"begin": "9/tess/0"}
+{"key": "9/tess/0", "wall": 0.18503283383324742, "pred": "", "present": true, "tokens": 6, "text_hash": "e081daea7b31f5b2e72633267cdc63413a2b810867668c444f516dc29252def2"}
+{"begin": "10/vision/0"}
+{"key": "10/vision/0", "wall": 0.04323970805853605, "pred": "", "present": true, "tokens": 6, "text_hash": "ba08900010fb4be7db41938a88435624d1031229045de97914d54fbe28379099"}
+{"begin": "10/tess/0"}
+{"key": "10/tess/0", "wall": 0.09159866673871875, "pred": "", "present": false, "tokens": 2, "text_hash": "f0e5e0af0d0390d626e49c20988144566e48f5a5b0607e2e4048bbaedacec1b5"}
+{"begin": "11/vision/0"}
+{"key": "11/vision/0", "wall": 0.10270166583359241, "pred": "4520eeb3ad812cd23d834f7475ada6c20c749523575ee1ebbc79f4b8199e8930", "present": true, "tokens": 13, "text_hash": "be6f3443d99946a4b3f7c2448062204428f309697ff495f74c00f386c80b2715"}
+{"begin": "11/tess/0"}
+{"key": "11/tess/0", "wall": 0.12962487479671836, "pred": "", "present": false, "tokens": 2, "text_hash": "05b1d1332ce2a2a9c12dc11225c3c3c867b7229e4d31e1ba9a586b687c875d82"}
+{"begin": "12/vision/0"}
+{"key": "12/vision/0", "wall": 0.07619262486696243, "pred": "4bea2b7da1526153816ac50d6d2ebd939a699c6bb497bc16af7afb886c1cb8f2", "present": true, "tokens": 17, "text_hash": "2554d14d759692a8c137734f754bdaabd3a1545daec427aa5ba76a02d42ea101"}
+{"begin": "12/tess/0"}
+{"key": "12/tess/0", "wall": 0.1905371667817235, "pred": "", "present": false, "tokens": 10, "text_hash": "1e8ce72598d16f7c8c8032fecf4db326ac25ecdc5f0e58c8995edf2e3fe33f8d"}
+{"begin": "13/vision/0"}
+{"key": "13/vision/0", "wall": 0.20060608303174376, "pred": "9e38cd6cf43f1668080b517419689d682c82e675ac864e75f67adc705a95dcb8", "present": true, "tokens": 12, "text_hash": "f0e5236dc374d4833d7e948b4db60c9d2472c8a316632355b39e7ffc523eeebf"}
+{"begin": "13/tess/0"}
+{"key": "13/tess/0", "wall": 0.7151007079519331, "pred": "", "present": false, "tokens": 13, "text_hash": "b0df0e9775053542900d6b4d4a3a66d6fda670027c97183e4797732d11b59a86"}
+{"begin": "14/vision/0"}
+{"key": "14/vision/0", "wall": 0.06313154101371765, "pred": "", "present": true, "tokens": 11, "text_hash": "549b3003e02828b891fbb1636c89a3e20eae61e9cab96c5d3885dd6b0c471d6b"}
+{"begin": "14/tess/0"}
+{"key": "14/tess/0", "wall": 0.14861025009304285, "pred": "0812a4ef4ea9e800e2cb87a311317fdb06f80ab8700c7185b35588b3d6953739", "present": true, "tokens": 5, "text_hash": "d4d5a18a97492c6fa3574948e7b8f3825528e60a46a0884c346c79e516042249"}
+{"begin": "16/vision/0"}
+{"key": "16/vision/0", "wall": 0.0784860416315496, "pred": "", "present": true, "tokens": 6, "text_hash": "b7292cacb45a26f6651a50ef5f64b2a8cba8d9d4fe9ff06644a168f7f335393c"}
+{"begin": "16/tess/0"}
+{"key": "16/tess/0", "wall": 0.14212370803579688, "pred": "891937cb335016e9c7074c3781dcb1364e0c660733a8889bbeae83e6aa759be6", "present": true, "tokens": 6, "text_hash": "94964629dd107f330bb3f753771c0cfb1c179812e35bdb58330f2106a5d3eb73"}
+{"begin": "17/vision/0"}
+{"key": "17/vision/0", "wall": 0.06070383312180638, "pred": "", "present": true, "tokens": 12, "text_hash": "d6917801830675b5a80ddc8c638938608cd4012a4091a46f83d540555f8d1924"}
+{"begin": "17/tess/0"}
+{"key": "17/tess/0", "wall": 0.11975358333438635, "pred": "", "present": true, "tokens": 4, "text_hash": "86149edb47d0873e0c356da849c55968e05c6b5e428f239be54120d4d25c029a"}
+{"begin": "18/vision/0"}
+{"key": "18/vision/0", "wall": 0.07564904121682048, "pred": "", "present": true, "tokens": 7, "text_hash": "9f0213cbb5d6a7782258b3e4e3f61590328755ae4686c0f93e019ec13e7095d2"}
+{"begin": "18/tess/0"}
+{"key": "18/tess/0", "wall": 0.12181858299300075, "pred": "", "present": false, "tokens": 0, "text_hash": "6957577203cbbb442343a8e7b39a33410590b5d484d9906c89373d3c40640ec9"}
+{"begin": "20/vision/0"}
+{"key": "20/vision/0", "wall": 0.21119233407080173, "pred": "890fd025edbcc52422a48404936f1654d077408ee52231de4c4a2a22cef53f3c", "present": true, "tokens": 14, "text_hash": "a9224271baf595b1986cda0e300bee22356a41714ec45f3074b3c16cbf4d31f9"}
+{"begin": "20/tess/0"}
+{"key": "20/tess/0", "wall": 0.668248750269413, "pred": "", "present": false, "tokens": 18, "text_hash": "7e41f1830a67363d3a780febf4ff7a593bc50630daafabc025b5e3550153dfb7"}
+{"begin": "22/vision/0"}
+{"key": "22/vision/0", "wall": 0.07856229227036238, "pred": "", "present": true, "tokens": 7, "text_hash": "1cb1c4df961e3676191e204c9016db62f4cb93b13a96751dbc30a4ac960a1de6"}
+{"begin": "22/tess/0"}
+{"key": "22/tess/0", "wall": 0.17983229225501418, "pred": "", "present": false, "tokens": 1, "text_hash": "935053f4377366372b9bc0c4c415dd05f0029eb5b434e3bf41a98a3463f82f3a"}
+{"begin": "23/vision/0"}
+{"key": "23/vision/0", "wall": 0.06163854105398059, "pred": "", "present": true, "tokens": 10, "text_hash": "d84f89a693691a8d0f6849a2d4e47b3244058274a9d9bb296e0f04ac469bc333"}
+{"begin": "23/tess/0"}
+{"key": "23/tess/0", "wall": 0.09957675030454993, "pred": "", "present": true, "tokens": 4, "text_hash": "64ef2bc8103830352df266231ef074793496fc27c9dee87dc9fdf42dbf59a09e"}
+{"begin": "24/vision/0"}
+{"key": "24/vision/0", "wall": 0.06423129187896848, "pred": "7d9a4f40e6ed915e889521187c4efd2886135c4334e4db78cc0dd7a9b721c2c7", "present": true, "tokens": 13, "text_hash": "f208957fb7984c6b05b8f252f00cc0d048f114d603f3b6eab853a3898375ee28"}
+{"begin": "24/tess/0"}
+{"key": "24/tess/0", "wall": 0.17884820885956287, "pred": "", "present": false, "tokens": 5, "text_hash": "ae29aa53bebf8636205c7780bd253934658073598ed684f908f2f77a712ee5b2"}
+{"begin": "30/vision/0"}
+{"key": "30/vision/0", "wall": 0.08298912504687905, "pred": "", "present": false, "tokens": 14, "text_hash": "eab149b780dc00da970e7bc8b37a4429fc27113a94381e7bb7a21e5b38c5abba"}
+{"begin": "30/tess/0"}
+{"key": "30/tess/0", "wall": 0.5750868748873472, "pred": "", "present": false, "tokens": 5, "text_hash": "590c94f9436eceaf7d93c1a191a6842090ce3d6b99a54ac8d55cb5ac09aff0ac"}
+{"begin": "31/vision/0"}
+{"key": "31/vision/0", "wall": 0.06108462484553456, "pred": "", "present": true, "tokens": 10, "text_hash": "94cb35c97609cd079d9706c0a184cad9dbf6c2ee07282c9ef13b1435bc255274"}
+{"begin": "31/tess/0"}
+{"key": "31/tess/0", "wall": 0.17587262485176325, "pred": "47012d6a8e8c18e60526a997caabc66257cac6b3457b51186968fc68c9c48673", "present": false, "tokens": 4, "text_hash": "b4ae7ea9b4e0c0a16644ca25a52fe18a138bbbfbc87a8077ac2e2d32f97f8acc"}
+{"begin": "32/vision/0"}
+{"key": "32/vision/0", "wall": 0.05080445809289813, "pred": "55ae5ae5323b351f78b215b8082ab5450d982f174c42b2a2a1f1ee5d89b7736b", "present": true, "tokens": 4, "text_hash": "ce52d0bce42a53dcbd3482f6b8c317f844c4fa07312fc0ac6eb99ce9c871973b"}
+{"begin": "32/tess/0"}
+{"key": "32/tess/0", "wall": 0.09553149994462729, "pred": "", "present": false, "tokens": 0, "text_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
+{"begin": "33/vision/0"}
+{"key": "33/vision/0", "wall": 0.07477599987760186, "pred": "", "present": true, "tokens": 18, "text_hash": "15ca6526e890b3165221564a502ef345d7454cc853e8527eee0676a6a5e059d1"}
+{"begin": "33/tess/0"}
+{"key": "33/tess/0", "wall": 0.19784333324059844, "pred": "b5b3fa3f30c94d673bb255b7e755e5a58dcdce52e30544e40ca5f23f02ec2c95", "present": true, "tokens": 17, "text_hash": "fada9a25aa41726a6df3e21b380a3d71839e4d6e2f0721ded100f3be4f22dcfa"}
+{"begin": "34/vision/0"}
+{"key": "34/vision/0", "wall": 0.06706249993294477, "pred": "891937cb335016e9c7074c3781dcb1364e0c660733a8889bbeae83e6aa759be6", "present": true, "tokens": 6, "text_hash": "f766bbc919d60496e7046a1b61f6a363ef4daa6b859130abc04f32905c8a262b"}
+{"begin": "34/tess/0"}
+{"key": "34/tess/0", "wall": 0.25589062506332994, "pred": "", "present": true, "tokens": 3, "text_hash": "26b025bae414adf82792d14268f1410ff401353d604c80caac1e7bb341fc8d23"}
+{"begin": "38/vision/0"}
+{"key": "38/vision/0", "wall": 0.08081391686573625, "pred": "", "present": true, "tokens": 5, "text_hash": "ddc31e653f7728e863bae82f3239aea7ecaf1440a3fec0f34e1a5354bd2c53f6"}
+{"begin": "38/tess/0"}
+{"key": "38/tess/0", "wall": 0.15179737471044064, "pred": "", "present": false, "tokens": 1, "text_hash": "afe0008d041339b3f21db478b2864c472fbbdaa14baac68d2f80d1ad083c32f5"}
+{"begin": "40/vision/0"}
+{"key": "40/vision/0", "wall": 0.06738374987617135, "pred": "765aa1a943a5aa1d0cae8b5c97b68a17785179e6ef13aaaf1b99b78c2387dd09", "present": true, "tokens": 9, "text_hash": "b493af271bf31bae220d6eb49b435f2f64249cadcbe117966dbb40aa295c53c6"}
+{"begin": "40/tess/0"}
+{"key": "40/tess/0", "wall": 0.09477008320391178, "pred": "", "present": false, "tokens": 0, "text_hash": "604584c433ca50977fa34869b90cf0c6270875506d096907d82d5a571ca8f077"}
+{"begin": "41/vision/0"}
+{"key": "41/vision/0", "wall": 0.05624516727402806, "pred": "", "present": false, "tokens": 10, "text_hash": "f53d7e6454d6d9eebf0ab140c9bbd77e78b1b27a8b30ba074e73b00090ac2aa7"}
+{"begin": "41/tess/0"}
+{"key": "41/tess/0", "wall": 0.08290395839139819, "pred": "", "present": false, "tokens": 1, "text_hash": "8a0eb161cfd7c22ac8af2281524d0e14862d5f52e00a6263a66d7aecc556a86b"}
+{"begin": "42/vision/0"}
+{"key": "42/vision/0", "wall": 0.06045787502080202, "pred": "", "present": true, "tokens": 7, "text_hash": "0704e3741c728b1beeac08d1c1e730f8df329da5ba179f580bb42ebc08dc55de"}
+{"begin": "42/tess/0"}
+{"key": "42/tess/0", "wall": 0.1288155410438776, "pred": "", "present": true, "tokens": 3, "text_hash": "87773f4d48dadb5824d107fece631ee0c2051a0fb499177a3de68b88ba3545e1"}
+{"begin": "43/vision/0"}
+{"key": "43/vision/0", "wall": 0.08502058265730739, "pred": "98b02a2f02a3b6e383a985e0f8a5b93c5c2dd9d60078fdc82f4906ac4eb77cea", "present": true, "tokens": 8, "text_hash": "783ccd05988955a3a7a9db6920fe48b92773139e44d34c9a422350367e80e2ed"}
+{"begin": "43/tess/0"}
+{"key": "43/tess/0", "wall": 0.14854449965059757, "pred": "", "present": true, "tokens": 3, "text_hash": "3b8aab282106b1c25027a3b665faf730dced0e0b5a441f6366161039f6913b98"}
+{"begin": "44/vision/0"}
+{"key": "44/vision/0", "wall": 0.05689404206350446, "pred": "c65f7e696af590181e4b3aad922d41516a80200d29b00b0bcf280b05ed1e4b03", "present": true, "tokens": 15, "text_hash": "bb3477cd1d0fd98decc4f6ad6465f9010ba1e2e21aa432d5d889d387c617bc9e"}
+{"begin": "44/tess/0"}
+{"key": "44/tess/0", "wall": 0.16822145832702518, "pred": "", "present": false, "tokens": 2, "text_hash": "f7b96b9d6eb56c73081fd91ddb3c8a4bf69d0748bd4b7888c315e214fd2857ec"}
+{"begin": "45/vision/0"}
+{"key": "45/vision/0", "wall": 0.19753283308818936, "pred": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce", "present": true, "tokens": 11, "text_hash": "423e0fca57929e398f7631e44f8d8754535660ed3710da3b4e25ce1341b59b1e"}
+{"begin": "45/tess/0"}
+{"key": "45/tess/0", "wall": 1.7600277089513838, "pred": "", "present": false, "tokens": 19, "text_hash": "12ac62490f82fbe7677dbb6a18d7547e4f8ce906786b27084d73c06b154c0597"}
+{"begin": "49/vision/0"}
+{"key": "49/vision/0", "wall": 0.06228991597890854, "pred": "", "present": true, "tokens": 5, "text_hash": "c94ebaf3b900f7833c6a978340e67b6ff671f2534d7dbf3947a5bc80f5a64644"}
+{"begin": "49/tess/0"}
+{"key": "49/tess/0", "wall": 0.10515145910903811, "pred": "", "present": false, "tokens": 0, "text_hash": "7a3216f20dfe23bf57068923b13258bf0b89708924741bd9f217588c6ea0886f"}
+{"begin": "54/vision/0"}
+{"key": "54/vision/0", "wall": 0.05878799967467785, "pred": "", "present": true, "tokens": 9, "text_hash": "b1b75800ddc31a66784716e0b377276996bc2ee7d4f804c5c2c60e8fe67de7ca"}
+{"begin": "54/tess/0"}
+{"key": "54/tess/0", "wall": 0.18404566682875156, "pred": "891937cb335016e9c7074c3781dcb1364e0c660733a8889bbeae83e6aa759be6", "present": false, "tokens": 9, "text_hash": "78789ae5ab033fc9c29b6c11c623871f095ee088a331aa499018843f978e637a"}
+{"begin": "56/vision/0"}
+{"key": "56/vision/0", "wall": 0.15068770898506045, "pred": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58", "present": true, "tokens": 13, "text_hash": "9cb00d2b1139f0048ff164202271119e4423862c4f973c9fa8ccf61e5f12d0ca"}
+{"begin": "56/tess/0"}
+{"key": "56/tess/0", "wall": 0.5938537498004735, "pred": "", "present": false, "tokens": 12, "text_hash": "925780fa169325ead4be34770cad770c2b20cbdd1a03026d4f1c7d050657cdd6"}
+{"begin": "57/vision/0"}
+{"key": "57/vision/0", "wall": 0.06342341704294086, "pred": "e1b9c8731585bef2f9226397155c207bddc584d1664772da3c66d9d07b0b042e", "present": true, "tokens": 13, "text_hash": "36ecd9c80e12ddef483b27a563e0d3cbd8d63ee728369d767073a7ff28563a03"}
+{"begin": "57/tess/0"}
+{"key": "57/tess/0", "wall": 0.21934416703879833, "pred": "", "present": true, "tokens": 13, "text_hash": "28862dfe45c6ce27c7a4e5c712af510161e86e1d4b89370199c69ef3407fcaa5"}
+{"begin": "59/vision/0"}
+{"key": "59/vision/0", "wall": 0.08674299996346235, "pred": "0812a4ef4ea9e800e2cb87a311317fdb06f80ab8700c7185b35588b3d6953739", "present": true, "tokens": 6, "text_hash": "71b0b35583f570d5440f4fd1bfa4a4ca2fe050348fc4f87b803a86a1187bf023"}
+{"begin": "59/tess/0"}
+{"key": "59/tess/0", "wall": 0.21982279187068343, "pred": "", "present": false, "tokens": 0, "text_hash": "f8dc7179eebe7f08ef63bce76f829c7ef93efad70fdd4a5e5b68bbc88c4aa818"}
+{"begin": "60/vision/0"}
+{"key": "60/vision/0", "wall": 0.062346209306269884, "pred": "", "present": true, "tokens": 7, "text_hash": "d1c7d6eff1fd478b6df0f6a2b9a9dab78146c199c9607d42b0775077df3fe447"}
+{"begin": "60/tess/0"}
+{"key": "60/tess/0", "wall": 0.0975775420665741, "pred": "", "present": true, "tokens": 2, "text_hash": "dff8b44d06ea9ae73f33fa55995093f617df6810640d600dfb627b15dc155c3b"}
+{"begin": "62/vision/0"}
+{"key": "62/vision/0", "wall": 0.10658925026655197, "pred": "", "present": true, "tokens": 7, "text_hash": "e7943ea1ebb5ee83a98b47e112696f2f8ab5f5ab8636188c8cf0b2887f7fe216"}
+{"begin": "62/tess/0"}
+{"key": "62/tess/0", "wall": 0.4937179582193494, "pred": "", "present": true, "tokens": 10, "text_hash": "df46829325c5ae22d34636bad92229fe6eda30240416b1a6f2ca126236b163b1"}
+{"begin": "63/vision/0"}
+{"key": "63/vision/0", "wall": 0.0831937501206994, "pred": "", "present": true, "tokens": 13, "text_hash": "be077502d14742de9441cad14877e682485b0ecc43d14568b3455afaf8716ed1"}
+{"begin": "63/tess/0"}
+{"key": "63/tess/0", "wall": 0.18466520821675658, "pred": "284b7e6d788f363f910f7beb1910473e23ce9d6c871f1ce0f31f22a982d48ad4", "present": true, "tokens": 22, "text_hash": "7f5384f71f149b8bf143789bc29d669280da4695f9210a026d58ad78e4855405"}
+{"begin": "65/vision/0"}
+{"key": "65/vision/0", "wall": 0.11520862532779574, "pred": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9", "present": true, "tokens": 46, "text_hash": "f4e0b88b655b30613d21f311204b886156f1ee9f4a2ece28294a0e48019c6012"}
+{"begin": "65/tess/0"}
+{"key": "65/tess/0", "wall": 0.11935008270666003, "pred": "", "present": false, "tokens": 5, "text_hash": "e920d60af0fb4666a52d6c8474ada611f77bf4d8b2138109170db69eb1388095"}
+{"begin": "70/vision/0"}
+{"key": "70/vision/0", "wall": 0.21091708401218057, "pred": "19993dc8f0a4531641fdc7f7cf33785479e3dd3b5384303971e247eb07404b98", "present": true, "tokens": 9, "text_hash": "be5c6da1cf1548cdbcfe2a5c6037b33bdaafd5441deaff810281d7157d6be2ec"}
+{"begin": "70/tess/0"}
+{"key": "70/tess/0", "wall": 0.6882447497919202, "pred": "", "present": false, "tokens": 7, "text_hash": "a244328d89730997aa1ee898caf5a6e381d6fabb237d8699bd83ea071acd9404"}
+{"begin": "71/vision/0"}
+{"key": "71/vision/0", "wall": 0.11765437480062246, "pred": "6aa9eaa7d49ffc0ab968a34dfa5c8f9390a706125eb1e3f3a7821c35524f25e4", "present": true, "tokens": 5, "text_hash": "faec4d7085d131119bc18b4b3ac23eb0e7df8f51e7d8e4f1729c7fea8b30d6c2"}
+{"begin": "71/tess/0"}
+{"key": "71/tess/0", "wall": 0.23415145790204406, "pred": "", "present": false, "tokens": 2, "text_hash": "281a5699f9917893373ed752285d4c5d724e24f7ffbdd5cfe605006752761626"}
+{"begin": "75/vision/0"}
+{"key": "75/vision/0", "wall": 0.09168724995106459, "pred": "", "present": true, "tokens": 32, "text_hash": "65459ab21a0e17ad79cf059082c21ec101207eb55b05065d5d82963702dec756"}
+{"begin": "75/tess/0"}
+{"key": "75/tess/0", "wall": 0.23442249977961183, "pred": "a0a133d085b2fea3e21daf4a652b97114df8f89d981d0ad42f3738e5469422f5", "present": false, "tokens": 28, "text_hash": "8ab3b159fad5290fd1ae9a12f41e4cbaa36bb1ee52c16860a2c8d68a43df626c"}
+{"begin": "76/vision/0"}
+{"key": "76/vision/0", "wall": 0.08473395835608244, "pred": "", "present": true, "tokens": 9, "text_hash": "aae8604b99e5fa16feab4de61423926f88f93899e782d62d8bb8d1f45e4b64f7"}
+{"begin": "76/tess/0"}
+{"key": "76/tess/0", "wall": 0.21419587498530746, "pred": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf", "present": false, "tokens": 9, "text_hash": "04fabfca34d5fbdbf59276a323aaa1d726b0cb1b992eae459af5229afdf09520"}
+{"begin": "77/vision/0"}
+{"key": "77/vision/0", "wall": 0.11372812511399388, "pred": "", "present": true, "tokens": 19, "text_hash": "622bd6adf6baf380a17b7fc63eb852a9cf400b79c95b4b2a56c2d07aeb0ed65e"}
+{"begin": "77/tess/0"}
+{"key": "77/tess/0", "wall": 0.19860591599717736, "pred": "d99d75eefd783912fa212b34dab3e824cc3af2ccc0dd26dad29a82c5073547d4", "present": false, "tokens": 20, "text_hash": "6e52dd0036e0311fa3b622fc7fd8e6ef66449bd3993c1f751765f6e41171b6d0"}
+{"begin": "79/vision/0"}
+{"key": "79/vision/0", "wall": 0.06098729092627764, "pred": "402ad93001ce8b9976705e8523f9b3398fb001d7d7df44fa396209450c852d5a", "present": true, "tokens": 8, "text_hash": "0345de61978619f2c85a241f5e83fd9d9135eb822aaf5509fa33b8675db1aa0a"}
+{"begin": "79/tess/0"}
+{"key": "79/tess/0", "wall": 0.1200536247342825, "pred": "", "present": false, "tokens": 3, "text_hash": "b4438267d1264aa9c0115058b0b8c2c6046cd678cdaf967e4cca950cb8937051"}
+{"begin": "82/vision/0"}
+{"key": "82/vision/0", "wall": 0.05187900038436055, "pred": "", "present": true, "tokens": 6, "text_hash": "8df9e2e23fe2af9d1af3e82e78d9d146c12ce9edc34ec0ca45eba0429685710e"}
+{"begin": "82/tess/0"}
+{"key": "82/tess/0", "wall": 0.14411250036209822, "pred": "", "present": false, "tokens": 0, "text_hash": "76d239b78fbfa943f601e6c7cfc06f917fe75c9c3666a352833454429c977fe3"}
+{"begin": "83/vision/0"}
+{"key": "83/vision/0", "wall": 0.11324291722849011, "pred": "", "present": true, "tokens": 7, "text_hash": "5aefbe5b06ead5bfda8dcedde5bbd9184edb6dad4737bc130cc32e9d03e2fc4d"}
+{"begin": "83/tess/0"}
+{"key": "83/tess/0", "wall": 0.18377237487584352, "pred": "4c1d77cf5e1123c03e8cbe8e01dcdeb6d4b146ca1d6c157fdf312d42713c3ea6", "present": true, "tokens": 9, "text_hash": "767ea660d5aa5c6f396b7beee90591ee9575c698eeac9aa5662f702c89fafd9c"}
+{"begin": "85/vision/0"}
+{"key": "85/vision/0", "wall": 0.10115641681477427, "pred": "4f277a7ff7528e42cc177e819b875f18a278381b8141e0d982188be1bfbb3bc3", "present": true, "tokens": 8, "text_hash": "1c0b230a72ed3e900c9e64a28c66e6bf47c33cdaacb814758c7d8ce3cfc9f762"}
+{"begin": "85/tess/0"}
+{"key": "85/tess/0", "wall": 0.2922712918370962, "pred": "a186cfaeb3fc297869bec1505fa5c96afc4e2190ee8c61610bced37fb47ff33d", "present": true, "tokens": 9, "text_hash": "996608bfb477b28b195a66679c3b888967c807c4c0eb8f640c6cc5441f6755e4"}
+{"begin": "86/vision/0"}
+{"key": "86/vision/0", "wall": 0.0797203341498971, "pred": "876c9b16254e157d1eb645390dcfae6f29b9d3cd394e73a91de8ee5d0e67ee43", "present": true, "tokens": 7, "text_hash": "ab15017ba895f773defb3bf01c0ddc1eee72f34bd1ca7d6f7c4ecf4e7bdbaeee"}
+{"begin": "86/tess/0"}
+{"key": "86/tess/0", "wall": 0.15125437499955297, "pred": "a09f77cd158f92e3b246c64d2ddb82754ac552ae31ce3c97dee1e88264b79073", "present": false, "tokens": 5, "text_hash": "f47e8e492e0983e9e1198815acda7c9f8f088c38acc7e3ea84ea18e245a6bc5e"}
+{"begin": "98/vision/0"}
+{"key": "98/vision/0", "wall": 0.08531800005584955, "pred": "017ae987199a49a101758e9e4c69421ea66ad828511e1f76b14c17428f206878", "present": true, "tokens": 16, "text_hash": "b11f2a7ced5da2be59168d19ef8612d728cd6ed28ed4bd3f0133d054d7b20cdf"}
+{"begin": "98/tess/0"}
+{"key": "98/tess/0", "wall": 0.18503133300691843, "pred": "3bdda481b3419670c5ecd29bdc4742924f298c1f610f2919b4b77ea35bb1f876", "present": true, "tokens": 16, "text_hash": "49dfcf58018785e313dd2d2c29739b8fc0f7b11c741790d055c3c78f8cad9d11"}
+{"begin": "101/vision/0"}
+{"key": "101/vision/0", "wall": 0.0728249168023467, "pred": "", "present": true, "tokens": 7, "text_hash": "ee0ce47599e7c7815beb368431f2171532a859946b10f78b55b0c53a2ecbc503"}
+{"begin": "101/tess/0"}
+{"key": "101/tess/0", "wall": 0.13190787518396974, "pred": "c3b000875e19cdb87af3a1f4f1201b93b27c421f93754d5944e248f626e555e8", "present": true, "tokens": 9, "text_hash": "656f422d9bf0d1cd7638aeea51a757c640eb15b848929b1c157c6e572a2f7c48"}
+{"begin": "102/vision/0"}
+{"key": "102/vision/0", "wall": 0.08651762502267957, "pred": "", "present": false, "tokens": 8, "text_hash": "68a7a5fe6f384cbec7bdbd5e8a19b4d731b1e89288fc28b688de2671f2e8e404"}
+{"begin": "102/tess/0"}
+{"key": "102/tess/0", "wall": 0.11258491594344378, "pred": "", "present": false, "tokens": 0, "text_hash": "09fafe58f0f6ac0fe7542c140d370f05c09b0f252a9094e08b4f3a72ed8457ae"}
+{"begin": "107/vision/0"}
+{"key": "107/vision/0", "wall": 0.06037020869553089, "pred": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35", "present": true, "tokens": 10, "text_hash": "c3e5ef12fbb82f9ba832f8cb7462c570e2268192d993edd51db079f7109d1eae"}
+{"begin": "107/tess/0"}
+{"key": "107/tess/0", "wall": 0.17717566713690758, "pred": "7d9a4f40e6ed915e889521187c4efd2886135c4334e4db78cc0dd7a9b721c2c7", "present": true, "tokens": 11, "text_hash": "fb5672037094afb45935bf3214aec5a8673bd2482890008e6bc64052563fe0db"}
+{"begin": "108/vision/0"}
+{"key": "108/vision/0", "wall": 0.1970682912506163, "pred": "", "present": true, "tokens": 11, "text_hash": "bc9aaeeb5d8d2f29011d3ceafc9bbf247e057c64833eea8d5f5087fa9f577599"}
+{"begin": "108/tess/0"}
+{"key": "108/tess/0", "wall": 0.6169286668300629, "pred": "891937cb335016e9c7074c3781dcb1364e0c660733a8889bbeae83e6aa759be6", "present": true, "tokens": 13, "text_hash": "7143d94a7de36269f151521ad5bdca6411faebd702cac68a97c0e5a491fe8b7f"}
+{"begin": "110/vision/0"}
+{"key": "110/vision/0", "wall": 0.19166812486946583, "pred": "", "present": true, "tokens": 7, "text_hash": "a40106f9bc2deab805c3f285c18f3ce26f6de73dee756ba4ce02f06d78bef68e"}
+{"begin": "110/tess/0"}
+{"key": "110/tess/0", "wall": 0.4282247917726636, "pred": "", "present": false, "tokens": 1, "text_hash": "9595afacbe1896149a43ea4c394b41f948e532303adfb6393da91171041b2d38"}
+{"begin": "111/vision/0"}
+{"key": "111/vision/0", "wall": 0.09836633410304785, "pred": "ad5f9478d603fe97eae2bbff07f76fe7f18610343b5f3bc8e00945ee51b30d2c", "present": true, "tokens": 8, "text_hash": "f4023fcde85a08256410b1fc8dad4ce586f52a1cfa2f0977f380d3c5ea8423a2"}
+{"begin": "111/tess/0"}
+{"key": "111/tess/0", "wall": 0.21573475003242493, "pred": "fd6261b74d3085d504e601443a8c0dbad60ecc60a4ba8eb0553b80f7dba9f7a5", "present": true, "tokens": 10, "text_hash": "ac11aa36b0c64102e7f5e1829ab37055c6ead13946d3b082e646f58c013bffda"}
+{"begin": "112/vision/0"}
+{"key": "112/vision/0", "wall": 0.15564108407124877, "pred": "", "present": true, "tokens": 8, "text_hash": "040bd53809fb25bcd169efc7d82024650edf76380b268d95f3f82b7eee6b4133"}
+{"begin": "112/tess/0"}
+{"key": "112/tess/0", "wall": 0.8609430422075093, "pred": "", "present": true, "tokens": 10, "text_hash": "789fc3d659c2dfcca6b2848533bac7d3236f578bcee64f39235dbcf7da6bc4b9"}
+{"begin": "114/vision/0"}
+{"key": "114/vision/0", "wall": 0.10303891729563475, "pred": "265f10e1bf87701b7aa597c197b6a25b0984777f3443a289d7a92aedd31fddcf", "present": true, "tokens": 13, "text_hash": "5a51af4b04d285a40946f3cab07fedd51af2d499d5643dc4e35448d5b1cdb574"}
+{"begin": "114/tess/0"}
+{"key": "114/tess/0", "wall": 0.3557153749279678, "pred": "265f10e1bf87701b7aa597c197b6a25b0984777f3443a289d7a92aedd31fddcf", "present": true, "tokens": 10, "text_hash": "4bda737a9abdb5d53b9474a3dba2fca8838cd78aec7d5a42c926122303953419"}
+{"begin": "115/vision/0"}
+{"key": "115/vision/0", "wall": 0.06841033324599266, "pred": "", "present": true, "tokens": 13, "text_hash": "2e0525a1817aa8e2e48bb56f58326de3c9d548e827ec43f0f3494c8636cd645b"}
+{"begin": "115/tess/0"}
+{"key": "115/tess/0", "wall": 0.22585183288902044, "pred": "", "present": false, "tokens": 0, "text_hash": "96da0952cbb58b0e9de507c0fa4d8e13d209bd41a9e252292f5e0f60ea2c993e"}
+{"begin": "116/vision/0"}
+{"key": "116/vision/0", "wall": 0.11022491613402963, "pred": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458", "present": true, "tokens": 6, "text_hash": "e5ef2e6e04e252c1d25f663875149ff189e29f4b6d8d7da86a19485cd8bdb667"}
+{"begin": "116/tess/0"}
+{"key": "116/tess/0", "wall": 0.19988691713660955, "pred": "", "present": false, "tokens": 1, "text_hash": "1076205df0ad423ad269272906e407ba8deb4b0041b4679cf5c07584a0dce0d5"}
+{"begin": "125/vision/0"}
+{"key": "125/vision/0", "wall": 0.08405733294785023, "pred": "", "present": true, "tokens": 6, "text_hash": "92b6756c537cde4dd2cef6d7315ef20d8f42fd6324b0281d9e1498cbc742de46"}
+{"begin": "125/tess/0"}
+{"key": "125/tess/0", "wall": 0.18955291714519262, "pred": "", "present": false, "tokens": 3, "text_hash": "356e6ba209710fe83eea48be0b0be53659a813f12d7f9eb6d57121beb318d922"}
+{"begin": "126/vision/0"}
+{"key": "126/vision/0", "wall": 0.10371858393773437, "pred": "1418976f52fa9512ffaecb0ab43c351d3543d2411444d45b86ef237cfcad1d15", "present": true, "tokens": 6, "text_hash": "34668c70f4681a320e1584e750fc208ce3e78e3f10ea6c9eeb8a6986b9b5da0d"}
+{"begin": "126/tess/0"}
+{"key": "126/tess/0", "wall": 0.2417080830782652, "pred": "1418976f52fa9512ffaecb0ab43c351d3543d2411444d45b86ef237cfcad1d15", "present": true, "tokens": 6, "text_hash": "b167953c2f9cc9d9f33ab48168db52a2689aaa5b53f114b51950595e32db250f"}
+{"begin": "134/vision/0"}
+{"key": "134/vision/0", "wall": 0.043006082996726036, "pred": "b06ff625e497afac6d97bd4e3f65fc6636ba421022f1376300ca2a58f58b7d2b", "present": true, "tokens": 8, "text_hash": "b174ed139f650b880f6ede2aa1d33284b30842dd277487b8ae80768fd23e39ba"}
+{"begin": "134/tess/0"}
+{"key": "134/tess/0", "wall": 0.10655283322557807, "pred": "", "present": false, "tokens": 4, "text_hash": "69761f1f030333c55051ab8e21242d3110188cf78f757a47e653d9bcd53710e0"}
+{"begin": "138/vision/0"}
+{"key": "138/vision/0", "wall": 0.17151900008320808, "pred": "", "present": true, "tokens": 29, "text_hash": "3a226ecc6fe9bfffff6d5158a14b8db6d7ee7544fc35929e1cfc84cb79715672"}
+{"begin": "138/tess/0"}
+{"key": "138/tess/0", "wall": 1.0685761664062738, "pred": "", "present": false, "tokens": 8, "text_hash": "86b17ff2773670b5e947e9d9229e25aa3ea0deda3626bc8562766640671d9e22"}
+{"begin": "139/vision/0"}
+{"key": "139/vision/0", "wall": 0.10904870787635446, "pred": "66be31c75ff01570ca07c15e135b0fe33558d1afbf256c9525fe7856045a03e5", "present": true, "tokens": 6, "text_hash": "35b1f2307460e570d5ad2a604c07d5376d5f6345bffdcf2af9c3dbcb159872eb"}
+{"begin": "139/tess/0"}
+{"key": "139/tess/0", "wall": 0.6862256247550249, "pred": "66be31c75ff01570ca07c15e135b0fe33558d1afbf256c9525fe7856045a03e5", "present": true, "tokens": 10, "text_hash": "0104f09302a4e27080a74da937efd5ac448e3b988e32b40de6c4493d3ff792f1"}
+{"begin": "142/vision/0"}
+{"key": "142/vision/0", "wall": 0.09155683405697346, "pred": "", "present": true, "tokens": 11, "text_hash": "7881849dba592e649b6df675fe5fc0086a32592d33149d27a0535e0ed887b3c6"}
+{"begin": "142/tess/0"}
+{"key": "142/tess/0", "wall": 0.23631933284923434, "pred": "eaa4c953623611b7412d03627389a1f239dc50387a837870dd94970c17ea52f1", "present": true, "tokens": 7, "text_hash": "048f346d837922994c4b235c3f03d44dca99f99b1ae3b4c3c4e500a71682b846"}
+{"begin": "143/vision/0"}
+{"key": "143/vision/0", "wall": 0.1036902922205627, "pred": "", "present": true, "tokens": 7, "text_hash": "1a8633462d47e440a4cc64cc27cb647bdd859bb5c4286da0aef08fc4405d634f"}
+{"begin": "143/tess/0"}
+{"key": "143/tess/0", "wall": 0.719283124897629, "pred": "", "present": false, "tokens": 7, "text_hash": "65aa71363819affaa22cfda46ae2f7208060da2521e23bbd326595e50fbc9f4b"}
+{"begin": "144/vision/0"}
+{"key": "144/vision/0", "wall": 0.23671195935457945, "pred": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35", "present": true, "tokens": 9, "text_hash": "b300a93c51c0aa4eaf5e04b9338d1fd7c155b23ea866b8e416263264a66491b8"}
+{"begin": "144/tess/0"}
+{"key": "144/tess/0", "wall": 0.6348165832459927, "pred": "", "present": false, "tokens": 13, "text_hash": "d30526fd12d784afed01542f7b95f3f241355fdf7e153f5362394d1fe9b19cce"}
+{"begin": "146/vision/0"}
+{"key": "146/vision/0", "wall": 0.12261104211211205, "pred": "", "present": true, "tokens": 18, "text_hash": "924b33831620fbd8851e161fc40ca27cbbb7922c90302e5b78e1024167b973fc"}
+{"begin": "146/tess/0"}
+{"key": "146/tess/0", "wall": 0.43324529100209475, "pred": "", "present": true, "tokens": 18, "text_hash": "9c61b9ad889b5f0fc1d4cb2630075d2e10e08e6f09c8e2c5d6a59fbdfefaab7c"}
+{"begin": "147/vision/0"}
+{"key": "147/vision/0", "wall": 0.21098008379340172, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 13, "text_hash": "8cefbbf50e6d0d58270b31abdc318a30d9cf65fe8b9ea666ad8155b35b45b442"}
+{"begin": "147/tess/0"}
+{"key": "147/tess/0", "wall": 0.1485166670754552, "pred": "", "present": false, "tokens": 0, "text_hash": "89129224cc46644fb58718615eee50978f852427046c81039168f1cfd22936f4"}
+{"begin": "149/vision/0"}
+{"key": "149/vision/0", "wall": 0.09858270827680826, "pred": "ad5f9478d603fe97eae2bbff07f76fe7f18610343b5f3bc8e00945ee51b30d2c", "present": true, "tokens": 36, "text_hash": "c2dc94e284bb0b56fd5ecbc257c9a1b214f4ddcf33cbfa627bf90c473a30e6e4"}
+{"begin": "149/tess/0"}
+{"key": "149/tess/0", "wall": 0.25396558409556746, "pred": "", "present": true, "tokens": 32, "text_hash": "2e3ec4efb2a4bbaf64cb32b5d783eb105e300ce8ffd126ea29021abb5f4a066c"}
+{"begin": "150/vision/0"}
+{"key": "150/vision/0", "wall": 0.14264595927670598, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 8, "text_hash": "0f105cf49522b3383ef3b4868f75f591d4fb53887b2facaba1e483fc5b8b74b0"}
+{"begin": "150/tess/0"}
+{"key": "150/tess/0", "wall": 0.47044958313927054, "pred": "7d9a4f40e6ed915e889521187c4efd2886135c4334e4db78cc0dd7a9b721c2c7", "present": true, "tokens": 13, "text_hash": "6842d209f8f6df2392c08d841571deea608c8fd8b2e819f6cfd44b99cbea89ee"}
+{"begin": "154/vision/0"}
+{"key": "154/vision/0", "wall": 0.11655504163354635, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 7, "text_hash": "eb390c4081e6079ea0e4f19ff7b2f67b0892000e3b215b4939f69c4a8fc96642"}
+{"begin": "154/tess/0"}
+{"key": "154/tess/0", "wall": 0.8503048750571907, "pred": "", "present": false, "tokens": 14, "text_hash": "c0e42e7fdfcdd7ac44dbcb5cac9bc9d5ba425398b6bebb00413e36f89989364c"}
+{"begin": "155/vision/0"}
+{"key": "155/vision/0", "wall": 0.06054433295503259, "pred": "c2df35004019b16591cc9c7ef6147b589d1eabd2dbd98232859c3cf9acd74a37", "present": true, "tokens": 7, "text_hash": "fe8cf09e42f68ab930cd280328a564f9d18e089f5e38d410410068be35977178"}
+{"begin": "155/tess/0"}
+{"key": "155/tess/0", "wall": 0.12051574978977442, "pred": "c2df35004019b16591cc9c7ef6147b589d1eabd2dbd98232859c3cf9acd74a37", "present": true, "tokens": 6, "text_hash": "fe20c9b8d46fef6455571c4d083f2f59e8c1ccf1f2f13faf56d18885379578e0"}
+{"begin": "156/vision/0"}
+{"key": "156/vision/0", "wall": 0.0677512502297759, "pred": "", "present": true, "tokens": 13, "text_hash": "aaacb17e32c62f96f862e4969ececfa724f91bf37e730f86b487881391b48369"}
+{"begin": "156/tess/0"}
+{"key": "156/tess/0", "wall": 0.17312608333304524, "pred": "ba5059251a6da2de76241a64ea8a7e218199930756de98e367a98d6dfc238c77", "present": true, "tokens": 16, "text_hash": "ffd56fe4f6e0343112adf0967b9e7b25a39e163c6925baeaddfbf44d263db0b1"}
+{"begin": "161/vision/0"}
+{"key": "161/vision/0", "wall": 0.09670333378016949, "pred": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58", "present": true, "tokens": 15, "text_hash": "4e1e6bb5038966109008ddec75209e62efc43327b09d6c86835b7972c1681dfc"}
+{"begin": "161/tess/0"}
+{"key": "161/tess/0", "wall": 0.18694137502461672, "pred": "", "present": false, "tokens": 0, "text_hash": "0eb5b8d6f81bc677da8a08567cc4fa9a06a57e9ec8da85ed73a7f62727996002"}
+{"begin": "163/vision/0"}
+{"key": "163/vision/0", "wall": 0.09184850007295609, "pred": "c5d1866aabc15dda07995e73b08c4ccb514947dcd3a621cea851af5fe366f11b", "present": true, "tokens": 8, "text_hash": "500e815219bc78d0d015f73e26956fe53acf3db5369620601b7400d71cc9d1c4"}
+{"begin": "163/tess/0"}
+{"key": "163/tess/0", "wall": 0.5108809997327626, "pred": "eef8c52780f4af3a252627ce9cafd6fca75d2e29aa24227f55c9c3b226157e6e", "present": true, "tokens": 10, "text_hash": "7e5641bc8fa756e7d9e187879b0a06d3387a498fba34a06825b4bdf4a39accf6"}
+{"begin": "167/vision/0"}
+{"key": "167/vision/0", "wall": 0.19560879189521074, "pred": "", "present": true, "tokens": 10, "text_hash": "145f264fe5330727badf524999a777d67b9b609fdfabf37ca9946c60db7f9464"}
+{"begin": "167/tess/0"}
+{"key": "167/tess/0", "wall": 0.4000832922756672, "pred": "", "present": false, "tokens": 0, "text_hash": "688b04a8eb52829964fd450976cfbcf824194816947c393a0e1e32aae684e7a0"}
+{"begin": "168/vision/0"}
+{"key": "168/vision/0", "wall": 0.09273395780473948, "pred": "6ae5ceaa679e385f08db173ca5dff735c7b1661da92f8e1ce9afdfff61d2a60a", "present": true, "tokens": 9, "text_hash": "2718c81191ba46f80fa97ff05a4bcaa704d98858b44cce10e7024fb96c95bbf7"}
+{"begin": "168/tess/0"}
+{"key": "168/tess/0", "wall": 0.2732296250760555, "pred": "93654b454b7bc1eea6739e8ca279d028a9f2650c4f3e8843abc47fc5a8893300", "present": false, "tokens": 9, "text_hash": "091d29791253bf541592a1d2e5f62ffb5b124a6d79c05ab8cbf60e160466753f"}
+{"begin": "171/vision/0"}
+{"key": "171/vision/0", "wall": 0.09199508326128125, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 12, "text_hash": "b6a052303730d2eed2699651f6e4552bd2a54593972f459e3ac2661e77900a7b"}
+{"begin": "171/tess/0"}
+{"key": "171/tess/0", "wall": 0.26895808428525925, "pred": "", "present": true, "tokens": 14, "text_hash": "edcc6bc31e84a3eaf31c9966f43d10597435870b6855275b54b07d246db3b1e2"}
+{"begin": "178/vision/0"}
+{"key": "178/vision/0", "wall": 0.07810408342629671, "pred": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35", "present": true, "tokens": 8, "text_hash": "90a4d9943fd116b37e3f47c61a519aac9f39c4c3e144d5b9a19830790a9105bf"}
+{"begin": "178/tess/0"}
+{"key": "178/tess/0", "wall": 0.11435220809653401, "pred": "", "present": false, "tokens": 3, "text_hash": "1eec7b93fe86b5218659564e687d16c8e479d98d67071bb6e721f164f173f56a"}
+{"begin": "179/vision/0"}
+{"key": "179/vision/0", "wall": 0.0914631662890315, "pred": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a", "present": false, "tokens": 18, "text_hash": "776a770b7d9682e7e12a81154a031d46f2ea42da75a89d495fc4c20cc3f7ab94"}
+{"begin": "179/tess/0"}
+{"key": "179/tess/0", "wall": 0.1540232920087874, "pred": "", "present": false, "tokens": 2, "text_hash": "1f7fa0223aa21773a54b76bc888e6658c881a6bf6a5a3ad6624e24b0311bae85"}
+{"begin": "182/vision/0"}
+{"key": "182/vision/0", "wall": 0.06725641712546349, "pred": "", "present": true, "tokens": 9, "text_hash": "766df60bbe182484233be637bdafabcc9ea808683d11c8189e756aa6cae2f414"}
+{"begin": "182/tess/0"}
+{"key": "182/tess/0", "wall": 0.17107087513431907, "pred": "66be31c75ff01570ca07c15e135b0fe33558d1afbf256c9525fe7856045a03e5", "present": true, "tokens": 10, "text_hash": "ba16c466be2bdba8c5564ffea47731b9d3386738167d6f14832087d4a76b511b"}
+{"begin": "185/vision/0"}
+{"key": "185/vision/0", "wall": 0.1484558330848813, "pred": "b1d78565014f5b9ab86c554bf3b1056cca67318a0cce072a68df4d0f9b4ff1d1", "present": true, "tokens": 18, "text_hash": "bde8847e10b1cbfe41baf4557dc31958c37cb797276e988647618b4fe23ab671"}
+{"begin": "185/tess/0"}
+{"key": "185/tess/0", "wall": 0.5885276668705046, "pred": "40400a465f3459c6e46790687478b9e1a3d0018f42c49e689f5c279baee58037", "present": true, "tokens": 16, "text_hash": "bb8f98ccb7fc8e7b9f19068b229fc2c9363040c531568b5c11ed26b24b86f73b"}
+{"begin": "187/vision/0"}
+{"key": "187/vision/0", "wall": 0.20012325001880527, "pred": "efe8564971192c24d29c7aedb7c5230aeaf13dbac7815bb7bd2206bdcc483350", "present": false, "tokens": 6, "text_hash": "31aada0a7888ed5144e4c4da2300d6d215b4be372a0bebab49bb2d6f94b1f582"}
+{"begin": "187/tess/0"}
+{"key": "187/tess/0", "wall": 0.9027863326482475, "pred": "", "present": false, "tokens": 9, "text_hash": "d846f94f9fe4e75b7ab5f68e36eb3b587fb6c819bac29756fe1cff3ff253f540"}
+{"begin": "191/vision/0"}
+{"key": "191/vision/0", "wall": 0.12706420803442597, "pred": "", "present": true, "tokens": 29, "text_hash": "1281347f8a31fe21b1a1a4ef9ef7873adaed7566611da2818828d02ba347a4cd"}
+{"begin": "191/tess/0"}
+{"key": "191/tess/0", "wall": 0.28108870796859264, "pred": "", "present": false, "tokens": 14, "text_hash": "491b15c3ee18f24b8c0a5e8a9c6f7d6ceffa5e72cb37b8553e28f13efdd1a9a2"}
+{"begin": "192/vision/0"}
+{"key": "192/vision/0", "wall": 0.0788268749602139, "pred": "5c9c2ec6bd0c2b09c47c31f45703b154472ff360e6d9426dd16679025f673f49", "present": true, "tokens": 9, "text_hash": "f8eb747ab18dcaf6a4c233b4bf555d6cbf3e494e8a2bd397f00ef5b8a13e0111"}
+{"begin": "192/tess/0"}
+{"key": "192/tess/0", "wall": 0.12229229090735316, "pred": "", "present": true, "tokens": 5, "text_hash": "3e57372ffdf9bb8b5783ed6b67e9a0d61e18776009a6692d374d32b16d2bf73a"}
+{"begin": "196/vision/0"}
+{"key": "196/vision/0", "wall": 0.0811877497471869, "pred": "4e49800fbc3cefb76b1b887fa36a8dbd6dd283667258c613e1754fa3d266fefb", "present": true, "tokens": 10, "text_hash": "80243956be4cadabf3b6dc8013f6b035f94c85d46499d5d622ca5d6f3bde4097"}
+{"begin": "196/tess/0"}
+{"key": "196/tess/0", "wall": 0.24371016724035144, "pred": "9c978dcb04837772fa07f07e3c1a8ccb8aa4b7bb175a9e96b8f1ccb0c71f474a", "present": true, "tokens": 12, "text_hash": "c5a333cc052e3caf2e4c050a4c302df8a2dafac8f2472c863abdf0662214baa5"}
+{"begin": "197/vision/0"}
+{"key": "197/vision/0", "wall": 0.06624629069119692, "pred": "61b8fa28b26002401d2404da5d867ca7cdb3089e8d845b3a5cf69f10fc637116", "present": true, "tokens": 16, "text_hash": "2763f63f0cb673671607dc2659d097ef5540fba3b635e82a82a2706c3dbce47c"}
+{"begin": "197/tess/0"}
+{"key": "197/tess/0", "wall": 0.08401816571131349, "pred": "", "present": false, "tokens": 3, "text_hash": "9e02374b938a3261851af83802dd0ff4bc4ba421de65983c9b3ac0f935793e2b"}
+{"begin": "198/vision/0"}
+{"key": "198/vision/0", "wall": 0.05322499992325902, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 9, "text_hash": "daa2e2f0bc28a0f785ae648656828917900820d56a6dcd4964e95ed30e5ddce4"}
+{"begin": "198/tess/0"}
+{"key": "198/tess/0", "wall": 0.07022350002080202, "pred": "", "present": false, "tokens": 0, "text_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
+{"begin": "0/vision/1"}
+{"key": "0/vision/1", "wall": 0.14683308312669396, "pred": "d738059b2a4f19b0e605c10f9cb8657f837bcb38aacd636761efae98bb7d4c45", "present": true, "tokens": 33, "text_hash": "640e4170fcbdcc27afc64ab72b6a65d72a868325957848e266d7ed2c87de764e"}
+{"begin": "0/tess/1"}
+{"key": "0/tess/1", "wall": 0.11884520808234811, "pred": "", "present": false, "tokens": 0, "text_hash": "0ce1750845c5f1767a04bcb14cbcdc338675ecf3ce8948c9dda13c12fe6de2fb"}
+{"begin": "1/vision/1"}
+{"key": "1/vision/1", "wall": 0.10595470806583762, "pred": "40400a465f3459c6e46790687478b9e1a3d0018f42c49e689f5c279baee58037", "present": true, "tokens": 15, "text_hash": "c0149c79f21ffbe22ff2d85d828eb3ab87a8319bca6c2705ffc8b686c41acfbd"}
+{"begin": "1/tess/1"}
+{"key": "1/tess/1", "wall": 0.30138308415189385, "pred": "", "present": false, "tokens": 10, "text_hash": "27c5f04d22d3cf0368b39aa53a766cbc7bc27ccbc481cff45e2c5acbd13adf8d"}
+{"begin": "2/vision/1"}
+{"key": "2/vision/1", "wall": 0.09175462508574128, "pred": "", "present": true, "tokens": 15, "text_hash": "209f2bacadb88caa0263637002b9dd3072ff7e53d99f1e83ec7ffe9a0e860e95"}
+{"begin": "2/tess/1"}
+{"key": "2/tess/1", "wall": 0.2758685830049217, "pred": "89de4a41cc832f5687f7dc547d27eb404f4be92cae9eb3b315aaeaa8ebb3a717", "present": true, "tokens": 16, "text_hash": "b2ca67f5d60cb42e0c46513c12169e4a99b5cb459820206594ee46fa037e1d3c"}
+{"begin": "3/vision/1"}
+{"key": "3/vision/1", "wall": 0.11079216608777642, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 10, "text_hash": "f89f28e7ea34524676347f7f822c964208d2fcf70f57ad7c4835b4a6a1bfb969"}
+{"begin": "3/tess/1"}
+{"key": "3/tess/1", "wall": 0.2054335828870535, "pred": "716deaf9e225c0b8493cfc85b0f749f000fa9549249484402df3bb40d4bd31fe", "present": true, "tokens": 11, "text_hash": "0baab1e7d940507c4ec4faa9d6cc64ed9d491b1407ce013817e3e3204f582988"}
+{"begin": "4/vision/1"}
+{"key": "4/vision/1", "wall": 0.08807391626760364, "pred": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58", "present": true, "tokens": 9, "text_hash": "fcbf138e55de66868b43daaf9190145bd0e577ca43a0f869a84da876942e79ce"}
+{"begin": "4/tess/1"}
+{"key": "4/tess/1", "wall": 0.1980197918601334, "pred": "d2e33e9f03d4fe2f8d8e524f04677f0aa4ace3ed47a2735d731dc7a44b995619", "present": false, "tokens": 8, "text_hash": "35280022f861e5896961d8680109a89580d42e80f15eb041242f051493dd77b2"}
+{"begin": "5/vision/1"}
+{"key": "5/vision/1", "wall": 0.20090987533330917, "pred": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b", "present": true, "tokens": 17, "text_hash": "9d2cc70605547cfcc131b066740b7c0ee8f89e5f9bc9efcc22405c6bb0f6528e"}
+{"begin": "5/tess/1"}
+{"key": "5/tess/1", "wall": 0.63484379183501, "pred": "", "present": false, "tokens": 3, "text_hash": "f9dea667c6e09dc2d9e6adc2e46af130328781b5fa5cd0f2f67988cb3935ee0c"}
+{"begin": "7/vision/1"}
+{"key": "7/vision/1", "wall": 0.08440079167485237, "pred": "", "present": true, "tokens": 8, "text_hash": "9f239d9780448eca0f8fe3731a766c4ce597d4679741622c3da7036d85b429dd"}
+{"begin": "7/tess/1"}
+{"key": "7/tess/1", "wall": 0.1551381670869887, "pred": "983bd614bb5afece5ab3b6023f71147cd7b6bc2314f9d27af7422541c6558389", "present": false, "tokens": 9, "text_hash": "d1c010ed36bcbe67a2613b43c45059d49f98ebb62f0a0a06c33fd78c68bfe000"}
+{"begin": "8/vision/1"}
+{"key": "8/vision/1", "wall": 0.0826775417663157, "pred": "", "present": true, "tokens": 9, "text_hash": "d1d17f80aba008181045d04ef59d66d36e6cdaa4fba4fecc8f812b7619006904"}
+{"begin": "8/tess/1"}
+{"key": "8/tess/1", "wall": 0.2904897090047598, "pred": "", "present": true, "tokens": 11, "text_hash": "63d147ca90aeaa75b9b49f0a2de0e3ebbd9c0c0e3d24f77cd0eb7550de9b3810"}
+{"begin": "9/vision/1"}
+{"key": "9/vision/1", "wall": 0.07853025011718273, "pred": "", "present": true, "tokens": 7, "text_hash": "1325eaac6745f7fe353b98eb6051fe14953ade1c694547285e4db7d55f3ad292"}
+{"begin": "9/tess/1"}
+{"key": "9/tess/1", "wall": 0.18463712511584163, "pred": "", "present": true, "tokens": 6, "text_hash": "e081daea7b31f5b2e72633267cdc63413a2b810867668c444f516dc29252def2"}
+{"begin": "10/vision/1"}
+{"key": "10/vision/1", "wall": 0.04354524984955788, "pred": "", "present": true, "tokens": 6, "text_hash": "ba08900010fb4be7db41938a88435624d1031229045de97914d54fbe28379099"}
+{"begin": "10/tess/1"}
+{"key": "10/tess/1", "wall": 0.08707991614937782, "pred": "", "present": false, "tokens": 2, "text_hash": "f0e5e0af0d0390d626e49c20988144566e48f5a5b0607e2e4048bbaedacec1b5"}
+{"begin": "11/vision/1"}
+{"key": "11/vision/1", "wall": 0.10046604182571173, "pred": "4520eeb3ad812cd23d834f7475ada6c20c749523575ee1ebbc79f4b8199e8930", "present": true, "tokens": 13, "text_hash": "be6f3443d99946a4b3f7c2448062204428f309697ff495f74c00f386c80b2715"}
+{"begin": "11/tess/1"}
+{"key": "11/tess/1", "wall": 0.1286951252259314, "pred": "", "present": false, "tokens": 2, "text_hash": "05b1d1332ce2a2a9c12dc11225c3c3c867b7229e4d31e1ba9a586b687c875d82"}
+{"begin": "12/vision/1"}
+{"key": "12/vision/1", "wall": 0.07596891606226563, "pred": "4bea2b7da1526153816ac50d6d2ebd939a699c6bb497bc16af7afb886c1cb8f2", "present": true, "tokens": 17, "text_hash": "2554d14d759692a8c137734f754bdaabd3a1545daec427aa5ba76a02d42ea101"}
+{"begin": "12/tess/1"}
+{"key": "12/tess/1", "wall": 0.19397937506437302, "pred": "", "present": false, "tokens": 10, "text_hash": "1e8ce72598d16f7c8c8032fecf4db326ac25ecdc5f0e58c8995edf2e3fe33f8d"}
+{"begin": "13/vision/1"}
+{"key": "13/vision/1", "wall": 0.2035480411723256, "pred": "9e38cd6cf43f1668080b517419689d682c82e675ac864e75f67adc705a95dcb8", "present": true, "tokens": 12, "text_hash": "f0e5236dc374d4833d7e948b4db60c9d2472c8a316632355b39e7ffc523eeebf"}
+{"begin": "13/tess/1"}
+{"key": "13/tess/1", "wall": 0.7350705000571907, "pred": "", "present": false, "tokens": 13, "text_hash": "b0df0e9775053542900d6b4d4a3a66d6fda670027c97183e4797732d11b59a86"}
+{"begin": "14/vision/1"}
+{"key": "14/vision/1", "wall": 0.06380245834589005, "pred": "", "present": true, "tokens": 11, "text_hash": "549b3003e02828b891fbb1636c89a3e20eae61e9cab96c5d3885dd6b0c471d6b"}
+{"begin": "14/tess/1"}
+{"key": "14/tess/1", "wall": 0.15021375007927418, "pred": "0812a4ef4ea9e800e2cb87a311317fdb06f80ab8700c7185b35588b3d6953739", "present": true, "tokens": 5, "text_hash": "d4d5a18a97492c6fa3574948e7b8f3825528e60a46a0884c346c79e516042249"}
+{"begin": "16/vision/1"}
+{"key": "16/vision/1", "wall": 0.07966683432459831, "pred": "", "present": true, "tokens": 6, "text_hash": "b7292cacb45a26f6651a50ef5f64b2a8cba8d9d4fe9ff06644a168f7f335393c"}
+{"begin": "16/tess/1"}
+{"key": "16/tess/1", "wall": 0.1631589592434466, "pred": "891937cb335016e9c7074c3781dcb1364e0c660733a8889bbeae83e6aa759be6", "present": true, "tokens": 6, "text_hash": "94964629dd107f330bb3f753771c0cfb1c179812e35bdb58330f2106a5d3eb73"}
+{"begin": "17/vision/1"}
+{"key": "17/vision/1", "wall": 0.06359262531623244, "pred": "", "present": true, "tokens": 12, "text_hash": "d6917801830675b5a80ddc8c638938608cd4012a4091a46f83d540555f8d1924"}
+{"begin": "17/tess/1"}
+{"key": "17/tess/1", "wall": 0.12827545823529363, "pred": "", "present": true, "tokens": 4, "text_hash": "86149edb47d0873e0c356da849c55968e05c6b5e428f239be54120d4d25c029a"}

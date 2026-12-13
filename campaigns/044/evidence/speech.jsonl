@@ -1,0 +1,512 @@
+{"begin": "0/5/0/fixed"}
+{"key": "0/5/0/fixed", "wall": 0.0005715419538319111, "pred": 2, "snr": null, "pcm": "f6482a480026d2a72e4b95e9d7b015f23da589dd641954b0513d42b1ac671e0d"}
+{"begin": "0/5/0/dtw"}
+{"key": "0/5/0/dtw", "wall": 0.005349041894078255, "pred": 0, "snr": null, "pcm": "f6482a480026d2a72e4b95e9d7b015f23da589dd641954b0513d42b1ac671e0d"}
+{"begin": "0/5/1/fixed"}
+{"key": "0/5/1/fixed", "wall": 0.00023058289662003517, "pred": 0, "snr": 14.999876277622192, "pcm": "5e7df1c56b5efcfd5d90e26f4ee29013bc7c24811f2d18d7a3689f24aaa71e1d"}
+{"begin": "0/5/1/dtw"}
+{"key": "0/5/1/dtw", "wall": 0.002148041967302561, "pred": 0, "snr": 14.999876277622192, "pcm": "5e7df1c56b5efcfd5d90e26f4ee29013bc7c24811f2d18d7a3689f24aaa71e1d"}
+{"begin": "0/6/0/fixed"}
+{"key": "0/6/0/fixed", "wall": 0.0002547916956245899, "pred": 0, "snr": null, "pcm": "e080048d18facf934c9e2d664baedae3c1c2d5015806ba2effca3cb3da416995"}
+{"begin": "0/6/0/dtw"}
+{"key": "0/6/0/dtw", "wall": 0.007443292066454887, "pred": 0, "snr": null, "pcm": "e080048d18facf934c9e2d664baedae3c1c2d5015806ba2effca3cb3da416995"}
+{"begin": "0/6/1/fixed"}
+{"key": "0/6/1/fixed", "wall": 0.0002561667934060097, "pred": 0, "snr": 15.000002665089545, "pcm": "d5ee8dd1fea64b98ec64a178c8eb9dc14e172b1697e617d5303379b7c08485b2"}
+{"begin": "0/6/1/dtw"}
+{"key": "0/6/1/dtw", "wall": 0.008606042247265577, "pred": 0, "snr": 15.000002665089545, "pcm": "d5ee8dd1fea64b98ec64a178c8eb9dc14e172b1697e617d5303379b7c08485b2"}
+{"begin": "0/7/0/fixed"}
+{"key": "0/7/0/fixed", "wall": 0.00039566634222865105, "pred": 0, "snr": null, "pcm": "2a5ffb7a220314cc57f40a1939b58dd54c0e69a7b139019a050605863381c93d"}
+{"begin": "0/7/0/dtw"}
+{"key": "0/7/0/dtw", "wall": 0.0038876249454915524, "pred": 3, "snr": null, "pcm": "2a5ffb7a220314cc57f40a1939b58dd54c0e69a7b139019a050605863381c93d"}
+{"begin": "0/7/1/fixed"}
+{"key": "0/7/1/fixed", "wall": 0.00026941578835248947, "pred": 0, "snr": 14.999922150878245, "pcm": "a931b28ac7714122081646ad87d4ac4506b49f06208e931efde9e8b684e1a600"}
+{"begin": "0/7/1/dtw"}
+{"key": "0/7/1/dtw", "wall": 0.0031027081422507763, "pred": 0, "snr": 14.999922150878245, "pcm": "a931b28ac7714122081646ad87d4ac4506b49f06208e931efde9e8b684e1a600"}
+{"begin": "0/8/0/fixed"}
+{"key": "0/8/0/fixed", "wall": 0.0002217092551290989, "pred": 0, "snr": null, "pcm": "81cbd5003357cc1ddbf758d2422cf5f880aff24413187b6812fab2e8a5f13ae2"}
+{"begin": "0/8/0/dtw"}
+{"key": "0/8/0/dtw", "wall": 0.0019272500649094582, "pred": 2, "snr": null, "pcm": "81cbd5003357cc1ddbf758d2422cf5f880aff24413187b6812fab2e8a5f13ae2"}
+{"begin": "0/8/1/fixed"}
+{"key": "0/8/1/fixed", "wall": 0.00035458290949463844, "pred": 0, "snr": 14.999972475719971, "pcm": "af4f77d7c745e307e2537792467e833aabe3fcb763c087ecb342ca8f3cccd31e"}
+{"begin": "0/8/1/dtw"}
+{"key": "0/8/1/dtw", "wall": 0.0023403330706059933, "pred": 2, "snr": 14.999972475719971, "pcm": "af4f77d7c745e307e2537792467e833aabe3fcb763c087ecb342ca8f3cccd31e"}
+{"begin": "0/9/0/fixed"}
+{"key": "0/9/0/fixed", "wall": 0.00035058287903666496, "pred": 1, "snr": null, "pcm": "f001b658cee7dcb7c856457c3bec3293c5c1454bc3f3daf12cbc41011b5016ab"}
+{"begin": "0/9/0/dtw"}
+{"key": "0/9/0/dtw", "wall": 0.003221165854483843, "pred": 0, "snr": null, "pcm": "f001b658cee7dcb7c856457c3bec3293c5c1454bc3f3daf12cbc41011b5016ab"}
+{"begin": "0/9/1/fixed"}
+{"key": "0/9/1/fixed", "wall": 0.0003458750434219837, "pred": 2, "snr": 14.999928995724305, "pcm": "c753e475ef52a62d93e582a0e4d772ac53a4eb221701b8d271ee38f2211bca27"}
+{"begin": "0/9/1/dtw"}
+{"key": "0/9/1/dtw", "wall": 0.003346166107803583, "pred": 0, "snr": 14.999928995724305, "pcm": "c753e475ef52a62d93e582a0e4d772ac53a4eb221701b8d271ee38f2211bca27"}
+{"begin": "0/10/0/fixed"}
+{"key": "0/10/0/fixed", "wall": 0.0003610840067267418, "pred": 2, "snr": null, "pcm": "ce013f4268bfd7eb04193780ab73c7afcdefaa8115fa81da1ecd878f345b1a63"}
+{"begin": "0/10/0/dtw"}
+{"key": "0/10/0/dtw", "wall": 0.002925375010818243, "pred": 3, "snr": null, "pcm": "ce013f4268bfd7eb04193780ab73c7afcdefaa8115fa81da1ecd878f345b1a63"}
+{"begin": "0/10/1/fixed"}
+{"key": "0/10/1/fixed", "wall": 0.0002182922326028347, "pred": 2, "snr": 15.000006724426322, "pcm": "81a912c41a9706cc4c17d3f0232d0a0c14cbf363afaf26b451a7c16f355b98c3"}
+{"begin": "0/10/1/dtw"}
+{"key": "0/10/1/dtw", "wall": 0.003717709332704544, "pred": 3, "snr": 15.000006724426322, "pcm": "81a912c41a9706cc4c17d3f0232d0a0c14cbf363afaf26b451a7c16f355b98c3"}
+{"begin": "0/11/0/fixed"}
+{"key": "0/11/0/fixed", "wall": 0.00022350018844008446, "pred": 0, "snr": null, "pcm": "bfe03a9f3667ade96cce2b99891b849c744f60c0dc714bdc20a97806b68a8089"}
+{"begin": "0/11/0/dtw"}
+{"key": "0/11/0/dtw", "wall": 0.003022291697561741, "pred": 0, "snr": null, "pcm": "bfe03a9f3667ade96cce2b99891b849c744f60c0dc714bdc20a97806b68a8089"}
+{"begin": "0/11/1/fixed"}
+{"key": "0/11/1/fixed", "wall": 0.0002688337117433548, "pred": 0, "snr": 15.000106411415938, "pcm": "5c23a0fa6939c553cc944c7a1ddcc76e87f7fc86671e178de3b9d8c0bf6dff14"}
+{"begin": "0/11/1/dtw"}
+{"key": "0/11/1/dtw", "wall": 0.0034578340128064156, "pred": 0, "snr": 15.000106411415938, "pcm": "5c23a0fa6939c553cc944c7a1ddcc76e87f7fc86671e178de3b9d8c0bf6dff14"}
+{"begin": "0/12/0/fixed"}
+{"key": "0/12/0/fixed", "wall": 0.000223665963858366, "pred": 2, "snr": null, "pcm": "aff4376c0f843dc0e02d76e222a71be8ca640f8d5e0c8970f7746edb8e9628d3"}
+{"begin": "0/12/0/dtw"}
+{"key": "0/12/0/dtw", "wall": 0.0017377501353621483, "pred": 0, "snr": null, "pcm": "aff4376c0f843dc0e02d76e222a71be8ca640f8d5e0c8970f7746edb8e9628d3"}
+{"begin": "0/12/1/fixed"}
+{"key": "0/12/1/fixed", "wall": 0.00020187534391880035, "pred": 0, "snr": 14.999917086886306, "pcm": "f914c0621ee88ee78dffad2c48d0a149cf5718241903bebcf9ea9a3135c0afd4"}
+{"begin": "0/12/1/dtw"}
+{"key": "0/12/1/dtw", "wall": 0.001867000013589859, "pred": 0, "snr": 14.999917086886306, "pcm": "f914c0621ee88ee78dffad2c48d0a149cf5718241903bebcf9ea9a3135c0afd4"}
+{"begin": "0/13/0/fixed"}
+{"key": "0/13/0/fixed", "wall": 0.00020320899784564972, "pred": 0, "snr": null, "pcm": "cb636a68d0e112b33f95a985c2b935b97e0558f54c2149a8fa7ad3677dec233b"}
+{"begin": "0/13/0/dtw"}
+{"key": "0/13/0/dtw", "wall": 0.0022531249560415745, "pred": 0, "snr": null, "pcm": "cb636a68d0e112b33f95a985c2b935b97e0558f54c2149a8fa7ad3677dec233b"}
+{"begin": "0/13/1/fixed"}
+{"key": "0/13/1/fixed", "wall": 0.00021350011229515076, "pred": 0, "snr": 14.999977712755497, "pcm": "55d4ec7133dfc9d41c4265b0e9038d4aac6b7e781c6d476d40205bdc9e9e853d"}
+{"begin": "0/13/1/dtw"}
+{"key": "0/13/1/dtw", "wall": 0.00220829201862216, "pred": 0, "snr": 14.999977712755497, "pcm": "55d4ec7133dfc9d41c4265b0e9038d4aac6b7e781c6d476d40205bdc9e9e853d"}
+{"begin": "0/14/0/fixed"}
+{"key": "0/14/0/fixed", "wall": 0.000215957872569561, "pred": 3, "snr": null, "pcm": "26d0cfc09899f96edee0ed26b7d1517460a06dfda47aab2db945050c406b94e7"}
+{"begin": "0/14/0/dtw"}
+{"key": "0/14/0/dtw", "wall": 0.0034227920696139336, "pred": 3, "snr": null, "pcm": "26d0cfc09899f96edee0ed26b7d1517460a06dfda47aab2db945050c406b94e7"}
+{"begin": "0/14/1/fixed"}
+{"key": "0/14/1/fixed", "wall": 0.00023108301684260368, "pred": 3, "snr": 15.000028849014207, "pcm": "c7076ca9eb4d4a85c8b861afa1af6383081ba6b6a21bca4f99b82b956ab18f9b"}
+{"begin": "0/14/1/dtw"}
+{"key": "0/14/1/dtw", "wall": 0.003574542235583067, "pred": 0, "snr": 15.000028849014207, "pcm": "c7076ca9eb4d4a85c8b861afa1af6383081ba6b6a21bca4f99b82b956ab18f9b"}
+{"begin": "0/15/0/fixed"}
+{"key": "0/15/0/fixed", "wall": 0.00022445758804678917, "pred": 0, "snr": null, "pcm": "26c4531d9f34cdce0adabb088c10830a3763fda1c1578cebaa2596034f425cbb"}
+{"begin": "0/15/0/dtw"}
+{"key": "0/15/0/dtw", "wall": 0.0016397498548030853, "pred": 0, "snr": null, "pcm": "26c4531d9f34cdce0adabb088c10830a3763fda1c1578cebaa2596034f425cbb"}
+{"begin": "0/15/1/fixed"}
+{"key": "0/15/1/fixed", "wall": 0.0002027922309935093, "pred": 0, "snr": 14.999802575905113, "pcm": "2787f8cf449d2a3265ef317fbde32d29986686ad97a979561322224d3be4569c"}
+{"begin": "0/15/1/dtw"}
+{"key": "0/15/1/dtw", "wall": 0.0017674998380243778, "pred": 0, "snr": 14.999802575905113, "pcm": "2787f8cf449d2a3265ef317fbde32d29986686ad97a979561322224d3be4569c"}
+{"begin": "0/16/0/fixed"}
+{"key": "0/16/0/fixed", "wall": 0.00020150002092123032, "pred": 3, "snr": null, "pcm": "fcb3f8c9d1c07f4fe0992f7c34dfeceae3831bce2faba3ca95489356087e0245"}
+{"begin": "0/16/0/dtw"}
+{"key": "0/16/0/dtw", "wall": 0.0023587080650031567, "pred": 2, "snr": null, "pcm": "fcb3f8c9d1c07f4fe0992f7c34dfeceae3831bce2faba3ca95489356087e0245"}
+{"begin": "0/16/1/fixed"}
+{"key": "0/16/1/fixed", "wall": 0.0002026660367846489, "pred": 0, "snr": 15.000023966922534, "pcm": "eb7475865224fed3c384774ae977a5f1dd8e16519af54a793d9cdef3fbf0921c"}
+{"begin": "0/16/1/dtw"}
+{"key": "0/16/1/dtw", "wall": 0.002538166008889675, "pred": 3, "snr": 15.000023966922534, "pcm": "eb7475865224fed3c384774ae977a5f1dd8e16519af54a793d9cdef3fbf0921c"}
+{"begin": "0/17/0/fixed"}
+{"key": "0/17/0/fixed", "wall": 0.000250374898314476, "pred": 0, "snr": null, "pcm": "03a33f8955d67b476acd785310a54a05d29433a473875558621d3555201a2898"}
+{"begin": "0/17/0/dtw"}
+{"key": "0/17/0/dtw", "wall": 0.0019001252949237823, "pred": 0, "snr": null, "pcm": "03a33f8955d67b476acd785310a54a05d29433a473875558621d3555201a2898"}
+{"begin": "0/17/1/fixed"}
+{"key": "0/17/1/fixed", "wall": 0.0002027079463005066, "pred": 0, "snr": 14.999966790456424, "pcm": "aede3d2a9645ab3fb7c1f26a20d979427338a1b839a5a12cb9ee87e32930dd3d"}
+{"begin": "0/17/1/dtw"}
+{"key": "0/17/1/dtw", "wall": 0.0018800003454089165, "pred": 0, "snr": 14.999966790456424, "pcm": "aede3d2a9645ab3fb7c1f26a20d979427338a1b839a5a12cb9ee87e32930dd3d"}
+{"begin": "0/18/0/fixed"}
+{"key": "0/18/0/fixed", "wall": 0.00020262505859136581, "pred": 2, "snr": null, "pcm": "359ca865ff452d4dd02c2d3d5fb936dcaf2b0ec2f5ed522d4281ef6c3c8f74ff"}
+{"begin": "0/18/0/dtw"}
+{"key": "0/18/0/dtw", "wall": 0.0017250003293156624, "pred": 1, "snr": null, "pcm": "359ca865ff452d4dd02c2d3d5fb936dcaf2b0ec2f5ed522d4281ef6c3c8f74ff"}
+{"begin": "0/18/1/fixed"}
+{"key": "0/18/1/fixed", "wall": 0.0001982920803129673, "pred": 2, "snr": 15.000007157718727, "pcm": "06730fbf1cadee0dc9cc3afaaf8c016ace553e4bdfc28df53cbd4e38d1a16bc9"}
+{"begin": "0/18/1/dtw"}
+{"key": "0/18/1/dtw", "wall": 0.0020302501507103443, "pred": 3, "snr": 15.000007157718727, "pcm": "06730fbf1cadee0dc9cc3afaaf8c016ace553e4bdfc28df53cbd4e38d1a16bc9"}
+{"begin": "0/19/0/fixed"}
+{"key": "0/19/0/fixed", "wall": 0.00019916705787181854, "pred": 2, "snr": null, "pcm": "2bf9c68dc9e45a2f570a34d8ef1d35e0903936912f817f347067da7bb74a60f0"}
+{"begin": "0/19/0/dtw"}
+{"key": "0/19/0/dtw", "wall": 0.0019035423174500465, "pred": 2, "snr": null, "pcm": "2bf9c68dc9e45a2f570a34d8ef1d35e0903936912f817f347067da7bb74a60f0"}
+{"begin": "0/19/1/fixed"}
+{"key": "0/19/1/fixed", "wall": 0.00020391587167978287, "pred": 0, "snr": 15.00000325500122, "pcm": "d5317a9d399bed49dc9a67edfd58fff1aa8cc4eef9ef6e8c4463f106c55a2a21"}
+{"begin": "0/19/1/dtw"}
+{"key": "0/19/1/dtw", "wall": 0.002035458106547594, "pred": 3, "snr": 15.00000325500122, "pcm": "d5317a9d399bed49dc9a67edfd58fff1aa8cc4eef9ef6e8c4463f106c55a2a21"}
+{"begin": "0/20/0/fixed"}
+{"key": "0/20/0/fixed", "wall": 0.0002048327587544918, "pred": 0, "snr": null, "pcm": "1ad0032e2e0fa9e9106c701a37a16e0905357b46ccfa28d3dad3284d657f5828"}
+{"begin": "0/20/0/dtw"}
+{"key": "0/20/0/dtw", "wall": 0.001915500033646822, "pred": 0, "snr": null, "pcm": "1ad0032e2e0fa9e9106c701a37a16e0905357b46ccfa28d3dad3284d657f5828"}
+{"begin": "0/20/1/fixed"}
+{"key": "0/20/1/fixed", "wall": 0.00020883278921246529, "pred": 0, "snr": 14.999996962975722, "pcm": "da793da81e9fb362f4faac4496295c6e9ef5672165f890e307dc512caf990b31"}
+{"begin": "0/20/1/dtw"}
+{"key": "0/20/1/dtw", "wall": 0.0019021248444914818, "pred": 2, "snr": 14.999996962975722, "pcm": "da793da81e9fb362f4faac4496295c6e9ef5672165f890e307dc512caf990b31"}
+{"begin": "1/5/0/fixed"}
+{"key": "1/5/0/fixed", "wall": 0.00020150002092123032, "pred": 1, "snr": null, "pcm": "4eda71ad1725a50eaa992626206246303c42a2d28d3a24cedea98d560781ebc3"}
+{"begin": "1/5/0/dtw"}
+{"key": "1/5/0/dtw", "wall": 0.0014513339847326279, "pred": 1, "snr": null, "pcm": "4eda71ad1725a50eaa992626206246303c42a2d28d3a24cedea98d560781ebc3"}
+{"begin": "1/5/1/fixed"}
+{"key": "1/5/1/fixed", "wall": 0.00019645923748612404, "pred": 1, "snr": 14.999869110647118, "pcm": "af8aa826ecdfb2174aa0c8c69d48d01fd59de14c3e9437b0acd048799b1f25e6"}
+{"begin": "1/5/1/dtw"}
+{"key": "1/5/1/dtw", "wall": 0.0014367918483912945, "pred": 1, "snr": 14.999869110647118, "pcm": "af8aa826ecdfb2174aa0c8c69d48d01fd59de14c3e9437b0acd048799b1f25e6"}
+{"begin": "1/6/0/fixed"}
+{"key": "1/6/0/fixed", "wall": 0.00019904179498553276, "pred": 3, "snr": null, "pcm": "6e8e3677475e56e7e2a8120c1411929cc1600146f7edcdca9494e4afd1d242fc"}
+{"begin": "1/6/0/dtw"}
+{"key": "1/6/0/dtw", "wall": 0.003417875152081251, "pred": 0, "snr": null, "pcm": "6e8e3677475e56e7e2a8120c1411929cc1600146f7edcdca9494e4afd1d242fc"}
+{"begin": "1/6/1/fixed"}
+{"key": "1/6/1/fixed", "wall": 0.00020962487906217575, "pred": 3, "snr": 14.999783006125396, "pcm": "70b23e391a681231406e72780d7cddd2c067d9d8698821974a27948da3e8c8cb"}
+{"begin": "1/6/1/dtw"}
+{"key": "1/6/1/dtw", "wall": 0.0036667920649051666, "pred": 0, "snr": 14.999783006125396, "pcm": "70b23e391a681231406e72780d7cddd2c067d9d8698821974a27948da3e8c8cb"}
+{"begin": "1/7/0/fixed"}
+{"key": "1/7/0/fixed", "wall": 0.000260957982391119, "pred": 3, "snr": null, "pcm": "6864873f3bbe2e0448f1c17814c4c2781e7bd59b70e89039d231ca8e7aa1db46"}
+{"begin": "1/7/0/dtw"}
+{"key": "1/7/0/dtw", "wall": 0.0028611249290406704, "pred": 3, "snr": null, "pcm": "6864873f3bbe2e0448f1c17814c4c2781e7bd59b70e89039d231ca8e7aa1db46"}
+{"begin": "1/7/1/fixed"}
+{"key": "1/7/1/fixed", "wall": 0.00024508265778422356, "pred": 1, "snr": 14.999985669516079, "pcm": "49133fd4028cac047ca7938ccfe50b3ba34d534ca62cac57615196c2de796b7a"}
+{"begin": "1/7/1/dtw"}
+{"key": "1/7/1/dtw", "wall": 0.002721124794334173, "pred": 3, "snr": 14.999985669516079, "pcm": "49133fd4028cac047ca7938ccfe50b3ba34d534ca62cac57615196c2de796b7a"}
+{"begin": "1/8/0/fixed"}
+{"key": "1/8/0/fixed", "wall": 0.00021191732957959175, "pred": 1, "snr": null, "pcm": "9be3c0b18775698f6abcdf7409b23e9edb40d1a600f01906992a605bd91f1540"}
+{"begin": "1/8/0/dtw"}
+{"key": "1/8/0/dtw", "wall": 0.0035970001481473446, "pred": 0, "snr": null, "pcm": "9be3c0b18775698f6abcdf7409b23e9edb40d1a600f01906992a605bd91f1540"}
+{"begin": "1/8/1/fixed"}
+{"key": "1/8/1/fixed", "wall": 0.00028445804491639137, "pred": 3, "snr": 14.999975846608788, "pcm": "b1ec8c8f5fcedd19cc5a2bb84038c5cba1e74b1b6802c8579b5e6f0b1f2b82d5"}
+{"begin": "1/8/1/dtw"}
+{"key": "1/8/1/dtw", "wall": 0.003493832889944315, "pred": 0, "snr": 14.999975846608788, "pcm": "b1ec8c8f5fcedd19cc5a2bb84038c5cba1e74b1b6802c8579b5e6f0b1f2b82d5"}
+{"begin": "1/9/0/fixed"}
+{"key": "1/9/0/fixed", "wall": 0.00022083427757024765, "pred": 1, "snr": null, "pcm": "8edb086166895c675bb1b011f61ed56f384a8e5190108d73edced2320367afe9"}
+{"begin": "1/9/0/dtw"}
+{"key": "1/9/0/dtw", "wall": 0.0015793750062584877, "pred": 1, "snr": null, "pcm": "8edb086166895c675bb1b011f61ed56f384a8e5190108d73edced2320367afe9"}
+{"begin": "1/9/1/fixed"}
+{"key": "1/9/1/fixed", "wall": 0.00020333286374807358, "pred": 1, "snr": 14.9999646835345, "pcm": "4f0288b9ec003d27a8b439f2fd4d5d29db3dc369887b8a08ff6389b52e349a03"}
+{"begin": "1/9/1/dtw"}
+{"key": "1/9/1/dtw", "wall": 0.0015808343887329102, "pred": 1, "snr": 14.9999646835345, "pcm": "4f0288b9ec003d27a8b439f2fd4d5d29db3dc369887b8a08ff6389b52e349a03"}
+{"begin": "1/10/0/fixed"}
+{"key": "1/10/0/fixed", "wall": 0.00022954214364290237, "pred": 1, "snr": null, "pcm": "5a1715a4713868b0d0d6d31df9ea3427776310cfafe683a24a946093bbebeb6a"}
+{"begin": "1/10/0/dtw"}
+{"key": "1/10/0/dtw", "wall": 0.007443833164870739, "pred": 0, "snr": null, "pcm": "5a1715a4713868b0d0d6d31df9ea3427776310cfafe683a24a946093bbebeb6a"}
+{"begin": "1/10/1/fixed"}
+{"key": "1/10/1/fixed", "wall": 0.000253249891102314, "pred": 0, "snr": 14.999997251380341, "pcm": "1c0c2144450314cac17bd80da5d73c98613b1b511ffcaf0e9f1560d30c35a953"}
+{"begin": "1/10/1/dtw"}
+{"key": "1/10/1/dtw", "wall": 0.007528082933276892, "pred": 0, "snr": 14.999997251380341, "pcm": "1c0c2144450314cac17bd80da5d73c98613b1b511ffcaf0e9f1560d30c35a953"}
+{"begin": "1/11/0/fixed"}
+{"key": "1/11/0/fixed", "wall": 0.00023779133334755898, "pred": 1, "snr": null, "pcm": "ecf157b26765726ecfd23fda38b4378bd890536911920c0d5b27a79904e74528"}
+{"begin": "1/11/0/dtw"}
+{"key": "1/11/0/dtw", "wall": 0.00445199990645051, "pred": 0, "snr": null, "pcm": "ecf157b26765726ecfd23fda38b4378bd890536911920c0d5b27a79904e74528"}
+{"begin": "1/11/1/fixed"}
+{"key": "1/11/1/fixed", "wall": 0.000256500206887722, "pred": 3, "snr": 15.00001654502545, "pcm": "dfcdc3566d80fc8b66a0d412663986820af40a36ac4c7082bbf955298563ab1d"}
+{"begin": "1/11/1/dtw"}
+{"key": "1/11/1/dtw", "wall": 0.0046671656891703606, "pred": 0, "snr": 15.00001654502545, "pcm": "dfcdc3566d80fc8b66a0d412663986820af40a36ac4c7082bbf955298563ab1d"}
+{"begin": "1/12/0/fixed"}
+{"key": "1/12/0/fixed", "wall": 0.00021612504497170448, "pred": 1, "snr": null, "pcm": "10342320467521d8c7f873c92ff4a07ca378441ced5b776a7efc308146268c4f"}
+{"begin": "1/12/0/dtw"}
+{"key": "1/12/0/dtw", "wall": 0.001774416770786047, "pred": 1, "snr": null, "pcm": "10342320467521d8c7f873c92ff4a07ca378441ced5b776a7efc308146268c4f"}
+{"begin": "1/12/1/fixed"}
+{"key": "1/12/1/fixed", "wall": 0.00020558293908834457, "pred": 3, "snr": 15.000097820871808, "pcm": "306f1bc359794210c41e780224396e6c507c754dde55ef883cf063a382e58f87"}
+{"begin": "1/12/1/dtw"}
+{"key": "1/12/1/dtw", "wall": 0.001922875177115202, "pred": 1, "snr": 15.000097820871808, "pcm": "306f1bc359794210c41e780224396e6c507c754dde55ef883cf063a382e58f87"}
+{"begin": "1/13/0/fixed"}
+{"key": "1/13/0/fixed", "wall": 0.00020412495359778404, "pred": 3, "snr": null, "pcm": "c517f780ca1bec9e14c3ec25336043d4cca45275272de357d2722c44b80731f2"}
+{"begin": "1/13/0/dtw"}
+{"key": "1/13/0/dtw", "wall": 0.0020533339120447636, "pred": 1, "snr": null, "pcm": "c517f780ca1bec9e14c3ec25336043d4cca45275272de357d2722c44b80731f2"}
+{"begin": "1/13/1/fixed"}
+{"key": "1/13/1/fixed", "wall": 0.00020499993115663528, "pred": 1, "snr": 14.999817403225366, "pcm": "88985d529875d8f31e06de1ea3ebbd5ed083dc8a5543f9916145cc7b00672284"}
+{"begin": "1/13/1/dtw"}
+{"key": "1/13/1/dtw", "wall": 0.0021276669576764107, "pred": 1, "snr": 14.999817403225366, "pcm": "88985d529875d8f31e06de1ea3ebbd5ed083dc8a5543f9916145cc7b00672284"}
+{"begin": "1/14/0/fixed"}
+{"key": "1/14/0/fixed", "wall": 0.00021245889365673065, "pred": 1, "snr": null, "pcm": "54de641660635f4276dd4db3a43757c64b5ced019ee8b446d9a51c3319521800"}
+{"begin": "1/14/0/dtw"}
+{"key": "1/14/0/dtw", "wall": 0.002251958940178156, "pred": 0, "snr": null, "pcm": "54de641660635f4276dd4db3a43757c64b5ced019ee8b446d9a51c3319521800"}
+{"begin": "1/14/1/fixed"}
+{"key": "1/14/1/fixed", "wall": 0.00021024979650974274, "pred": 1, "snr": 14.999912684922712, "pcm": "dcb65ee4c3198095841b075e2b0d5d4f984bb3ad62a04932928cdfa77b72747d"}
+{"begin": "1/14/1/dtw"}
+{"key": "1/14/1/dtw", "wall": 0.0023402501828968525, "pred": 3, "snr": 14.999912684922712, "pcm": "dcb65ee4c3198095841b075e2b0d5d4f984bb3ad62a04932928cdfa77b72747d"}
+{"begin": "1/15/0/fixed"}
+{"key": "1/15/0/fixed", "wall": 0.00020470796152949333, "pred": 3, "snr": null, "pcm": "0191f2ed1f3007421c01ae36b483060641751a4072143a8b3dd581497f3d7d6b"}
+{"begin": "1/15/0/dtw"}
+{"key": "1/15/0/dtw", "wall": 0.0016359579749405384, "pred": 3, "snr": null, "pcm": "0191f2ed1f3007421c01ae36b483060641751a4072143a8b3dd581497f3d7d6b"}
+{"begin": "1/15/1/fixed"}
+{"key": "1/15/1/fixed", "wall": 0.00024075014516711235, "pred": 3, "snr": 15.000041050055074, "pcm": "ec5bee5e821f0556dc09da6cd6b24482e85dceb7737c8fc51e058871b240cca9"}
+{"begin": "1/15/1/dtw"}
+{"key": "1/15/1/dtw", "wall": 0.0017821253277361393, "pred": 1, "snr": 15.000041050055074, "pcm": "ec5bee5e821f0556dc09da6cd6b24482e85dceb7737c8fc51e058871b240cca9"}
+{"begin": "1/16/0/fixed"}
+{"key": "1/16/0/fixed", "wall": 0.00021458370611071587, "pred": 1, "snr": null, "pcm": "43184f1efb38838c964a65b544d58d2313d7287da0d4f24550bc8bb3a2bd5049"}
+{"begin": "1/16/0/dtw"}
+{"key": "1/16/0/dtw", "wall": 0.0020398329943418503, "pred": 1, "snr": null, "pcm": "43184f1efb38838c964a65b544d58d2313d7287da0d4f24550bc8bb3a2bd5049"}
+{"begin": "1/16/1/fixed"}
+{"key": "1/16/1/fixed", "wall": 0.00020570820197463036, "pred": 1, "snr": 15.000028592074617, "pcm": "6c098543462e6a2026de4e630335347a47fb873b644f56def29c4837d731b995"}
+{"begin": "1/16/1/dtw"}
+{"key": "1/16/1/dtw", "wall": 0.002271458972245455, "pred": 1, "snr": 15.000028592074617, "pcm": "6c098543462e6a2026de4e630335347a47fb873b644f56def29c4837d731b995"}
+{"begin": "1/17/0/fixed"}
+{"key": "1/17/0/fixed", "wall": 0.00029358407482504845, "pred": 1, "snr": null, "pcm": "7363325cb715629ca6791bac74f8adf27e2b470ecba632351c8d502a0a73794c"}
+{"begin": "1/17/0/dtw"}
+{"key": "1/17/0/dtw", "wall": 0.007122457958757877, "pred": 0, "snr": null, "pcm": "7363325cb715629ca6791bac74f8adf27e2b470ecba632351c8d502a0a73794c"}
+{"begin": "1/17/1/fixed"}
+{"key": "1/17/1/fixed", "wall": 0.0002844170667231083, "pred": 1, "snr": 14.999818295767147, "pcm": "2fc426b8952a2a66844814d088c66091c4024016b17022da63d92f3539fd6258"}
+{"begin": "1/17/1/dtw"}
+{"key": "1/17/1/dtw", "wall": 0.007826583925634623, "pred": 0, "snr": 14.999818295767147, "pcm": "2fc426b8952a2a66844814d088c66091c4024016b17022da63d92f3539fd6258"}
+{"begin": "1/18/0/fixed"}
+{"key": "1/18/0/fixed", "wall": 0.0003224997781217098, "pred": 3, "snr": null, "pcm": "147bb70c84154ef02b1bc26433d3109ab3258e9f1671c7dbbd7512d88c8bd40e"}
+{"begin": "1/18/0/dtw"}
+{"key": "1/18/0/dtw", "wall": 0.0027539171278476715, "pred": 3, "snr": null, "pcm": "147bb70c84154ef02b1bc26433d3109ab3258e9f1671c7dbbd7512d88c8bd40e"}
+{"begin": "1/18/1/fixed"}
+{"key": "1/18/1/fixed", "wall": 0.00022241706028580666, "pred": 1, "snr": 15.000009379607294, "pcm": "6e0cf02e201963f3d7c79614919c0d3b15b794d3ccffa63726c5fbf7c7918dfc"}
+{"begin": "1/18/1/dtw"}
+{"key": "1/18/1/dtw", "wall": 0.002950708381831646, "pred": 3, "snr": 15.000009379607294, "pcm": "6e0cf02e201963f3d7c79614919c0d3b15b794d3ccffa63726c5fbf7c7918dfc"}
+{"begin": "1/19/0/fixed"}
+{"key": "1/19/0/fixed", "wall": 0.000208249781280756, "pred": 3, "snr": null, "pcm": "d0ed2d9aa75cc769891cbe5b23b20592f9f6604481f3873406b8fb7d4cb43917"}
+{"begin": "1/19/0/dtw"}
+{"key": "1/19/0/dtw", "wall": 0.002173457760363817, "pred": 1, "snr": null, "pcm": "d0ed2d9aa75cc769891cbe5b23b20592f9f6604481f3873406b8fb7d4cb43917"}
+{"begin": "1/19/1/fixed"}
+{"key": "1/19/1/fixed", "wall": 0.0001999163068830967, "pred": 3, "snr": 14.999988889551704, "pcm": "8d3d8eb79debb1dc9180566644e35b36be2896e8ff9559580770390f2672cdad"}
+{"begin": "1/19/1/dtw"}
+{"key": "1/19/1/dtw", "wall": 0.0024744169786572456, "pred": 2, "snr": 14.999988889551704, "pcm": "8d3d8eb79debb1dc9180566644e35b36be2896e8ff9559580770390f2672cdad"}
+{"begin": "1/20/0/fixed"}
+{"key": "1/20/0/fixed", "wall": 0.00020070793107151985, "pred": 1, "snr": null, "pcm": "13c65a107aa27d76d6f1f0edcfacbd5715bd79b689a54f52d6b5912c84580afd"}
+{"begin": "1/20/0/dtw"}
+{"key": "1/20/0/dtw", "wall": 0.0023374157026410103, "pred": 1, "snr": null, "pcm": "13c65a107aa27d76d6f1f0edcfacbd5715bd79b689a54f52d6b5912c84580afd"}
+{"begin": "1/20/1/fixed"}
+{"key": "1/20/1/fixed", "wall": 0.00020249979570508003, "pred": 3, "snr": 14.99997968809055, "pcm": "43e9a197b8780fe278c9db3a1bea00eb5aaa2e8d2be33b47b0cddd027ccfb4db"}
+{"begin": "1/20/1/dtw"}
+{"key": "1/20/1/dtw", "wall": 0.0024961656890809536, "pred": 0, "snr": 14.99997968809055, "pcm": "43e9a197b8780fe278c9db3a1bea00eb5aaa2e8d2be33b47b0cddd027ccfb4db"}
+{"begin": "2/11/0/fixed"}
+{"key": "2/11/0/fixed", "wall": 0.00021454226225614548, "pred": 2, "snr": null, "pcm": "81b6d2c7b791a9a2ab168361ca3f39ffaeef4bcd02c0510b779d279e122acde1"}
+{"begin": "2/11/0/dtw"}
+{"key": "2/11/0/dtw", "wall": 0.003416582942008972, "pred": 2, "snr": null, "pcm": "81b6d2c7b791a9a2ab168361ca3f39ffaeef4bcd02c0510b779d279e122acde1"}
+{"begin": "2/11/1/fixed"}
+{"key": "2/11/1/fixed", "wall": 0.00020395778119564056, "pred": 2, "snr": 14.99998886109813, "pcm": "4ca232ebda44c6e3d3b0d250ebc25c77280dda246140a6f07ef1c08098637ebd"}
+{"begin": "2/11/1/dtw"}
+{"key": "2/11/1/dtw", "wall": 0.003489874769002199, "pred": 2, "snr": 14.99998886109813, "pcm": "4ca232ebda44c6e3d3b0d250ebc25c77280dda246140a6f07ef1c08098637ebd"}
+{"begin": "2/12/0/fixed"}
+{"key": "2/12/0/fixed", "wall": 0.00023479200899600983, "pred": 0, "snr": null, "pcm": "5aef958d229cba7b53299305dc797e83cc37837d0b158b95997d10f3588e6dfe"}
+{"begin": "2/12/0/dtw"}
+{"key": "2/12/0/dtw", "wall": 0.005817541852593422, "pred": 0, "snr": null, "pcm": "5aef958d229cba7b53299305dc797e83cc37837d0b158b95997d10f3588e6dfe"}
+{"begin": "2/12/1/fixed"}
+{"key": "2/12/1/fixed", "wall": 0.0003026667982339859, "pred": 0, "snr": 14.99988942112632, "pcm": "9282d1ae0537a80bb450f7b89da20002b6af26876d28d4b87d74e434a9706fe8"}
+{"begin": "2/12/1/dtw"}
+{"key": "2/12/1/dtw", "wall": 0.0064360410906374454, "pred": 0, "snr": 14.99988942112632, "pcm": "9282d1ae0537a80bb450f7b89da20002b6af26876d28d4b87d74e434a9706fe8"}
+{"begin": "2/19/0/fixed"}
+{"key": "2/19/0/fixed", "wall": 0.0002416251227259636, "pred": 2, "snr": null, "pcm": "38b8331c00ffc43c0de5af6838ddc4153fd7a55fd2b00560be29c1af7e0457c1"}
+{"begin": "2/19/0/dtw"}
+{"key": "2/19/0/dtw", "wall": 0.0025335419923067093, "pred": 2, "snr": null, "pcm": "38b8331c00ffc43c0de5af6838ddc4153fd7a55fd2b00560be29c1af7e0457c1"}
+{"begin": "2/19/1/fixed"}
+{"key": "2/19/1/fixed", "wall": 0.00019962526857852936, "pred": 1, "snr": 14.999860927242445, "pcm": "4b0d6c02619805d3be20bdfe68d8ab8a850ea3c24ee42bbdd7f1634495fe69e2"}
+{"begin": "2/19/1/dtw"}
+{"key": "2/19/1/dtw", "wall": 0.002792082726955414, "pred": 0, "snr": 14.999860927242445, "pcm": "4b0d6c02619805d3be20bdfe68d8ab8a850ea3c24ee42bbdd7f1634495fe69e2"}
+{"begin": "2/20/0/fixed"}
+{"key": "2/20/0/fixed", "wall": 0.0002012094482779503, "pred": 2, "snr": null, "pcm": "672c0bec7b091519a2e38f58c1d51e5d908026d0f95a0c30e3dacd8cecdd193d"}
+{"begin": "2/20/0/dtw"}
+{"key": "2/20/0/dtw", "wall": 0.001626666635274887, "pred": 2, "snr": null, "pcm": "672c0bec7b091519a2e38f58c1d51e5d908026d0f95a0c30e3dacd8cecdd193d"}
+{"begin": "2/20/1/fixed"}
+{"key": "2/20/1/fixed", "wall": 0.0002010003663599491, "pred": 2, "snr": 14.999981807866032, "pcm": "5f37b70a90ec1c576fc08b0edb321eacc3daf5e793b47fbdcf45eaf8065cda2f"}
+{"begin": "2/20/1/dtw"}
+{"key": "2/20/1/dtw", "wall": 0.0016209585592150688, "pred": 0, "snr": 14.999981807866032, "pcm": "5f37b70a90ec1c576fc08b0edb321eacc3daf5e793b47fbdcf45eaf8065cda2f"}
+{"begin": "2/21/0/fixed"}
+{"key": "2/21/0/fixed", "wall": 0.00018525030463933945, "pred": 2, "snr": null, "pcm": "fdd71bde27549c3e9242092b4486b2feeb17673a3b2d674cd3ddac4a678c0f58"}
+{"begin": "2/21/0/dtw"}
+{"key": "2/21/0/dtw", "wall": 0.0037827501073479652, "pred": 2, "snr": null, "pcm": "fdd71bde27549c3e9242092b4486b2feeb17673a3b2d674cd3ddac4a678c0f58"}
+{"begin": "2/21/1/fixed"}
+{"key": "2/21/1/fixed", "wall": 0.00024287495762109756, "pred": 2, "snr": 14.999977273230673, "pcm": "f62d7804f1a2d1c62dfce170e33ed5532a6415ed5c126e4a61e27101493fea4e"}
+{"begin": "2/21/1/dtw"}
+{"key": "2/21/1/dtw", "wall": 0.0043045408092439175, "pred": 0, "snr": 14.999977273230673, "pcm": "f62d7804f1a2d1c62dfce170e33ed5532a6415ed5c126e4a61e27101493fea4e"}
+{"begin": "2/22/0/fixed"}
+{"key": "2/22/0/fixed", "wall": 0.0002789171412587166, "pred": 2, "snr": null, "pcm": "7fa267083ac9ba4be3f2b3de2d757355ddbe5fc64c3f9a75555df1114ace5846"}
+{"begin": "2/22/0/dtw"}
+{"key": "2/22/0/dtw", "wall": 0.0027479580603539944, "pred": 2, "snr": null, "pcm": "7fa267083ac9ba4be3f2b3de2d757355ddbe5fc64c3f9a75555df1114ace5846"}
+{"begin": "2/22/1/fixed"}
+{"key": "2/22/1/fixed", "wall": 0.0002276250161230564, "pred": 1, "snr": 15.0000123210056, "pcm": "407d7bdbfb8db332053ab3cb1cbaa53578a1bd1ab96824a778d7e1c64382ab6e"}
+{"begin": "2/22/1/dtw"}
+{"key": "2/22/1/dtw", "wall": 0.0026872497983276844, "pred": 3, "snr": 15.0000123210056, "pcm": "407d7bdbfb8db332053ab3cb1cbaa53578a1bd1ab96824a778d7e1c64382ab6e"}
+{"begin": "2/23/0/fixed"}
+{"key": "2/23/0/fixed", "wall": 0.00022808276116847992, "pred": 2, "snr": null, "pcm": "d113ddf8c96486721504434e76592af01f17c4249ed9a4f1b30fe6620e6e9444"}
+{"begin": "2/23/0/dtw"}
+{"key": "2/23/0/dtw", "wall": 0.002787332981824875, "pred": 2, "snr": null, "pcm": "d113ddf8c96486721504434e76592af01f17c4249ed9a4f1b30fe6620e6e9444"}
+{"begin": "2/23/1/fixed"}
+{"key": "2/23/1/fixed", "wall": 0.000256457831710577, "pred": 2, "snr": 14.99996464227098, "pcm": "c2f913603198f05f16c0be1c81fc0ccab927e4a04996ce5b36f61cc729dde6d3"}
+{"begin": "2/23/1/dtw"}
+{"key": "2/23/1/dtw", "wall": 0.003804124891757965, "pred": 3, "snr": 14.99996464227098, "pcm": "c2f913603198f05f16c0be1c81fc0ccab927e4a04996ce5b36f61cc729dde6d3"}
+{"begin": "2/24/0/fixed"}
+{"key": "2/24/0/fixed", "wall": 0.00027241697534918785, "pred": 1, "snr": null, "pcm": "09b961815c36c5ddd31b5c889c07d580fb532e48370f08b14b5fe0476e22f5c1"}
+{"begin": "2/24/0/dtw"}
+{"key": "2/24/0/dtw", "wall": 0.0023757079616189003, "pred": 1, "snr": null, "pcm": "09b961815c36c5ddd31b5c889c07d580fb532e48370f08b14b5fe0476e22f5c1"}
+{"begin": "2/24/1/fixed"}
+{"key": "2/24/1/fixed", "wall": 0.00021141674369573593, "pred": 3, "snr": 14.999957238457057, "pcm": "c553e4b4e9968f83cd65a148a2dfb877e4b8cc9226800770e585c5c10315d65a"}
+{"begin": "2/24/1/dtw"}
+{"key": "2/24/1/dtw", "wall": 0.0029230406507849693, "pred": 0, "snr": 14.999957238457057, "pcm": "c553e4b4e9968f83cd65a148a2dfb877e4b8cc9226800770e585c5c10315d65a"}
+{"begin": "2/25/0/fixed"}
+{"key": "2/25/0/fixed", "wall": 0.00022349972277879715, "pred": 2, "snr": null, "pcm": "e630ed9ab8c9a3d917da848a317a07cc2722b3dd9fea3018ed5e98f1a67a6954"}
+{"begin": "2/25/0/dtw"}
+{"key": "2/25/0/dtw", "wall": 0.001745459157973528, "pred": 2, "snr": null, "pcm": "e630ed9ab8c9a3d917da848a317a07cc2722b3dd9fea3018ed5e98f1a67a6954"}
+{"begin": "2/25/1/fixed"}
+{"key": "2/25/1/fixed", "wall": 0.00027058273553848267, "pred": 2, "snr": 14.999917200331849, "pcm": "de065f89de809fd4ebd4d6e81e521cdb70de148fbfc344797ef4b94df20175c2"}
+{"begin": "2/25/1/dtw"}
+{"key": "2/25/1/dtw", "wall": 0.002602166961878538, "pred": 2, "snr": 14.999917200331849, "pcm": "de065f89de809fd4ebd4d6e81e521cdb70de148fbfc344797ef4b94df20175c2"}
+{"begin": "2/26/0/fixed"}
+{"key": "2/26/0/fixed", "wall": 0.00026337476447224617, "pred": 2, "snr": null, "pcm": "1f7c2def2a60822e3722ab11069f0fe4145f7a7585413103563340241567e1e9"}
+{"begin": "2/26/0/dtw"}
+{"key": "2/26/0/dtw", "wall": 0.0027989586815238, "pred": 2, "snr": null, "pcm": "1f7c2def2a60822e3722ab11069f0fe4145f7a7585413103563340241567e1e9"}
+{"begin": "2/26/1/fixed"}
+{"key": "2/26/1/fixed", "wall": 0.00021199975162744522, "pred": 2, "snr": 14.999885081657458, "pcm": "dc12d4b1ca8ca78448557881e5afb4d16491091e4fffc48d0c091694e2b16a09"}
+{"begin": "2/26/1/dtw"}
+{"key": "2/26/1/dtw", "wall": 0.002778708003461361, "pred": 2, "snr": 14.999885081657458, "pcm": "dc12d4b1ca8ca78448557881e5afb4d16491091e4fffc48d0c091694e2b16a09"}
+{"begin": "2/27/0/fixed"}
+{"key": "2/27/0/fixed", "wall": 0.00017125019803643227, "pred": 1, "snr": null, "pcm": "f13eb0539d969df7f1ab9ecbbcf4b6df142bfe9bb3c0bd81ac24ff7cc187ca7f"}
+{"begin": "2/27/0/dtw"}
+{"key": "2/27/0/dtw", "wall": 0.0008190842345356941, "pred": 0, "snr": null, "pcm": "f13eb0539d969df7f1ab9ecbbcf4b6df142bfe9bb3c0bd81ac24ff7cc187ca7f"}
+{"begin": "2/27/1/fixed"}
+{"key": "2/27/1/fixed", "wall": 0.00015474995598196983, "pred": 1, "snr": 15.0002048555638, "pcm": "c2455325861f8f230e2af20be35276fd4680025ebe7e571551b210d61aff7ff8"}
+{"begin": "2/27/1/dtw"}
+{"key": "2/27/1/dtw", "wall": 0.0009417920373380184, "pred": 0, "snr": 15.0002048555638, "pcm": "c2455325861f8f230e2af20be35276fd4680025ebe7e571551b210d61aff7ff8"}
+{"begin": "2/28/0/fixed"}
+{"key": "2/28/0/fixed", "wall": 0.00020216591656208038, "pred": 2, "snr": null, "pcm": "e3e32a438ecb24d0633d977dd5fb0d83f03e752d7787f1e97fc2c615f3ebab44"}
+{"begin": "2/28/0/dtw"}
+{"key": "2/28/0/dtw", "wall": 0.002173583023250103, "pred": 1, "snr": null, "pcm": "e3e32a438ecb24d0633d977dd5fb0d83f03e752d7787f1e97fc2c615f3ebab44"}
+{"begin": "2/28/1/fixed"}
+{"key": "2/28/1/fixed", "wall": 0.0001965831033885479, "pred": 1, "snr": 14.999984392325851, "pcm": "6b4c90db5246d440ae77684092144994c1ba1a6d31411ddf5af7f5e09a150ad4"}
+{"begin": "2/28/1/dtw"}
+{"key": "2/28/1/dtw", "wall": 0.0021594581194221973, "pred": 1, "snr": 14.999984392325851, "pcm": "6b4c90db5246d440ae77684092144994c1ba1a6d31411ddf5af7f5e09a150ad4"}
+{"begin": "2/29/0/fixed"}
+{"key": "2/29/0/fixed", "wall": 0.0002104579471051693, "pred": 2, "snr": null, "pcm": "1cfefec1d0f1e373233b71f9a6a463c8405ed4f788a7132ee8cc6a0a5422d7c2"}
+{"begin": "2/29/0/dtw"}
+{"key": "2/29/0/dtw", "wall": 0.0032144999131560326, "pred": 2, "snr": null, "pcm": "1cfefec1d0f1e373233b71f9a6a463c8405ed4f788a7132ee8cc6a0a5422d7c2"}
+{"begin": "2/29/1/fixed"}
+{"key": "2/29/1/fixed", "wall": 0.00020520901307463646, "pred": 2, "snr": 14.999905137707882, "pcm": "f447b15670dc3d84c195941fd1243d21fc93b0ba821ec03963b68e9baed491fb"}
+{"begin": "2/29/1/dtw"}
+{"key": "2/29/1/dtw", "wall": 0.0031924578361213207, "pred": 3, "snr": 14.999905137707882, "pcm": "f447b15670dc3d84c195941fd1243d21fc93b0ba821ec03963b68e9baed491fb"}
+{"begin": "2/30/0/fixed"}
+{"key": "2/30/0/fixed", "wall": 0.0001988750882446766, "pred": 2, "snr": null, "pcm": "9c3bf997024452c1235bb88e37718e46143ed23dee13913b1056d5e0b5420c9b"}
+{"begin": "2/30/0/dtw"}
+{"key": "2/30/0/dtw", "wall": 0.0030000838451087475, "pred": 2, "snr": null, "pcm": "9c3bf997024452c1235bb88e37718e46143ed23dee13913b1056d5e0b5420c9b"}
+{"begin": "2/30/1/fixed"}
+{"key": "2/30/1/fixed", "wall": 0.00022154208272695541, "pred": 0, "snr": 15.000034746767934, "pcm": "63884f318e6a8cd5b87273a4251323c6d2ca98ab703719f6a601331dbae217f3"}
+{"begin": "2/30/1/dtw"}
+{"key": "2/30/1/dtw", "wall": 0.002979166805744171, "pred": 3, "snr": 15.000034746767934, "pcm": "63884f318e6a8cd5b87273a4251323c6d2ca98ab703719f6a601331dbae217f3"}
+{"begin": "2/31/0/fixed"}
+{"key": "2/31/0/fixed", "wall": 0.00021029217168688774, "pred": 2, "snr": null, "pcm": "3e7c39cc7d5c31d061a38e89fca0908d336e9dbb1ace8e4286fb61742ec6f060"}
+{"begin": "2/31/0/dtw"}
+{"key": "2/31/0/dtw", "wall": 0.0032017906196415424, "pred": 2, "snr": null, "pcm": "3e7c39cc7d5c31d061a38e89fca0908d336e9dbb1ace8e4286fb61742ec6f060"}
+{"begin": "2/31/1/fixed"}
+{"key": "2/31/1/fixed", "wall": 0.00028908299282193184, "pred": 2, "snr": 15.002215958538336, "pcm": "887d142e3724e3b325094fe07934d485a615d8c5e1c15f4ddaa7cdd00a89213e"}
+{"begin": "2/31/1/dtw"}
+{"key": "2/31/1/dtw", "wall": 0.0035656667314469814, "pred": 3, "snr": 15.002215958538336, "pcm": "887d142e3724e3b325094fe07934d485a615d8c5e1c15f4ddaa7cdd00a89213e"}
+{"begin": "2/32/0/fixed"}
+{"key": "2/32/0/fixed", "wall": 0.000243334099650383, "pred": 3, "snr": null, "pcm": "3c8a4983c372200e9a70424a0ba44bd93abb7f83e86f05a3e9847cf1191327a9"}
+{"begin": "2/32/0/dtw"}
+{"key": "2/32/0/dtw", "wall": 0.0016272501088678837, "pred": 1, "snr": null, "pcm": "3c8a4983c372200e9a70424a0ba44bd93abb7f83e86f05a3e9847cf1191327a9"}
+{"begin": "2/32/1/fixed"}
+{"key": "2/32/1/fixed", "wall": 0.00020445836707949638, "pred": 3, "snr": 15.00199218886756, "pcm": "03e00af53dd5d9249740154572f75bddbc90cc2063585566c4758d7dab4f3202"}
+{"begin": "2/32/1/dtw"}
+{"key": "2/32/1/dtw", "wall": 0.0015858751721680164, "pred": 1, "snr": 15.00199218886756, "pcm": "03e00af53dd5d9249740154572f75bddbc90cc2063585566c4758d7dab4f3202"}
+{"begin": "3/5/0/fixed"}
+{"key": "3/5/0/fixed", "wall": 0.0001943749375641346, "pred": 3, "snr": null, "pcm": "83278649472ca39ca818be44fbe3e55f66c16da0d26d116468ed586ef60fd41a"}
+{"begin": "3/5/0/dtw"}
+{"key": "3/5/0/dtw", "wall": 0.002059666905552149, "pred": 3, "snr": null, "pcm": "83278649472ca39ca818be44fbe3e55f66c16da0d26d116468ed586ef60fd41a"}
+{"begin": "3/5/1/fixed"}
+{"key": "3/5/1/fixed", "wall": 0.00019341660663485527, "pred": 3, "snr": 14.99999614350159, "pcm": "2ec8bec9a5396dfc42e46c8daae63acf923e51b3085204b8c3bf74c66e7d3e08"}
+{"begin": "3/5/1/dtw"}
+{"key": "3/5/1/dtw", "wall": 0.0020518749952316284, "pred": 3, "snr": 14.99999614350159, "pcm": "2ec8bec9a5396dfc42e46c8daae63acf923e51b3085204b8c3bf74c66e7d3e08"}
+{"begin": "3/6/0/fixed"}
+{"key": "3/6/0/fixed", "wall": 0.00019929232075810432, "pred": 3, "snr": null, "pcm": "16a0b4ffd7db89f49a014de5cd7dcab5024136d4e0e245772872ca45c46523a6"}
+{"begin": "3/6/0/dtw"}
+{"key": "3/6/0/dtw", "wall": 0.002212541177868843, "pred": 3, "snr": null, "pcm": "16a0b4ffd7db89f49a014de5cd7dcab5024136d4e0e245772872ca45c46523a6"}
+{"begin": "3/6/1/fixed"}
+{"key": "3/6/1/fixed", "wall": 0.0002065827138721943, "pred": 3, "snr": 15.000036273929382, "pcm": "2c9b82eff689d15da42ffd529c6c99d53459dd89d48a1ad2f265fff5ca9fa209"}
+{"begin": "3/6/1/dtw"}
+{"key": "3/6/1/dtw", "wall": 0.0022104578092694283, "pred": 3, "snr": 15.000036273929382, "pcm": "2c9b82eff689d15da42ffd529c6c99d53459dd89d48a1ad2f265fff5ca9fa209"}
+{"begin": "3/7/0/fixed"}
+{"key": "3/7/0/fixed", "wall": 0.00022191694006323814, "pred": 3, "snr": null, "pcm": "d95db2c0318ea85f9cfc47731bdf434793de3a64ea1e95e65a742ff8a7e5bac8"}
+{"begin": "3/7/0/dtw"}
+{"key": "3/7/0/dtw", "wall": 0.003361125010997057, "pred": 3, "snr": null, "pcm": "d95db2c0318ea85f9cfc47731bdf434793de3a64ea1e95e65a742ff8a7e5bac8"}
+{"begin": "3/7/1/fixed"}
+{"key": "3/7/1/fixed", "wall": 0.00019916705787181854, "pred": 3, "snr": 15.000005488895873, "pcm": "d7f1501d23f08b6cdfabeebcb189a905f297b4e2a3290e1857d4e06e429397e4"}
+{"begin": "3/7/1/dtw"}
+{"key": "3/7/1/dtw", "wall": 0.0033334591425955296, "pred": 3, "snr": 15.000005488895873, "pcm": "d7f1501d23f08b6cdfabeebcb189a905f297b4e2a3290e1857d4e06e429397e4"}
+{"begin": "3/8/0/fixed"}
+{"key": "3/8/0/fixed", "wall": 0.00020150002092123032, "pred": 3, "snr": null, "pcm": "ef64bc6a3edea4412168011b249b0b18c50a1f02c3e5be8bc70951b5799cce9b"}
+{"begin": "3/8/0/dtw"}
+{"key": "3/8/0/dtw", "wall": 0.0027219168841838837, "pred": 3, "snr": null, "pcm": "ef64bc6a3edea4412168011b249b0b18c50a1f02c3e5be8bc70951b5799cce9b"}
+{"begin": "3/8/1/fixed"}
+{"key": "3/8/1/fixed", "wall": 0.00022533303126692772, "pred": 3, "snr": 14.99994720362821, "pcm": "139b64369ba17a237af7924bd5c6ac0451a89659878f52deb23d3357f1a77184"}
+{"begin": "3/8/1/dtw"}
+{"key": "3/8/1/dtw", "wall": 0.00294954190030694, "pred": 3, "snr": 14.99994720362821, "pcm": "139b64369ba17a237af7924bd5c6ac0451a89659878f52deb23d3357f1a77184"}
+{"begin": "3/9/0/fixed"}
+{"key": "3/9/0/fixed", "wall": 0.0002055000513792038, "pred": 3, "snr": null, "pcm": "c688d58e8739ade20cfdf6cd09995af1087c2c7bb392ec4d8984791e73564f57"}
+{"begin": "3/9/0/dtw"}
+{"key": "3/9/0/dtw", "wall": 0.0017466661520302296, "pred": 3, "snr": null, "pcm": "c688d58e8739ade20cfdf6cd09995af1087c2c7bb392ec4d8984791e73564f57"}
+{"begin": "3/9/1/fixed"}
+{"key": "3/9/1/fixed", "wall": 0.00020637502893805504, "pred": 3, "snr": 15.000000990867076, "pcm": "9609317091a902b08aae61964612f382545f77848a75517fab82c1bab4464591"}
+{"begin": "3/9/1/dtw"}
+{"key": "3/9/1/dtw", "wall": 0.0018149581737816334, "pred": 1, "snr": 15.000000990867076, "pcm": "9609317091a902b08aae61964612f382545f77848a75517fab82c1bab4464591"}
+{"begin": "3/10/0/fixed"}
+{"key": "3/10/0/fixed", "wall": 0.00021583354100584984, "pred": 1, "snr": null, "pcm": "14c1693381897349a7b088dd50ec97d0e9c054c13bf5df26c726ac23d8bdfbdb"}
+{"begin": "3/10/0/dtw"}
+{"key": "3/10/0/dtw", "wall": 0.0025492077693343163, "pred": 1, "snr": null, "pcm": "14c1693381897349a7b088dd50ec97d0e9c054c13bf5df26c726ac23d8bdfbdb"}
+{"begin": "3/10/1/fixed"}
+{"key": "3/10/1/fixed", "wall": 0.00020237499848008156, "pred": 1, "snr": 15.048324031614078, "pcm": "8c409a0b0ff95393867eb8f183cde2ab86782d809c3dbf593f33fc8ae83cbb51"}
+{"begin": "3/10/1/dtw"}
+{"key": "3/10/1/dtw", "wall": 0.003165625035762787, "pred": 3, "snr": 15.048324031614078, "pcm": "8c409a0b0ff95393867eb8f183cde2ab86782d809c3dbf593f33fc8ae83cbb51"}
+{"begin": "3/11/0/fixed"}
+{"key": "3/11/0/fixed", "wall": 0.00022170785814523697, "pred": 3, "snr": null, "pcm": "a841822f46e25b257ad19ff1aeb20c2fa773b9b845e94144a39fc0092e17c3c1"}
+{"begin": "3/11/0/dtw"}
+{"key": "3/11/0/dtw", "wall": 0.001790459267795086, "pred": 3, "snr": null, "pcm": "a841822f46e25b257ad19ff1aeb20c2fa773b9b845e94144a39fc0092e17c3c1"}
+{"begin": "3/11/1/fixed"}
+{"key": "3/11/1/fixed", "wall": 0.00020091701298952103, "pred": 3, "snr": 15.000012999047534, "pcm": "217e41459526bdebd9223de60104ebd92972673abe00b8de2e7a8ed2e925a44e"}
+{"begin": "3/11/1/dtw"}
+{"key": "3/11/1/dtw", "wall": 0.002057500183582306, "pred": 3, "snr": 15.000012999047534, "pcm": "217e41459526bdebd9223de60104ebd92972673abe00b8de2e7a8ed2e925a44e"}
+{"begin": "3/12/0/fixed"}
+{"key": "3/12/0/fixed", "wall": 0.00019687460735440254, "pred": 3, "snr": null, "pcm": "943c18ee48136c8611d46f2f22151d691f85f63e3309e54009a88709c0e2e630"}
+{"begin": "3/12/0/dtw"}
+{"key": "3/12/0/dtw", "wall": 0.0025076246820390224, "pred": 3, "snr": null, "pcm": "943c18ee48136c8611d46f2f22151d691f85f63e3309e54009a88709c0e2e630"}
+{"begin": "3/12/1/fixed"}
+{"key": "3/12/1/fixed", "wall": 0.00019812537357211113, "pred": 3, "snr": 14.99999427640959, "pcm": "fd26bfdc4c8a998ae94d52fd006caee1128cacdd5e095222bf9a0a3f3ea93b36"}
+{"begin": "3/12/1/dtw"}
+{"key": "3/12/1/dtw", "wall": 0.00255016703158617, "pred": 1, "snr": 14.99999427640959, "pcm": "fd26bfdc4c8a998ae94d52fd006caee1128cacdd5e095222bf9a0a3f3ea93b36"}
+{"begin": "3/13/0/fixed"}
+{"key": "3/13/0/fixed", "wall": 0.00020854081958532333, "pred": 3, "snr": null, "pcm": "26d0e174d47f2f2b67b67178c8702b5e0bf79e8506b9d1ceb9a9d4e8fc415c3c"}
+{"begin": "3/13/0/dtw"}
+{"key": "3/13/0/dtw", "wall": 0.0034512081183493137, "pred": 3, "snr": null, "pcm": "26d0e174d47f2f2b67b67178c8702b5e0bf79e8506b9d1ceb9a9d4e8fc415c3c"}
+{"begin": "3/13/1/fixed"}
+{"key": "3/13/1/fixed", "wall": 0.000199916772544384, "pred": 3, "snr": 14.999994617048777, "pcm": "d876ff6edff3ef6d3b07564f3d4fb49907a0d21eafbe81efcf997fe6ea33153d"}
+{"begin": "3/13/1/dtw"}
+{"key": "3/13/1/dtw", "wall": 0.0035540000535547733, "pred": 3, "snr": 14.999994617048777, "pcm": "d876ff6edff3ef6d3b07564f3d4fb49907a0d21eafbe81efcf997fe6ea33153d"}
+{"begin": "3/14/0/fixed"}
+{"key": "3/14/0/fixed", "wall": 0.00020462460815906525, "pred": 3, "snr": null, "pcm": "b78f7ddd1eccb4ea0d2c0503b8fa40fdd29bc93401fedab4833ebd6f4a263eae"}
+{"begin": "3/14/0/dtw"}
+{"key": "3/14/0/dtw", "wall": 0.0020751669071614742, "pred": 3, "snr": null, "pcm": "b78f7ddd1eccb4ea0d2c0503b8fa40fdd29bc93401fedab4833ebd6f4a263eae"}
+{"begin": "3/14/1/fixed"}
+{"key": "3/14/1/fixed", "wall": 0.0001987079158425331, "pred": 3, "snr": 15.000148404664424, "pcm": "2e005cf10ca66d7fec15cc6a8b033414d978ec7c7c2c26191246551fdb699093"}
+{"begin": "3/14/1/dtw"}
+{"key": "3/14/1/dtw", "wall": 0.0022589578293263912, "pred": 3, "snr": 15.000148404664424, "pcm": "2e005cf10ca66d7fec15cc6a8b033414d978ec7c7c2c26191246551fdb699093"}
+{"begin": "3/15/0/fixed"}
+{"key": "3/15/0/fixed", "wall": 0.000245874747633934, "pred": 3, "snr": null, "pcm": "31294869eb02f786a998136d0dc68d67a4ec9ba7c6852473ff8b43aec7b2fab0"}
+{"begin": "3/15/0/dtw"}
+{"key": "3/15/0/dtw", "wall": 0.002649666741490364, "pred": 3, "snr": null, "pcm": "31294869eb02f786a998136d0dc68d67a4ec9ba7c6852473ff8b43aec7b2fab0"}
+{"begin": "3/15/1/fixed"}
+{"key": "3/15/1/fixed", "wall": 0.00020587490871548653, "pred": 1, "snr": 15.000075830836927, "pcm": "eac864f9f192c4080a65d0c51eb4dab1554bf2eb220672cc8945452601575145"}
+{"begin": "3/15/1/dtw"}
+{"key": "3/15/1/dtw", "wall": 0.0026320419274270535, "pred": 3, "snr": 15.000075830836927, "pcm": "eac864f9f192c4080a65d0c51eb4dab1554bf2eb220672cc8945452601575145"}
+{"begin": "3/16/0/fixed"}
+{"key": "3/16/0/fixed", "wall": 0.0002071252092719078, "pred": 3, "snr": null, "pcm": "f3c113ce02fea4394734c2d499d8e3b93aa3b4d054fdab5327670018d7c6fe66"}
+{"begin": "3/16/0/dtw"}
+{"key": "3/16/0/dtw", "wall": 0.002051957882940769, "pred": 3, "snr": null, "pcm": "f3c113ce02fea4394734c2d499d8e3b93aa3b4d054fdab5327670018d7c6fe66"}
+{"begin": "3/16/1/fixed"}
+{"key": "3/16/1/fixed", "wall": 0.00020508375018835068, "pred": 3, "snr": 14.99988753516632, "pcm": "4983313ac5bcb98a983c1e1b7f7ae96e82d53d702fee3019ab1ac9f9eb28f15c"}
+{"begin": "3/16/1/dtw"}
+{"key": "3/16/1/dtw", "wall": 0.0024131247773766518, "pred": 3, "snr": 14.99988753516632, "pcm": "4983313ac5bcb98a983c1e1b7f7ae96e82d53d702fee3019ab1ac9f9eb28f15c"}
+{"begin": "3/17/0/fixed"}
+{"key": "3/17/0/fixed", "wall": 0.00021458417177200317, "pred": 3, "snr": null, "pcm": "1daf239d9b7a3190a0d8a62af1f089166bec65c85a45635505206321ecd1d018"}
+{"begin": "3/17/0/dtw"}
+{"key": "3/17/0/dtw", "wall": 0.002845458220690489, "pred": 3, "snr": null, "pcm": "1daf239d9b7a3190a0d8a62af1f089166bec65c85a45635505206321ecd1d018"}
+{"begin": "3/17/1/fixed"}
+{"key": "3/17/1/fixed", "wall": 0.00020087510347366333, "pred": 3, "snr": 14.99986534885329, "pcm": "a5c231e1066f0eeeda5dc8f6443d258d0910a609ad9fa994f93c78622f54603a"}
+{"begin": "3/17/1/dtw"}
+{"key": "3/17/1/dtw", "wall": 0.002778667025268078, "pred": 3, "snr": 14.99986534885329, "pcm": "a5c231e1066f0eeeda5dc8f6443d258d0910a609ad9fa994f93c78622f54603a"}
+{"begin": "3/18/0/fixed"}
+{"key": "3/18/0/fixed", "wall": 0.00020279129967093468, "pred": 1, "snr": null, "pcm": "9139ac93cb445a6278da04e606ce80b6fe2c14c2c2eee0e13e472e9b5bb492ab"}
+{"begin": "3/18/0/dtw"}
+{"key": "3/18/0/dtw", "wall": 0.002726917155086994, "pred": 1, "snr": null, "pcm": "9139ac93cb445a6278da04e606ce80b6fe2c14c2c2eee0e13e472e9b5bb492ab"}
+{"begin": "3/18/1/fixed"}
+{"key": "3/18/1/fixed", "wall": 0.00020608305931091309, "pred": 3, "snr": 15.000107831872565, "pcm": "3092c3da16eb0f3e4e9c8fc94e360edff534cd81840d61d3f0f7485667cb87f9"}
+{"begin": "3/18/1/dtw"}
+{"key": "3/18/1/dtw", "wall": 0.0030499999411404133, "pred": 3, "snr": 15.000107831872565, "pcm": "3092c3da16eb0f3e4e9c8fc94e360edff534cd81840d61d3f0f7485667cb87f9"}
+{"begin": "3/20/0/fixed"}
+{"key": "3/20/0/fixed", "wall": 0.0005016252398490906, "pred": 1, "snr": null, "pcm": "8de4dc7ff97102410ac551263869ff6fc79e84e05f271e394265005bf17a8aab"}
+{"begin": "3/20/0/dtw"}
+{"key": "3/20/0/dtw", "wall": 0.007496667094528675, "pred": 0, "snr": null, "pcm": "8de4dc7ff97102410ac551263869ff6fc79e84e05f271e394265005bf17a8aab"}
+{"begin": "3/20/1/fixed"}
+{"key": "3/20/1/fixed", "wall": 0.00037233298644423485, "pred": 1, "snr": 14.999991391825152, "pcm": "80aae9a0f3c4e83ac1bce93eca0fe8a7d877a06bca00fabf35a522d62ac8d47d"}
+{"begin": "3/20/1/dtw"}
+{"key": "3/20/1/dtw", "wall": 0.007767540868371725, "pred": 0, "snr": 14.999991391825152, "pcm": "80aae9a0f3c4e83ac1bce93eca0fe8a7d877a06bca00fabf35a522d62ac8d47d"}
+{"begin": "3/21/0/fixed"}
+{"key": "3/21/0/fixed", "wall": 0.0005420418456196785, "pred": 3, "snr": null, "pcm": "cad9e38616704e7562c17a2001ff0b2a44df531fc0eecbaedf67fb8969d8c2da"}
+{"begin": "3/21/0/dtw"}
+{"key": "3/21/0/dtw", "wall": 0.003333291970193386, "pred": 2, "snr": null, "pcm": "cad9e38616704e7562c17a2001ff0b2a44df531fc0eecbaedf67fb8969d8c2da"}
+{"begin": "3/21/1/fixed"}
+{"key": "3/21/1/fixed", "wall": 0.0002789166755974293, "pred": 3, "snr": 15.000052738181765, "pcm": "60175bd6bb20eb7ac7035da597bbec5bf344fa9d7c6e2e5cae4be34b0c9d93b0"}
+{"begin": "3/21/1/dtw"}
+{"key": "3/21/1/dtw", "wall": 0.002627792302519083, "pred": 2, "snr": 15.000052738181765, "pcm": "60175bd6bb20eb7ac7035da597bbec5bf344fa9d7c6e2e5cae4be34b0c9d93b0"}
