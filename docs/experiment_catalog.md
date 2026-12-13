@@ -2,7 +2,7 @@
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/utility/report.md) and [replay procedure](utility-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/interaction/report.md) and [replay procedure](interaction-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
@@ -119,4 +119,4 @@ Z2 now includes 20 fresh paired seeds and 317 matched witness pairs, with separa
 
 Decision 042 extends Z2 and Z3 with one prospective selection experiment. All 79 families remain. The learned selector predicted individual value but failed the joint repair criterion on 20 paired transfer seeds. [Study](../results/utility/report.md) · [Protocol](decisions/042-prospective.md).
 
-[Decision 043](decisions/043-conditional-utility.md) preregisters a mechanism study and contingent prediction test within Z2 and Z3. Design only. No new execution, validation status or family.
+[Decision 043](decisions/043-conditional-utility.md) preregisters a mechanism study and contingent prediction test within Z2 and Z3. Stage A ran on 24 development parents with all 216 authorized fits. Three of 12 paired seeds met the late-interaction condition, below four required. Projection never activated. [Stop decision](../results/interaction/report.md). Stages B and C remain unexecuted. All 79 families remain.

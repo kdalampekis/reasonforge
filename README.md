@@ -2,7 +2,7 @@
 
 Formal explanations into better learning.
 
-[Conditional repair utility preregistration](docs/decisions/043-conditional-utility.md) · Design only
+[Counterexample interactions and Stage A stop decision](results/interaction/report.md) · [Preregistration](docs/decisions/043-conditional-utility.md) · [Replay](docs/interaction-reproduction.md)
 
 [Prospective utility prediction and joint repair](results/utility/report.md) · [Replay](docs/utility-reproduction.md)
 
