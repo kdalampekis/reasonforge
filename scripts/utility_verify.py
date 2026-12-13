@@ -134,7 +134,7 @@ def check(stage):
                     chosen["all"] == list(range(len(pool))) and not chosen["continued"]
                 )
                 tie = np.random.default_rng(seed + 902).random(len(pool))
-                keys = {
+                keys: dict[str, list[tuple]] = {
                     "minimal": [
                         (-int(m), int(a ^ b).bit_count(), float(tie[i]))
                         for i, (a, b, m) in enumerate(pool)
