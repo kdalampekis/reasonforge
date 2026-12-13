@@ -1,0 +1,3 @@
+# Z3 follow-up · conditional census
+
+Compare all 160 pre-existing anchors, using the Z3 lifted Bayesian masses, uniform, 21-fold reversed, and strict reverse. Include zero mass explicitly. Evaluate minimum logical retention, single Bayesian 95% retention, robust 95% retention and robust 95% retention plus separate 95% label reliability. Break size ties by ascending original bit mask. Verify selected probabilities with independent sums, and cardinalities by subset transforms. Retrospective oracle only. Test matched-size validity by integrating over the length distribution of the minimal family and fresh uniform ties, excluding empty local families from both hit counts.

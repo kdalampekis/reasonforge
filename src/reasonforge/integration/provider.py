@@ -11,6 +11,9 @@ from ..core import digest
 from ..discovery.scientist import parse
 from ..memory import atomic, lock
 
+# Uncached input and output microdollars/token, completion cap including reasoning.
+SNAPSHOTS = {"gpt-4.1-2025-04-14": (2, 8, 96), "gpt-5.5-2026-04-23": (5, 30, 1024)}
+
 
 class ProviderFailure(RuntimeError):
     pass
@@ -55,12 +58,14 @@ class PaidChat:
         ):
             raise PermissionError("unapproved campaign")
         if not re.fullmatch(
-            r"(single|team|memory)/(plain|shuffle|synonym|lean|distractor)/(11|23|37|53|71)",
+            r"(single|team|memory)/(plain|shuffle|synonym|lean|distractor|[01]{3})/(11|23|37|53|71)",
             episode,
         ):
             raise ValueError("unknown episode")
         self.host = cfg["approved_host"]
         self.model = cfg["approved_model"]
+        if self.model in SNAPSHOTS and self.host != "api.openai.com":
+            raise PermissionError("snapshot host")
         self.cap = round(cfg["approved_usd"] * 1000000)
         self.root = root
         self.episode = episode
@@ -83,6 +88,14 @@ class PaidChat:
             "additionalProperties": False,
             "required": ["action", "hypothesis"],
         }
+        options: dict = {"temperature": 0}
+        reserve = 44800
+        completion = max_tokens
+        if self.model in SNAPSHOTS:
+            cost_in, cost_out, completion = SNAPSHOTS[self.model]
+            reserve = 4096 * cost_in + completion * cost_out
+            if completion > 96:
+                options = {"reasoning_effort": "low"}
         body = json.dumps(
             {
                 "model": self.model,
@@ -102,8 +115,8 @@ class PaidChat:
                         "schema": schema,
                     },
                 },
-                "temperature": 0,
-                "max_completion_tokens": max_tokens,
+                **options,
+                "max_completion_tokens": completion,
             },
             ensure_ascii=False,
         ).encode()
@@ -114,7 +127,7 @@ class PaidChat:
             rows = json.loads(file.read_text()) if file.exists() else []
             if (
                 time.monotonic() >= self.deadline
-                or (len(rows) + 1) * 44800 > self.cap
+                or sum(r["reserved_micro_usd"] for r in rows) + reserve > self.cap
                 or any(
                     "usage" not in r
                     or r["model"] != self.model
@@ -130,7 +143,7 @@ class PaidChat:
                     "model": self.model,
                     "host": self.host,
                     "request_hash": digest(body),
-                    "reserved_micro_usd": 44800,
+                    "reserved_micro_usd": reserve,
                 }
             )
             atomic(file, rows)
@@ -140,6 +153,8 @@ class PaidChat:
                 if not secret or any(ord(c) < 33 or ord(c) > 126 for c in secret):
                     raise ValueError
                 result = self.send(self.host, body, secret)
+                if self.model in SNAPSHOTS and result["model"] != self.model:
+                    raise ValueError
                 usage = result["usage"]
                 a, b = usage["prompt_tokens"], usage["completion_tokens"]
                 choice = result["choices"][0]
@@ -147,7 +162,7 @@ class PaidChat:
                     type(a) is not int
                     or type(b) is not int
                     or not 0 < a <= 4096
-                    or not 0 < b <= max_tokens
+                    or not 0 < b <= completion
                     or usage["total_tokens"] != a + b
                     or choice["finish_reason"] != "stop"
                     or time.monotonic() > self.deadline

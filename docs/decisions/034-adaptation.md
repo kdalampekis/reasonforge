@@ -1,0 +1,5 @@
+# Z4 follow-up · independent presentation and adaptation
+
+Retain the 79 families. Use all five prior seeds. Cross two levels each of tool order, intervention order and equivalent wording in a complete factorial. Randomize permutation independently per seed, enforce a nonidentity permutation. Compare local Qwen single generalist, deterministic and random policies on all eight cells. Pair specialists with and without memory at the original presentation. Same model, role prompts, earlier seed summaries only. Fixed instructions omit irrelevant context throughout.
+
+Ask for a first acquisition rule and then another after observing actual validation and probability evidence on the first eight sources. Use eight new sources on round two. Compare second-round yield to repeating round one on exactly those sources. Include the zero-mass countermodel task and the six X6 decisions using the same coordinator, three 60-step fits and previous gates. Acquisition and X6 training remain separate tasks. No paid requests. No updates from held-out labels. Retain failures and all attempted calls.

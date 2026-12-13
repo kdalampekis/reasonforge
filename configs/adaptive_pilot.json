@@ -1,0 +1,34 @@
+{
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "models": [
+    "gpt-4.1-2025-04-14",
+    "gpt-5.5-2026-04-23"
+  ],
+  "smoke": {
+    "approved": false,
+    "cap_usd": 5,
+    "seeds": [
+      11,
+      23
+    ],
+    "cells": [
+      "000"
+    ]
+  },
+  "comparison": {
+    "approved": false,
+    "cap_usd": 15,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "cells": [
+      "000",
+      "100",
+      "010"
+    ]
+  }
+}

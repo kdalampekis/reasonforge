@@ -2,7 +2,7 @@
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/iteration/report.md) and [replay procedure](iteration-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/depth/report.md) and [replay procedure](depth-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
@@ -108,3 +108,7 @@ Four new study families extend the existing 75. The stronger-provider comparison
 |Z2|Reason intersection and minimality controls|Archived and deeper parents, 160 anchors, 26 rankings per anchor|Replayed 14 historical hits and 17 deeper hits. Same Boolean domain.|
 |Z3|Bayesian priors, shifted reliability, minimax and preservation|Five deeper parents, 30 fitted branches, four evaluation distributions|Exact finite reliability, empirical optimization and preservation.|
 |Z4|Presentation stress and bounded provider bridge|75 local episodes, 225 candidate fits and 225 Qwen calls|Ledger and action replay. Paid adapter tested offline only.|
+
+### Follow-ups within the same 79 families
+
+[Depth study](../results/depth/report.md) extends Z1 with blind operator selection, mask interactions, posterior diagnosis and readout repair. Z2 now includes all minimal supports, weighted and sparse controls, prioritization and matched objectives. Z3 includes the full 160-anchor census, stricter support requirement and controlled architecture comparison. Z4 includes 130 additional local episodes with a factorial presentation design and a disabled two-stage provider proposal. Earlier outcomes and pending scope remain in place.

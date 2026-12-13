@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Minimality, repair and adaptive agents](results/depth/report.md) · [Reproduction and bounded smoke proposal](docs/depth-reproduction.md)
+
 [Blind discovery, distribution shift and agent robustness](results/iteration/report.md) · [Reproduction and stronger-model proposal](docs/iteration-reproduction.md)
 
 [Integrated experiments and real RGB results](results/integration/report.md) · [Local campaign and reproduction](docs/integration-reproduction.md) · [Experiment register](docs/experiment_catalog.md)
