@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Prospective utility prediction and joint repair](results/utility/report.md) · [Replay](docs/utility-reproduction.md)
+
 [Paired repair mechanism study](results/mechanism/report.md) · [Reproduction and campaign decision](docs/mechanism-reproduction.md)
 
 [Minimality, repair and adaptive agents](results/depth/report.md) · [Reproduction and bounded smoke proposal](docs/depth-reproduction.md)

@@ -2,7 +2,7 @@
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/mechanism/report.md) and [replay procedure](mechanism-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/utility/report.md) and [replay procedure](utility-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
@@ -116,3 +116,5 @@ Four new study families extend the existing 75. The stronger-provider comparison
 ### Mechanism follow-up, unchanged scope
 
 Z2 now includes 20 fresh paired seeds and 317 matched witness pairs, with separate discovery, set repair and single-example comparisons. Z3 includes margin and offset ablations and exact feasibility obstructions for the original 33 failures. Z4 records the historical repeat-policy comparison only. Z1 results are unchanged. [Results](../results/mechanism/report.md).
+
+Decision 042 extends Z2 and Z3 with one prospective selection experiment. All 79 families remain. The learned selector predicted individual value but failed the joint repair criterion on 20 paired transfer seeds. [Study](../results/utility/report.md) · [Protocol](decisions/042-prospective.md).
