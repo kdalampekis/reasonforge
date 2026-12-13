@@ -1,0 +1,56 @@
+{
+  "decision": "045",
+  "state": "PROPOSED",
+  "execution_authorized": false,
+  "aggregate_max": {
+    "cpu_core_seconds": 43200,
+    "elapsed_active_seconds": 86400,
+    "gpu_seconds": 0,
+    "classifier_rows": 60000000,
+    "training_examples": 12000000,
+    "optimizer_steps": 90000,
+    "new_parent_fit_starts": 198,
+    "synthetic_fit_starts": 192,
+    "image_fit_starts": 6,
+    "semantic_checks": 12000000,
+    "additional_disk_bytes": 8589934592,
+    "peak_job_ram_bytes": 8589934592,
+    "network_bytes": 0,
+    "paid_usd": 0
+  },
+  "phase_max_classifier_rows": {
+    "historical_and_fixtures": 2000000,
+    "fresh_synthetic": 48000000,
+    "pet": 2000000,
+    "reproduction": 8000000
+  },
+  "phase_max_cpu_seconds": {
+    "historical_and_fixtures": 3600,
+    "fresh_synthetic": 28800,
+    "pet": 3600,
+    "reproduction": 7200
+  },
+  "synthetic": {
+    "development_blocks": 4,
+    "confirmation_blocks": 20,
+    "tasks": 4,
+    "architectures": 2,
+    "slots": 16,
+    "steps": 300,
+    "batch": 128,
+    "edits": 696,
+    "search_replicates": 2,
+    "live_policies": 4,
+    "search_regimes": 2,
+    "query_cap": 128,
+    "time_cap_ms": 50
+  },
+  "pet": {
+    "development_parents": 1,
+    "confirmation_parents": 5,
+    "max_steps": 1200,
+    "batch": 64
+  },
+  "protected_evaluations": 0,
+  "human_recruitment": 0
+}
