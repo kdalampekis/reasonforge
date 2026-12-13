@@ -1,0 +1,3 @@
+# Z3 obstruction audit
+
+Study the existing 33 failed anchors and recheck the other 127. Evaluate each endpoint and every subset under the same 95% separate bounds and positive support per included endpoint. Record minimal infeasible endpoint subsets, independent relaxation of decision and truth reliability, and the largest achievable common threshold. Independently recompute counts with an separate coordinate-wise conditioning and summation. Test a two-clause witness made from exact assignments, first restricting both clauses to the same source, then allowing any second source. Explicitly report how narrow these witnesses are. These clauses diagnose expressivity and do not establish deployment utility.

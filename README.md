@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Paired repair mechanism study](results/mechanism/report.md) · [Reproduction and campaign decision](docs/mechanism-reproduction.md)
+
 [Minimality, repair and adaptive agents](results/depth/report.md) · [Reproduction and bounded smoke proposal](docs/depth-reproduction.md)
 
 [Blind discovery, distribution shift and agent robustness](results/iteration/report.md) · [Reproduction and stronger-model proposal](docs/iteration-reproduction.md)

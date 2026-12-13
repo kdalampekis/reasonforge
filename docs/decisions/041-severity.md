@@ -1,0 +1,3 @@
+# Z2 post-inspection diagnostic
+
+The nonminimal matched sets unexpectedly beat minimal sets on deeper parents. Use the same 317 pairs. Record parent wrong-class logit advantage on each endpoint, physical edits, label, number of nuisance majorities opposing the label, and whether both reverse. Isolate each pair by training on just one example at a time with otherwise identical 40-step mean-loss protocol. Average within seed before analysis. Compare pairs matching reversal count and strata where the nonminimal margin is higher or lower. No mediation or confirmatory claim. Preserve previous protocols.

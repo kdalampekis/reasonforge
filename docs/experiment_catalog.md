@@ -2,7 +2,7 @@
 
 The [original specification](architecture.md) remains authoritative. **Development** means the stated development comparison was executed. **Partial** means the listed subset ran. **Tool only** means infrastructure exists without the proposed comparison. **Pending** means no such experiment was claimed. None of these statuses closes a research family or represents a sealed test.
 
-The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/depth/report.md) and [replay procedure](depth-reproduction.md) cover the latest additions.
+The execution and validation columns describe the scope of the listed evidence as of 2026-12-12. Tool checks cover the executed subset only. Tool-only entries have interface tests without a research comparison. Pending entries have no claimed implementation of that experiment. [Current report](../results/mechanism/report.md) and [replay procedure](mechanism-reproduction.md) cover the latest additions.
 
 |ID|Implementation|Execution|Validation|Evidence and remaining work|
 |---|---|---|---|---|
@@ -112,3 +112,7 @@ Four new study families extend the existing 75. The stronger-provider comparison
 ### Follow-ups within the same 79 families
 
 [Depth study](../results/depth/report.md) extends Z1 with blind operator selection, mask interactions, posterior diagnosis and readout repair. Z2 now includes all minimal supports, weighted and sparse controls, prioritization and matched objectives. Z3 includes the full 160-anchor census, stricter support requirement and controlled architecture comparison. Z4 includes 130 additional local episodes with a factorial presentation design and a disabled two-stage provider proposal. Earlier outcomes and pending scope remain in place.
+
+### Mechanism follow-up, unchanged scope
+
+Z2 now includes 20 fresh paired seeds and 317 matched witness pairs, with separate discovery, set repair and single-example comparisons. Z3 includes margin and offset ablations and exact feasibility obstructions for the original 33 failures. Z4 records the historical repeat-policy comparison only. Z1 results are unchanged. [Results](../results/mechanism/report.md).
