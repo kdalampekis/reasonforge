@@ -1,0 +1,21 @@
+id,owner_hypothesis,proposed_evidence_links,status
+H01,Inclusion-minimality boosts verified failure yield per model query under physically valid perturbations.,E08 E13 E32 E40,UNTESTED IN 044
+H02,Inclusion-minimality advantage vanishes when the formal predicates fail to align with perceptual semantics.,E03 E04 E07 E12 E25 E34 E35,UNTESTED IN 044
+H03,Formal methods increase precision under a fixed human-review budget but not total search yield.,E11 E13 E31 E40,UNTESTED IN 044
+H04,Formal methods uniquely uncover low-margin-independent failures missed by gradient or confidence ranking.,E09 E10 E11 E32,UNTESTED IN 044
+H05,"The apparent advantage disappears after deduplicating speakers, merchants, or failure mechanisms.",E01 E06 E20 E29 E31 E33 E35,UNTESTED IN 044
+H06,Globally shortest solutions underperform inclusion-minimal alternatives because they concentrate on a narrow failure mode.,E08 E09 E12 E31,UNTESTED IN 044
+H07,Some formal counterexamples are impossible to realize in physical inputs; representation feasibility becomes the bottleneck.,E03 E04 E07 E18 E21 E24 E37,UNTESTED IN 044
+H08,"Acoustic recognition failures correlate with human ambiguity, undermining a naive model-error definition.",E05 E15 E17 E18 E19 E22 E34,UNTESTED IN 044
+H09,Spoken-command discovery transfers digitally but fails over-the-air.,E16 E21 E36,UNTESTED IN 044
+H10,Audio transformations expose architecture-specific vulnerabilities rather than general weaknesses.,E02 E14 E16 E19 E20 E36 E39,UNTESTED IN 044
+H11,"Receipt failures come from wrong field semantics, rather than OCR misrecognition.",E23 E24 E25 E26 E27 E30 E33 E39,UNTESTED IN 044
+H12,Arithmetic constraints improve verification precision but can be misleading on discounts/refunds/tips.,E23 E27 E28,UNTESTED IN 044
+H13,Merchant/template group splits eliminate an apparent discovery advantage.,E01 E06 E29 E36,UNTESTED IN 044
+H14,Formal validity and operational realism are independent; high formal yield can coexist with low practical yield.,E03 E04 E07 E15 E16 E18 E21 E24 E25 E26 E33 E39,UNTESTED IN 044
+H15,More formal explanation coverage conflicts with cross-environment robustness.,E09 E38,UNTESTED IN 044
+H16,Some realistic source-faithful formal explanations are provably infeasible.,E37 E38,UNTESTED IN 044
+H17,Strong conventional search closes the gap once search budget and human review are genuinely equalized.,E08 E10 E13 E31 E32 E35 E40,UNTESTED IN 044
+H18,"Differences are driven by model architecture and parent difficulty, not a globally superior method.",E02 E14 E20 E30 E36,UNTESTED IN 044
+H19,Source-independent verification has meaningful rates of undecidable or disputed examples.,E01 E05 E17 E22 E23 E27 E28 E34,UNTESTED IN 044
+H20,The best outcome is a validated negative result defining when formal discovery should *not* be used.,E35 E40,UNTESTED IN 044
