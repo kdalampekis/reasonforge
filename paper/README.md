@@ -4,6 +4,12 @@
 
 [Eight-page paper](discovery.pdf) · [Editable source](manuscript.html) · [Venue judgment](venue-fit.md) · [Standalone supplement](reproduction.zip) · [Replay instructions](reproduction/README.md) · [Full statistics](reproduction/statistics.csv)
 
+## Scientific review
+
+[Referee report](scientific-review.md) · [Coverage counts](coverage.csv) · [Table-only reconstruction](review_counts.py)
+
+The original candidate remains on paper/discovery at ad5bc7b. This revision on paper/scientific-review keeps the original checkpoint ZIP intact. From the repository root, run `rtk proxy uv run --offline python -I paper/review_counts.py` to regenerate the new Table 4 CSV from the frozen tables. Distinct source IDs are low bytes, anchors are full input integers and masks are raw input XOR edited input. The final CSV column counts distinct ordered input and output-input pairs across parents. Table 5 is now the size decomposition and Table 6 the worked example. The reviewer report records the release hold.
+
 ## Audit record
 
 The scope is checkpoint-level reproduction of the [paired study](../results/mechanism/report.md) at 06705f7 with the [corrected external report](../campaigns/044/report.md) at 7086e39 used only for discussion. Neither record changed. The protocol and results appear together in commit 6316257. The archived protocol identifies the primary contrasts, but the Git record alone cannot establish the order of specification and data collection.
@@ -34,6 +40,6 @@ rtk proxy uv run --offline mypy paper
 The archive exporter uses PyTorch 2.15.0. The replay uses NumPy 2.5.5 and Python 3.12.12. The ZIP uses fixed entry timestamps. PDF metadata and font metrics can change across renderers. These SHA-256 values identify this local edition.
 
 ```text
-2640cbdc9294500caa436aeeb981ec9f9a02908d3dbceca6e07709b8475e116c  discovery.pdf
+5b2096daecc093df6930da085a1e39d08692a2ac73a24105f9a7cccf09016f76  discovery.pdf
 fb1ad01122800a468e09f09d9464579233c126732802c91095eb31c2dd70a20c  reproduction.zip
 ```

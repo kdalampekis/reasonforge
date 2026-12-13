@@ -1,0 +1,5 @@
+architecture,policy,slots,hits,parents_hit,sources_hit,anchors_hit,hit_masks,anchor_target_pairs
+deep,minimal,320,56,20,21,49,29,55
+deep,matched,320,8,6,7,8,8,8
+original,minimal,320,68,20,33,65,32,67
+original,matched,320,23,13,18,23,16,23

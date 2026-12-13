@@ -24,3 +24,6 @@ img {display:block;width:100%;margin:14px auto 6px}
 a {color:#005951;text-decoration:none}
 .refs p{font-size:10.2pt;line-height:1.21;padding-left:25px;text-indent:-25px;margin-bottom:8px}
 @media screen {section{margin:20px auto}}
+section:nth-of-type(4) td,section:nth-of-type(5) td {padding-block:4px}
+section:nth-of-type(5) img {width:94%;margin:8px auto 5px}
+section:nth-of-type(5) .caption {margin-bottom:10px}
