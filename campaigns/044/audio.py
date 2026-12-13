@@ -102,7 +102,7 @@ def main():
                 )
                 for mode in ("fixed", "dtw"):
 
-                    def measure():
+                    def measure(y=y, mode=mode, snr=snr, b=b):
                         z = features(y)
                         dist = [
                             dtw(z[1], v[1]) if mode == "dtw" else 1 - z[0] @ v[0]

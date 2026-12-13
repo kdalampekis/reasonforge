@@ -205,6 +205,7 @@ class OCR:
                     ],
                     env={**os.environ, "OMP_THREAD_LIMIT": "1"},
                     capture_output=True,
+                    check=False,
                     timeout=12,
                 )
             except subprocess.TimeoutExpired:
@@ -213,6 +214,7 @@ class OCR:
                 return {"error": "tesseract"}
             lines = p.stdout.decode(errors="replace").splitlines()
         v, nums = parse(lines)
+        self.last = v
         return {
             "pred": sha(v.encode()) if v else "",
             "present": any(sha(n.encode()) == ref for n in nums),
@@ -259,7 +261,10 @@ def run():
             c.putpixel((0, 0), (0, 0, 0))
             assert not verify(img, c, 15)
             for eng in ("vision", "tess"):
-                z.call(f"{i}/{eng}/{repeat}", lambda: o.scan(eng, file, r["ref"]))
+                z.call(
+                    f"{i}/{eng}/{repeat}",
+                    lambda eng=eng, file=file, r=r: o.scan(eng, file, r["ref"]),
+                )
     print(z.count, flush=True)
 
 
