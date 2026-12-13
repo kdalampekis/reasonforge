@@ -148,3 +148,9 @@ The owner accepted Stage A and [closed Decision 043](decisions/043-closure.md). 
 The finite violations stand. The shift in signed mean interaction does not establish general disappearance with set size. Projection never activated, leaving conflict relief unresolved. The failed progression gate concerns the specific predictor proposal.
 
 Consolidated the [scientific synthesis and claims audit](scientific-synthesis.md) from existing records. Checked the original protocol digest, six audited file hashes, 745 local Stage A artifacts and 855 development artifacts. No changes to experiments, measurements, code, checkpoints or archived corrections. No new training, model evaluation, data collection or paid calls.
+
+## 13 December 2026 · Discovery paper and checkpoint reproduction
+
+Prepared the [manuscript, supplement and audit](../paper/README.md) on paper/discovery. Preserved 06705f7 and the corrected 7086e39 external record. The exporter checked 60 source hashes. An independent NumPy implementation matched all 640 discovery slots and five statistical contrasts, including the table-level preservation endpoint for Holm adjustment. A clean extraction regenerated all derived tables and rejected a deliberately inconsistent draw in a temporary copy. Lint and type checks passed for the paper tools. The PDF was checked across eight pages.
+
+The control inherits the sampled edit count. All minimal flips remain in its support. The contrast estimates nomination yield after equal local decision access. Computational superiority and external transfer remain unresolved. [Venue assessment](../paper/venue-fit.md) favors a specialist empirical paper. No additional scientific experiments, new training, external data evaluation, paid calls, uploads or submission. The research pause remains in force.

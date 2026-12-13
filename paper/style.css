@@ -1,0 +1,26 @@
+@page {size:letter;margin:0}
+* {box-sizing:border-box}
+body {margin:0;background:#dce2e6;color:#152732;font:11.45pt/1.36 "Times New Roman",serif;counter-reset:p}
+section {position:relative;background:white;width:8.5in;height:11in;padding:.59in .86in .65in; margin:auto;break-after:page;counter-increment:p}
+header, footer {font:9pt Arial,sans-serif;display:flex;justify-content:space-between;color:#385061;letter-spacing:.045em}
+header {border-bottom:1px solid #a6b4bb;padding-bottom:8px;margin-bottom:23px}
+footer {position:absolute;bottom:.43in;left:.86in;right:.86in;border-top:1px solid #b4c1ca;padding-top:9px}
+footer:after{content:counter(p)}
+h1,h2,h3 {color:#102e42;line-height:1.12}
+h1 {font-size:25pt;margin:0 0 8px;letter-spacing:-.02em}
+.subtitle{font-size:15pt;line-height:1.2;color:#006758;margin-bottom:21px}
+h2{font-size:17pt;margin:20px 0 11px}
+h3{font:bold 11pt Arial;color:#006758;margin:16px 0 6px}
+p {margin:0 0 10px}
+.abstract {margin:0 0 16px;padding:13px 18px;background:#f1f6f5;font-size:11pt}
+.eq {font:italic 13pt "Times New Roman";text-align:center;margin:13px auto}
+sub,sup{line-height:0;font-size:72%}
+table {border-collapse:collapse;width:100%;font:10pt/1.32 Arial;margin:11px auto 7px;font-variant-numeric:tabular-nums}
+th,td {text-align:right;padding:6px 7px;border-bottom:1px solid #cbd6da;vertical-align:top}
+th:first-child,td:first-child,.words *{text-align:left}
+th{background:#ecf3f3;border-top:1px solid #50727b}
+.caption{font:9.4pt/1.37 Arial;color:#304957;margin:6px 0 15px}
+img {display:block;width:100%;margin:14px auto 6px}
+a {color:#005951;text-decoration:none}
+.refs p{font-size:10.2pt;line-height:1.21;padding-left:25px;text-indent:-25px;margin-bottom:8px}
+@media screen {section{margin:20px auto}}

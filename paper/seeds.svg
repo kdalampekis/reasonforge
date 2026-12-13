@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 198" font-family="Arial" font-size="11" fill="#173445"><title>Expected difference per 16 slots by seed</title>
+<path d="M27 155.0H635" stroke="#ccd4d9"/><text x="8" y="159.0">0</text>
+<path d="M27 123.0H635" stroke="#ccd4d9"/><text x="8" y="127.0">1</text>
+<path d="M27 91.0H635" stroke="#ccd4d9"/><text x="8" y="95.0">2</text>
+<path d="M27 59.0H635" stroke="#ccd4d9"/><text x="8" y="63.0">3</text>
+<path d="M27 27.0H635" stroke="#ccd4d9"/><text x="8" y="31.0">4</text>
+<text x="43" y="172" text-anchor="middle">101</text>
+<circle cx="39" cy="48.05805998925089" r="4" fill="#006758"/>
+<rect x="43.5" y="85.40171996257295" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="73" y="172" text-anchor="middle">102</text>
+<circle cx="69" cy="81.58198577624844" r="4" fill="#006758"/>
+<rect x="73.5" y="91.90582707895888" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="103" y="172" text-anchor="middle">103</text>
+<circle cx="99" cy="78.8885778997597" r="4" fill="#006758"/>
+<rect x="103.5" y="74.03886850995497" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="133" y="172" text-anchor="middle">104</text>
+<circle cx="129" cy="84.91353948056661" r="4" fill="#006758"/>
+<rect x="133.5" y="74.70832173819637" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="163" y="172" text-anchor="middle">105</text>
+<circle cx="159" cy="101.97944123364903" r="4" fill="#006758"/>
+<rect x="163.5" y="90.11643972614132" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="193" y="172" text-anchor="middle">106</text>
+<circle cx="189" cy="72.00568526429157" r="4" fill="#006758"/>
+<rect x="193.5" y="94.41884587979241" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="223" y="172" text-anchor="middle">107</text>
+<circle cx="219" cy="72.40771134021627" r="4" fill="#006758"/>
+<rect x="223.5" y="71.10983203921137" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="253" y="172" text-anchor="middle">108</text>
+<circle cx="249" cy="111.94577298992041" r="4" fill="#006758"/>
+<rect x="253.5" y="85.0900533603919" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="283" y="172" text-anchor="middle">109</text>
+<circle cx="279" cy="111.70525569317" r="4" fill="#006758"/>
+<rect x="283.5" y="91.15599553918487" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="313" y="172" text-anchor="middle">110</text>
+<circle cx="309" cy="79.8717304575265" r="4" fill="#006758"/>
+<rect x="313.5" y="100.16978178881351" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="343" y="172" text-anchor="middle">111</text>
+<circle cx="339" cy="120.95738538077937" r="4" fill="#006758"/>
+<rect x="343.5" y="133.01887848288595" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="373" y="172" text-anchor="middle">112</text>
+<circle cx="369" cy="53.16399255319418" r="4" fill="#006758"/>
+<rect x="373.5" y="64.35284115999586" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="403" y="172" text-anchor="middle">113</text>
+<circle cx="399" cy="36.67134422367663" r="4" fill="#006758"/>
+<rect x="403.5" y="49.895879373830184" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="433" y="172" text-anchor="middle">114</text>
+<circle cx="429" cy="88.46456353790956" r="4" fill="#006758"/>
+<rect x="433.5" y="89.15912245531086" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="463" y="172" text-anchor="middle">115</text>
+<circle cx="459" cy="38.42254444279976" r="4" fill="#006758"/>
+<rect x="463.5" y="129.70654400538808" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="493" y="172" text-anchor="middle">116</text>
+<circle cx="489" cy="90.65150145121589" r="4" fill="#006758"/>
+<rect x="493.5" y="77.89950431498639" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="523" y="172" text-anchor="middle">117</text>
+<circle cx="519" cy="72.86331233932154" r="4" fill="#006758"/>
+<rect x="523.5" y="95.95965848984903" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="553" y="172" text-anchor="middle">118</text>
+<circle cx="549" cy="102.48764187925394" r="4" fill="#006758"/>
+<rect x="553.5" y="103.33264673789333" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="583" y="172" text-anchor="middle">119</text>
+<circle cx="579" cy="96.64924547952106" r="4" fill="#006758"/>
+<rect x="583.5" y="110.78624426359791" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="613" y="172" text-anchor="middle">120</text>
+<circle cx="609" cy="40.24958843701346" r="4" fill="#006758"/>
+<rect x="613.5" y="114.55690593643968" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/>
+<text x="28" y="13">Additional expected hits per 16 slots</text><circle cx="442" cy="9" r="4" fill="#006758"/><text x="452" y="13">Deeper</text><rect x="527" y="5" width="7" height="7" stroke-width="1.6" fill="white" stroke="#994000"/><text x="541" y="13">Original</text><text x="330" y="192" text-anchor="middle">Training seed</text></svg>
