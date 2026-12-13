@@ -44,7 +44,7 @@ def dtw(x, y):
 def main():
     used = set()
     clips = set()
-    thumbs = set()
+    thumbs: set[int] = set()
     chosen = []
     counts = []
     for j, word in enumerate(WORDS):

@@ -1,0 +1,38 @@
+{
+  "python": "3.12.12 (main, Jan 27 2026, 23:41:44) [Clang 21.1.4 ]",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "pyarrow": "26.0.0",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "files": {
+    "data/044/audio30.parquet": {
+      "bytes": 62125906,
+      "sha256": "b1a0d1d2f3660b17ced3f11386272702bf462cd15a5f0985a1f98b246c320107"
+    },
+    "data/044/audio20.parquet": {
+      "bytes": 62153959,
+      "sha256": "31fdd8b00ffd3ec8e8952a93e5945c089380399d149f98954bcb22fcedc88014"
+    },
+    "data/044/audio0.parquet": {
+      "bytes": 62193501,
+      "sha256": "82f5002acc00e5cb506814959b228cffbe9eb305d0774edfcbe18a25b603b74b"
+    },
+    "data/044/cord0.parquet": {
+      "bytes": 490224630,
+      "sha256": "da3994eee1bf9bd3c57f0d53a72c3a6812c8696c5ba26245987949ddf73483cc"
+    },
+    "data/044/audio10.parquet": {
+      "bytes": 61751466,
+      "sha256": "15c95dd7e8ad8150af69f96606d10da522761c9e4e896126f79eff2f51096f3e"
+    },
+    "/opt/homebrew/share/tessdata/eng.traineddata": {
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    "artifacts/044/vision": {
+      "bytes": 66680,
+      "sha256": "ffd5088ae40780c13b55e908302b5843269caea7dafd4ea107cc7907e8515982"
+    }
+  }
+}

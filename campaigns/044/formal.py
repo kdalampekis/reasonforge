@@ -23,7 +23,7 @@ def minima(hits):
 
 
 def order(allowed, tie, vals):
-    seen = []
+    seen: list[int] = []
     while len(seen) < len(allowed):
         if len(seen) < 4:
             options = [m for m in allowed if m.bit_count() == 1 and m not in seen]

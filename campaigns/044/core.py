@@ -184,6 +184,7 @@ class OCR:
 
     def scan(self, eng, file, ref):
         if eng == "vision":
+            assert self.vision.stdin is not None and self.vision.stdout is not None
             self.vision.stdin.write(str(file.resolve()) + "\n")
             self.vision.stdin.flush()
             lines = json.loads(self.vision.stdout.readline())
