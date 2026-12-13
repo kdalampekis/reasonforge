@@ -1,0 +1,95 @@
+{
+  "decision": "046",
+  "base": "34934c4",
+  "protocol": "v1",
+  "state": "PROPOSED",
+  "execution_authorized": false,
+  "aggregate": {
+    "cpu_core_seconds": 21600,
+    "active_elapsed_seconds": 43200,
+    "gpu_seconds": 0,
+    "classifier_rows": 32000000,
+    "semantic_evaluations": 9000000,
+    "new_fit_starts": 80,
+    "training_examples": 3072000,
+    "optimizer_steps": 24000,
+    "new_bytes": 4294967296,
+    "peak_rss_bytes": 8589934592,
+    "paid_usd": 0,
+    "network_bytes": 0,
+    "protected_holdout_access": 0
+  },
+  "phases": {
+    "A": {
+      "cpu": 1800,
+      "rows": 0,
+      "semantic": 200000
+    },
+    "B": {
+      "cpu": 10800,
+      "rows": 20000000,
+      "semantic": 5500000
+    },
+    "C": {
+      "cpu": 5400,
+      "rows": 8000000,
+      "semantic": 2200000
+    },
+    "D": {
+      "cpu": 3600,
+      "rows": 4000000,
+      "semantic": 1100000
+    }
+  },
+  "development": {
+    "source": "045/dev-1..4",
+    "blocks": 4,
+    "slots": 512,
+    "dimensions": 16,
+    "replicates": 2,
+    "radius": 3,
+    "prefixes": [
+      16,
+      64,
+      128,
+      136,
+      256,
+      696
+    ],
+    "semantic_caps": [
+      1,
+      4,
+      16
+    ],
+    "time_ns": [
+      50000,
+      200000,
+      500000
+    ],
+    "time_repetitions": 2
+  },
+  "confirmation": {
+    "blocks": 20,
+    "tasks": 2,
+    "architectures": 2,
+    "slots_per_parent": 16,
+    "dimensions": 18,
+    "replicates": 2,
+    "training_draws": 4096,
+    "batch": 128,
+    "steps": 300,
+    "edited_queries": 128,
+    "service_calls_per_nomination": 1,
+    "max_k": 2,
+    "arms": [
+      "CM-S",
+      "CA-S",
+      "CM-U",
+      "AD-S",
+      "CA-D"
+    ],
+    "holm_alpha": 0.05,
+    "bootstrap_draws": 50000,
+    "bootstrap_seed": 46013
+  }
+}

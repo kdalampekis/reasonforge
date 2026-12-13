@@ -172,3 +172,9 @@ Approved protocol 506c2bf. [Execution](../campaigns/045/authorization.md) locked
 The locked outcome is **C — Contradicted**. H1 and H2 lost by 0.409 and 1.753 expected hits per 16. H3 and H4 won by 4.676 and 3.146. All timed runs reached enumeration. The original candidate remains at 0a02f78. Withdraw the expanded claim, preserve the original numerical record and take the separate proposed revision to independent review. No follow-up authorized.
 
 [Independent checks](../campaigns/045/reproduction.md) cover all 640 historical and 2,560 confirmation slots, four new primary contrasts, 526 local file hashes and the frozen manifest. Supervised jobs used 226.31 CPU seconds and 39,208,368 classifier rows reconstructed under 39,320,128 prepaid. All code lint and type checks passed. Ancillary checks and export fall under the recorded allowance. No material design changes. The exploratory same-prefix comparison was conducted only after the frozen decision. The research pause resumes.
+
+## 13 December 2026 · Internal draft and proposed Decision 046
+
+The [replacement manuscript](../paper/review045/manuscript.pdf) and local [review packet](../paper/review045/internal.zip) at 34934c4 retain the original candidate and campaign records. The illustrated witness and retrospective coverage curve use stored 045 outputs only. Verified the packet in a temporary directory without project imports. External discussion is now deferred.
+
+The [046 protocol](../proposals/046/README.md) and 22-item register are pending explicit authorization. SHA-256 of the manifest is f1678519f3ae8b8b4b5837e846c2f93b43e8931acd5d0d15bfc267625618658d. Static checks reconciled phase ceilings, fit counts and structural call forecasts. The proposed 80 starts are contingent on a single four-comparator gate. No 046 trials, model calls, training, new partition generation, protected access, spending or release. No historical result changed.
