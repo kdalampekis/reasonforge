@@ -164,3 +164,11 @@ Rechecked all five statistical contrasts from archived tables within 1e-12. Veri
 ## 13 December 2026 · Proposed Decision 045
 
 Prepared a [single bounded preregistration proposal](../proposals/045/README.md) with all 28 IDs, a conditional local image feasibility gate, four primary contrasts and hard aggregate limits. The [manifest](../proposals/045/SHA256SUMS) digest is 571de6e2a109829b151506b8ac2064c294064cd7e86c14cdd9b6dcee59ae167a. Static checks verified row completeness, status, block membership and budget arithmetic. These are proposed limits, not measured costs. No experiments, historical reanalyses, data preparation, eligibility checks, confirmation access or spending. Candidate 0a02f78 and all historical records remain intact. Execution requires explicit owner authorization of this revision.
+
+## 13 December 2026 · Decision 045 completed on research/045
+
+Approved protocol 506c2bf. [Execution](../campaigns/045/authorization.md) locked at 5076a4d after historical replay, exhaustive fixtures and four development blocks. One unattended confirmation run covered all 20 new blocks. [Report](../campaigns/045/report.md) records 27 completed or scope-limited IDs and E17 skipped for unverified independence. All 192 synthetic parents completed. There were no image fits, protected data uses, paid calls, credential accesses or public releases.
+
+The locked outcome is **C — Contradicted**. H1 and H2 lost by 0.409 and 1.753 expected hits per 16. H3 and H4 won by 4.676 and 3.146. All timed runs reached enumeration. The original candidate remains at 0a02f78. Withdraw the expanded claim, preserve the original numerical record and take the separate proposed revision to independent review. No follow-up authorized.
+
+[Independent checks](../campaigns/045/reproduction.md) cover all 640 historical and 2,560 confirmation slots, four new primary contrasts, 526 local file hashes and the frozen manifest. Supervised jobs used 226.31 CPU seconds and 39,208,368 classifier rows reconstructed under 39,320,128 prepaid. All code lint and type checks passed. Ancillary checks and export fall under the recorded allowance. No material design changes. The exploratory same-prefix comparison was conducted only after the frozen decision. The research pause resumes.

@@ -1,0 +1,160 @@
+{"at": 1797192940.160678, "job": "archive-1", "event": "reserve", "phase": "historical_and_fixtures", "q": 700000, "checks": 800000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797192941.971176, "job": "archive-1", "phase": "historical_and_fixtures", "event": "end", "status": 0, "cpu": 1.7323199999999999, "wall": 1.8101883749477565, "peak": 190742528, "disk": 956810}
+{"at": 1797192975.281161, "job": "audit-1", "event": "reserve", "phase": "historical_and_fixtures", "q": 0, "checks": 400000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797192975.844924, "job": "audit-1", "phase": "historical_and_fixtures", "event": "end", "status": 0, "cpu": 0.41726899999999995, "wall": 0.5633977078832686, "peak": 47185920, "disk": 2194322}
+{"at": 1797193070.376936, "job": "test-1", "event": "reserve", "phase": "historical_and_fixtures", "q": 20000, "checks": 20000, "fits": 0, "updates": 0, "examples": 0, "mb": 16}
+{"at": 1797193070.9415271, "job": "test-1", "phase": "historical_and_fixtures", "event": "end", "status": 0, "cpu": 0.153502, "wall": 0.564112541731447, "peak": 32522240, "disk": 2228445}
+{"at": 1797193084.127062, "job": "test-2", "event": "reserve", "phase": "historical_and_fixtures", "q": 20000, "checks": 20000, "fits": 0, "updates": 0, "examples": 0, "mb": 16}
+{"at": 1797193084.3597682, "job": "test-2", "phase": "historical_and_fixtures", "event": "end", "status": 0, "cpu": 0.14865499999999998, "wall": 0.23217920772731304, "peak": 35405824, "disk": 2228884}
+{"at": 1797193087.74286, "job": "dev-1", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193097.453734, "job": "dev-1", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.783014, "wall": 9.710154292173684, "peak": 320765952, "disk": 15171803}
+{"at": 1797193097.454669, "job": "dev-2", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193106.106536, "job": "dev-2", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.314566000000001, "wall": 8.650884207803756, "peak": 346963968, "disk": 27736066}
+{"at": 1797193106.107594, "job": "dev-3", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193115.228439, "job": "dev-3", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.574942, "wall": 9.119732833001763, "peak": 330022912, "disk": 40496475}
+{"at": 1797193115.2296782, "job": "dev-4", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193123.826234, "job": "dev-4", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.338954000000001, "wall": 8.595451791305095, "peak": 345112576, "disk": 53183477}
+{"at": 1797193132.832093, "job": "score-dev-1", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193133.410066, "job": "score-dev-1", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.528056, "wall": 0.5767666674219072, "peak": 52264960, "disk": 54059881}
+{"at": 1797193165.133707, "job": "verify-dev-1", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193165.596441, "job": "verify-dev-1", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.38456499999999993, "wall": 0.4615391669794917, "peak": 54902784, "disk": 54064522}
+{"at": 1797193171.710829, "job": "score-dev-2", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193172.286384, "job": "score-dev-2", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.483813, "wall": 0.5742355841211975, "peak": 52002816, "disk": 54937066}
+{"at": 1797193172.288151, "job": "verify-dev-2", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193172.749274, "job": "verify-dev-2", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.367623, "wall": 0.4597999579273164, "peak": 55803904, "disk": 54941696}
+{"at": 1797193172.75075, "job": "score-dev-3", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193173.328782, "job": "score-dev-3", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.515143, "wall": 0.576690458226949, "peak": 52166656, "disk": 55820257}
+{"at": 1797193173.330348, "job": "verify-dev-3", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193173.787644, "job": "verify-dev-3", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.355502, "wall": 0.4557951660826802, "peak": 54509568, "disk": 55824886}
+{"at": 1797193173.789453, "job": "score-dev-4", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193174.3634079, "job": "score-dev-4", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5412669999999997, "wall": 0.5725299171172082, "peak": 51920896, "disk": 56711401}
+{"at": 1797193174.365057, "job": "verify-dev-4", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193174.824129, "job": "verify-dev-4", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3540860000000001, "wall": 0.4574836250394583, "peak": 53919744, "disk": 56716053}
+{"at": 1797193241.174606, "job": "summary-history", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797193241.753634, "job": "summary-history", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.43542899999999995, "wall": 0.5773967918939888, "peak": 129089536, "disk": 56724250}
+{"at": 1797193241.75547, "job": "summary-dev", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797193241.986177, "job": "summary-dev", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.15552900000000003, "wall": 0.22904470888897777, "peak": 45318144, "disk": 56813920}
+{"at": 1797193272.498985, "job": "test-3", "event": "reserve", "phase": "historical_and_fixtures", "q": 20000, "checks": 20000, "fits": 0, "updates": 0, "examples": 0, "mb": 16}
+{"at": 1797193272.734229, "job": "test-3", "phase": "historical_and_fixtures", "event": "end", "status": 0, "cpu": 0.146612, "wall": 0.23353787511587143, "peak": 35274752, "disk": 56814366}
+{"at": 1797193284.1331341, "job": "confirm-1", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193293.16232, "job": "confirm-1", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.422357, "wall": 9.027108666021377, "peak": 310722560, "disk": 76602923}
+{"at": 1797193293.1645389, "job": "score-confirm-1", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193293.742663, "job": "score-confirm-1", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.48685899999999904, "wall": 0.5761975422501564, "peak": 52199424, "disk": 77482705}
+{"at": 1797193293.744899, "job": "verify-confirm-1", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193294.19982, "job": "verify-confirm-1", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.35931200000000096, "wall": 0.45294487522915006, "peak": 53936128, "disk": 77487354}
+{"at": 1797193294.202094, "job": "confirm-2", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193302.776575, "job": "confirm-2", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.246634999999998, "wall": 8.572374166920781, "peak": 345899008, "disk": 90145316}
+{"at": 1797193302.7788212, "job": "score-confirm-2", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193303.3506198, "job": "score-confirm-2", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5354070000000029, "wall": 0.5696490416303277, "peak": 51953664, "disk": 91035098}
+{"at": 1797193303.353014, "job": "verify-confirm-2", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193303.8146229, "job": "verify-confirm-2", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3583759999999998, "wall": 0.459243499673903, "peak": 54591488, "disk": 91039758}
+{"at": 1797193303.817326, "job": "confirm-3", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193312.858918, "job": "confirm-3", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.553308999999999, "wall": 9.038968916982412, "peak": 285507584, "disk": 103764815}
+{"at": 1797193312.8616588, "job": "score-confirm-3", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193313.430743, "job": "score-confirm-3", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.504134999999998, "wall": 0.5666819578036666, "peak": 55066624, "disk": 104638203}
+{"at": 1797193313.4336882, "job": "verify-confirm-3", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193313.8990562, "job": "verify-confirm-3", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3562970000000014, "wall": 0.46292979177087545, "peak": 53968896, "disk": 104642852}
+{"at": 1797193313.901645, "job": "confirm-4", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193322.5971708, "job": "confirm-4", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.364878000000008, "wall": 8.692637082654983, "peak": 317194240, "disk": 117381399}
+{"at": 1797193322.600245, "job": "score-confirm-4", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193323.2942631, "job": "score-confirm-4", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5807879999999983, "wall": 0.6911619580350816, "peak": 52379648, "disk": 118261256}
+{"at": 1797193323.297143, "job": "verify-confirm-4", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193323.761545, "job": "verify-confirm-4", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3593089999999961, "wall": 0.46155266696587205, "peak": 54755328, "disk": 118265917}
+{"at": 1797193323.764401, "job": "confirm-5", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193332.380634, "job": "confirm-5", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.252578999999997, "wall": 8.613324333913624, "peak": 345227264, "disk": 130924381}
+{"at": 1797193332.383785, "job": "score-confirm-5", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193332.962958, "job": "score-confirm-5", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5565300000000022, "wall": 0.5762613750994205, "peak": 52150272, "disk": 131807213}
+{"at": 1797193332.965984, "job": "verify-confirm-5", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193333.4342499, "job": "verify-confirm-5", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3572029999999984, "wall": 0.4646641672588885, "peak": 54460416, "disk": 131811862}
+{"at": 1797193333.438118, "job": "confirm-6", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193342.1348321, "job": "confirm-6", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.292082, "wall": 8.693017958197743, "peak": 345276416, "disk": 144518244}
+{"at": 1797193342.138211, "job": "score-confirm-6", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193342.717988, "job": "score-confirm-6", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5111619999999988, "wall": 0.5765238748863339, "peak": 53477376, "disk": 145405510}
+{"at": 1797193342.721282, "job": "verify-confirm-6", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193343.18272, "job": "verify-confirm-6", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3639750000000035, "wall": 0.45810837484896183, "peak": 54968320, "disk": 145410158}
+{"at": 1797193343.1862478, "job": "confirm-7", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193352.010431, "job": "confirm-7", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.373784, "wall": 8.82026170939207, "peak": 332742656, "disk": 158162801}
+{"at": 1797193352.013891, "job": "score-confirm-7", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193352.592895, "job": "score-confirm-7", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5581189999999978, "wall": 0.5755209997296333, "peak": 52330496, "disk": 159043060}
+{"at": 1797193352.596639, "job": "verify-confirm-7", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193353.059366, "job": "verify-confirm-7", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3650739999999928, "wall": 0.4592337915673852, "peak": 54231040, "disk": 159047709}
+{"at": 1797193353.0630898, "job": "confirm-8", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193361.642267, "job": "confirm-8", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.302882000000011, "wall": 8.575637666974217, "peak": 339001344, "disk": 171748322}
+{"at": 1797193361.646142, "job": "score-confirm-8", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193362.227159, "job": "score-confirm-8", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5375909999999919, "wall": 0.5773099162615836, "peak": 52002816, "disk": 172617917}
+{"at": 1797193362.231049, "job": "verify-confirm-8", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193362.69397, "job": "verify-confirm-8", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3659449999999964, "wall": 0.45911800023168325, "peak": 56934400, "disk": 172622566}
+{"at": 1797193362.6977952, "job": "confirm-9", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193371.6840682, "job": "confirm-9", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.468989000000008, "wall": 8.98177225003019, "peak": 285851648, "disk": 185425107}
+{"at": 1797193371.688458, "job": "score-confirm-9", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193372.2854578, "job": "score-confirm-9", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5255729999999943, "wall": 0.5927610830403864, "peak": 52723712, "disk": 186306641}
+{"at": 1797193372.28952, "job": "verify-confirm-9", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193372.7667048, "job": "verify-confirm-9", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3594410000000039, "wall": 0.47300941636785865, "peak": 54378496, "disk": 186311301}
+{"at": 1797193372.771016, "job": "confirm-10", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193381.561176, "job": "confirm-10", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.374701000000002, "wall": 8.785574791952968, "peak": 339460096, "disk": 198951915}
+{"at": 1797193381.565712, "job": "score-confirm-10", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193382.053659, "job": "score-confirm-10", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.450720000000004, "wall": 0.4834795421920717, "peak": 52068352, "disk": 199828790}
+{"at": 1797193382.0580459, "job": "verify-confirm-10", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193382.5390332, "job": "verify-confirm-10", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3557869999999923, "wall": 0.4762227083556354, "peak": 54345728, "disk": 199833440}
+{"at": 1797193382.543475, "job": "confirm-11", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193391.1466591, "job": "confirm-11", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.322286000000005, "wall": 8.598906791768968, "peak": 326123520, "disk": 212550776}
+{"at": 1797193391.151245, "job": "score-confirm-11", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193391.743061, "job": "score-confirm-11", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5315400000000068, "wall": 0.5874365838244557, "peak": 51822592, "disk": 213416633}
+{"at": 1797193391.748014, "job": "verify-confirm-11", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193392.116721, "job": "verify-confirm-11", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.35783999999999594, "wall": 0.36414083326235414, "peak": 53755904, "disk": 213421283}
+{"at": 1797193392.122926, "job": "confirm-12", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193400.8221, "job": "confirm-12", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.327356999999992, "wall": 8.69389474997297, "peak": 344965120, "disk": 226192674}
+{"at": 1797193400.826914, "job": "score-confirm-12", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193401.417315, "job": "score-confirm-12", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5138140000000107, "wall": 0.5857698749750853, "peak": 51937280, "disk": 227068568}
+{"at": 1797193401.422326, "job": "verify-confirm-12", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193401.911823, "job": "verify-confirm-12", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3819160000000039, "wall": 0.48486041696742177, "peak": 57049088, "disk": 227073219}
+{"at": 1797193401.916716, "job": "confirm-13", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193410.524964, "job": "confirm-13", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.282163999999995, "wall": 8.602432958316058, "peak": 333201408, "disk": 239720743}
+{"at": 1797193410.530874, "job": "score-confirm-13", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193411.133721, "job": "score-confirm-13", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5290749999999917, "wall": 0.5977912922389805, "peak": 52068352, "disk": 240589530}
+{"at": 1797193411.140248, "job": "verify-confirm-13", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193411.6143281, "job": "verify-confirm-13", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.36778700000000697, "wall": 0.46868116687983274, "peak": 53608448, "disk": 240594181}
+{"at": 1797193411.6198149, "job": "confirm-14", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193420.311311, "job": "confirm-14", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.377505, "wall": 8.68591829109937, "peak": 311410688, "disk": 253371440}
+{"at": 1797193420.316837, "job": "score-confirm-14", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193420.922239, "job": "score-confirm-14", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5545630000000017, "wall": 0.6003427500836551, "peak": 52166656, "disk": 254250317}
+{"at": 1797193420.927718, "job": "verify-confirm-14", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193421.406077, "job": "verify-confirm-14", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.36157499999998777, "wall": 0.47288808319717646, "peak": 54116352, "disk": 254254979}
+{"at": 1797193421.4116411, "job": "confirm-15", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193430.391407, "job": "confirm-15", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.520544000000001, "wall": 8.973912665620446, "peak": 328105984, "disk": 267136285}
+{"at": 1797193430.397095, "job": "score-confirm-15", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193430.9907572, "job": "score-confirm-15", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.4786420000000078, "wall": 0.5883360002189875, "peak": 52199424, "disk": 267997927}
+{"at": 1797193430.9963021, "job": "verify-confirm-15", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193431.479929, "job": "verify-confirm-15", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.37325400000000286, "wall": 0.47799720894545317, "peak": 56819712, "disk": 268002591}
+{"at": 1797193431.485585, "job": "confirm-16", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193440.219676, "job": "confirm-16", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.396773999999994, "wall": 8.725792916957289, "peak": 325746688, "disk": 280731619}
+{"at": 1797193440.22634, "job": "score-confirm-16", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193440.8255548, "job": "score-confirm-16", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5532300000000134, "wall": 0.5936910412274301, "peak": 52887552, "disk": 281615557}
+{"at": 1797193440.831216, "job": "verify-confirm-16", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193441.3062232, "job": "verify-confirm-16", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3657089999999812, "wall": 0.4692107089795172, "peak": 54542336, "disk": 281620220}
+{"at": 1797193441.311954, "job": "confirm-17", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193450.0427158, "job": "confirm-17", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.414849000000004, "wall": 8.72426666598767, "peak": 335331328, "disk": 294411249}
+{"at": 1797193450.0490859, "job": "score-confirm-17", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193450.640026, "job": "score-confirm-17", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5484789999999862, "wall": 0.5845387503504753, "peak": 52199424, "disk": 295288468}
+{"at": 1797193450.6463082, "job": "verify-confirm-17", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193451.126358, "job": "verify-confirm-17", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.37280500000002803, "wall": 0.4737461251206696, "peak": 54820864, "disk": 295293131}
+{"at": 1797193451.1328819, "job": "confirm-18", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193459.8819149, "job": "confirm-18", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.384726999999998, "wall": 8.742464582901448, "peak": 327270400, "disk": 308095501}
+{"at": 1797193459.888454, "job": "score-confirm-18", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193460.490697, "job": "score-confirm-18", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5078979999999831, "wall": 0.59584845835343, "peak": 51838976, "disk": 308962602}
+{"at": 1797193460.497328, "job": "verify-confirm-18", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193460.9673028, "job": "verify-confirm-18", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.35981799999999, "wall": 0.46335516730323434, "peak": 53870592, "disk": 308967262}
+{"at": 1797193460.973753, "job": "confirm-19", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193469.822747, "job": "confirm-19", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.410436000000033, "wall": 8.841497875284404, "peak": 342540288, "disk": 321759649}
+{"at": 1797193469.830045, "job": "score-confirm-19", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193470.431825, "job": "score-confirm-19", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.5002139999999997, "wall": 0.5950977918691933, "peak": 52248576, "disk": 322636123}
+{"at": 1797193470.4386728, "job": "verify-confirm-19", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193470.9240398, "job": "verify-confirm-19", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.3556209999999851, "wall": 0.4782681670039892, "peak": 53985280, "disk": 322640786}
+{"at": 1797193470.931027, "job": "confirm-20", "event": "reserve", "phase": "fresh_synthetic", "q": 1516672, "checks": 90000, "fits": 8, "updates": 2400, "examples": 307200, "mb": 64}
+{"at": 1797193479.453721, "job": "confirm-20", "phase": "fresh_synthetic", "event": "end", "status": 0, "cpu": 8.198608000000007, "wall": 8.51538870902732, "peak": 339460096, "disk": 335229403}
+{"at": 1797193479.460768, "job": "score-confirm-20", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 48}
+{"at": 1797193479.9482088, "job": "score-confirm-20", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.4500449999999887, "wall": 0.48085595900192857, "peak": 52232192, "disk": 336105372}
+{"at": 1797193479.9557629, "job": "verify-confirm-20", "event": "reserve", "phase": "reproduction", "q": 90000, "checks": 90000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797193480.432142, "job": "verify-confirm-20", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.35448100000002114, "wall": 0.46939575020223856, "peak": 53575680, "disk": 336110037}
+{"at": 1797193480.439042, "job": "summary-confirm", "event": "reserve", "phase": "reproduction", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797193481.150992, "job": "summary-confirm", "phase": "reproduction", "event": "end", "status": 0, "cpu": 0.6302389999999889, "wall": 0.7050552908331156, "peak": 147701760, "disk": 336295551}
