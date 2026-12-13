@@ -126,3 +126,9 @@ Final local checks • 22 tests passed, all 74 original pilot checkpoints replay
 4. Trained seeds 401–420 on disjoint sources, verified 1,192 witnesses and fitted 200 branches. Locked 320 files in 09ce9b0 before computing either adverse shift. No parents dropped. Recorded primary failure in f6363cb before singleton measurement. Learned minus all was −4.43 points, minus random −0.59 and minus minimality +4.38.
 5. Trained 1,192 isolated diagnostic repairs and retained 1,232 files. Mean within-parent rank correlation was 0.367. Learned sets had fewer distinct source anchors than random. This exploratory observation did not trigger refitting. [Report and costs](../results/utility/report.md) · [Replay](utility-reproduction.md).
 6. Verified 9,499 historical files, 13 protocol digests and 2,407 new files. Recomputed the primary statistics from source arrays. Ruff lint and formatting, mypy and 85 tests passed.
+
+## 2026-12-12 · Conditional repair utility preregistration
+
+[Decision 043](decisions/043-conditional-utility.md) records the mechanism question before new collection. The first proposed stage uses only existing development parents and caps new repairs at 216. It separates sampled violations of diminishing returns from a matched source replacement crossed with a gradient intervention. Subsequent nested prediction and fresh transfer comparisons have explicit stop rules and require separate approval. The all-verified reference has a separate active-example budget.
+
+Checked protocol links, the frozen selector digest, repair counts, assessment denominators and shift probabilities. No experiment, selector implementation, model training, campaign or test-set access. The 79 families and prior outcomes remain unchanged.

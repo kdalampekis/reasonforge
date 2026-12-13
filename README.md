@@ -2,6 +2,8 @@
 
 Formal explanations into better learning.
 
+[Conditional repair utility preregistration](docs/decisions/043-conditional-utility.md) · Design only
+
 [Prospective utility prediction and joint repair](results/utility/report.md) · [Replay](docs/utility-reproduction.md)
 
 [Paired repair mechanism study](results/mechanism/report.md) · [Reproduction and campaign decision](docs/mechanism-reproduction.md)
