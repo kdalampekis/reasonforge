@@ -2,14 +2,16 @@
 
 13 December 2026 · Exploratory E01–E30 · [Owner scope](authorization.md) · [Original register](../../proposals/044/experiments.csv) · [Reproduction and integrity](reproduction.md)
 
-**Recommendation: stop before independent confirmation.** The receipt study found reproducible wrong values under edits that retained every original pixel. It established a concrete benefit of checking *all* subsets when certifying minimality. It did **not** establish an independent discovery-yield advantage. All six nomination rules reached the same eight affected documents. Speech lacked independent evidence that listeners could still recover the command. Neither result warrants opening a holdout.
+**Closed after Waves I–IV by owner decision.** Waves V and VI remain unauthorized. See the [closure and correction](closure.md), [novelty audit](positioning.md) and [original report](report-as-run.md). This clarification changes no registered measurement.
+
+The receipt study found reproducible wrong values under edits that retained every original pixel. It established a concrete benefit of checking *all* subsets when certifying minimality. It did **not** establish an independent discovery-yield advantage. All six nomination rules reached the same eight affected documents. Speech lacked independent evidence that listeners could still recover the command. Neither result warrants opening a holdout.
 
 ## What the campaign established
 
 |Question|Result|Evidence boundary|
 |---|---|---|
 |Can a benign digital layout change cause a wrong extraction?|31 nonempty wrong outputs across 465 edited source–pipeline cases in the four-margin census. All 31 independently reconstructed edits reproduced the same wrong output.|Eight receipts, 11 distinct document–wrong-value pairs. The unit of truth is the digit string in the designated CORD field.|
-|Did exact minimality reach more failures?|No observed difference in affected documents at one nomination per source and engine. The six policies each reached 2/9 Vision and 6/22 Tesseract cases.|Every observed target flip passed the digital transport check. The outcome saturated by construction once a flip existed. No human review rate was measured.|
+|Did exact minimality reach more failures?|No observed difference in affected documents at one nomination per source and engine. The six policies each reached 2/9 Vision and 6/22 Tesseract cases.|Every observed nonempty wrong-value flip passed the digital transport check. The outcome saturated by construction once a flip existed. No human review rate was measured.|
 |Did full subset verification matter?|Four apparent minima under single deletions had smaller failing subsets. All four came from one receipt.|A finite counterexample to single-deletion certification for this predicate. Its prevalence elsewhere is unknown.|
 |Did the speech perturbations uncover semantic failures?|The fixed-time matcher changed 20/64 decisions and dynamic time warping changed 23/64.|No blinded perception evidence. Verified speech yield is unavailable.|
 
@@ -31,7 +33,7 @@ Two local OCR engines used the same fixed parser. It seeks a total-like line, re
 |Reference digit string present among recognized numbers on wrong outputs|40/42|2/11|
 |Wrong output matching another annotated amount|17/42|2/11|
 
-Only four receipts were correct for both engines. The paired clean accuracy difference, Vision minus Tesseract, was −14.0 points [−23.7, −4.3]. The 31 eligible source–engine pairs cover 27 documents. All subsequent rates condition on clean success. They do not measure population-level reliability or isolate an architecture effect.
+Only four receipts were correct for both engines. The paired clean accuracy difference, Vision minus Tesseract, was −14.0 points [−23.7, −4.3]. The 31 eligible source–engine pairs cover 27 documents. Low clean accuracy and frequent omissions make basic extraction failures a serious competing explanation for apparent vulnerability. This benchmark is weak evidence about sophisticated search on reliable systems. All subsequent rates condition on clean success. They do not measure population-level reliability or isolate an architecture effect.
 
 The same parser recovered **90/93** totals from privileged annotated lines. A reference amount frequently appeared in Vision's numeric tokens despite a wrong selection. Field association and line ordering are plausible contributors. A matching string can occur elsewhere on the same page. Indeed, 55/93 references were repeated in other annotated amount fields. The privileged input also changes segmentation, reading order and recognition. This is insufficient to assign causal responsibility to OCR or field semantics.
 
@@ -41,13 +43,24 @@ Each bit adds a white margin equal to 8% of the corresponding page dimension, ro
 
 ![Exact receipt lattice and prefix simulation](evidence/discovery.png)
 
-Receipt 150 under Tesseract is particularly instructive. Mask 7 was wrong. Removing one margin gave masks 3, 5 and 6, respectively absent, correct and absent. Removing two margins exposed wrong singleton masks 1, 2 and 4. The same issue affected 11, 13 and 14. Across both engines, single deletion accepted 25 masks, while full inclusion checking accepted 21. This distinction depends on treating absence separately from a wrong value. Formal checking prevented four incorrect minimality claims. It did not discover four additional failed documents.
+**Correction to the scope of the minimality result.** The registered predicate was *any nonempty output different from the correct clean digit string*. For that predicate, immediate deletion accepted 25 masks across both engines and full checking accepted 21. All four rejected masks were on receipt 150, a single Tesseract-plus-parser case. The figure colors every nonempty error alike.
+
+**A specific output gives a different answer.** The [saved prediction digests](evidence/tables.jsonl) distinguish the following cases. Letters denote two different extracted digit strings. Absence counts as neither.
+
+|Margin masks on receipt 150|Recorded result|Digest prefix|
+|---|---|---|
+|0, 5, 10|Correct|7d9a4f40|
+|1, 2, 4, 8|Wrong A|876c9b16|
+|3, 6, 9, 12, 15|Absent|Empty marker|
+|7, 11, 13, 14|Wrong B|2ac9a674|
+
+For mask 7, the immediate subsets 3, 5 and 6 give absent, correct and absent. Singletons 1, 2 and 4 all give A. They refute minimality for *any nonempty error*, yet none reproduces B. In fact, **all four triples are inclusion-minimal for B** because no smaller mask produces B. This is a retrospective reading of the recorded outputs, not a prespecified target-specific comparison. There is no campaign-wide target-specific count in this study. The example illustrates an established limitation of single-deletion checks on nonmonotone predicates. It establishes no new theorem or extra discovery yield.
 
 |Four-margin table|Vision|Tesseract|
 |---|---:|---:|
 |Nonidentity evaluations|135|330|
 |Correct / absent / wrong|126 / 7 / 2|138 / 163 / 29|
-|Exact minimal masks|2|19|
+|Exact minimal masks for any nonempty error|2|19|
 |Affected pairs|2/9|6/22|
 |Affected share, descriptive 95% interval|22.2% [0, 55.6]|27.3% [9.1, 45.5]|
 
@@ -55,9 +68,9 @@ The identity and every eligible edit passed the digital transport check. Twenty-
 
 ### Review and query efficiency answer different questions
 
-On the shared table, uniform inclusion-minimal selection, same-length random selection, shortest flip, uniform flip, greatest digit edit distance and least added area had identical source yield. Of 31 slots per rule, eight nominated a replayed target and 23 had none. The observed paired difference was zero in every case. This ceiling makes an all-zero bootstrap contrast uninformative. Reviewers were never recruited. The measured quantity is nomination coverage.
+On the shared table, uniform inclusion-minimal selection, same-length random selection, shortest flip, uniform flip, greatest digit edit distance and least added area had identical source yield. Of 31 slots per rule, eight nominated a replayed nonempty error and 23 had none. The observed paired difference was zero in every case. This ceiling makes an all-zero bootstrap contrast uninformative. Reviewers were never recruited. The measured quantity is nomination coverage.
 
-The limited-query diagnostic reveals entries of the same table in different orders. Each column below is the number of source–engine pairs with at least one target hit after the indicated number of edited calls, plus a common clean decision. Verification calls are reported separately. These are simulated prefix counts, not measured live search latencies. The ascending-cardinality order certifies the first hit because all smaller masks have been checked. An area ordering or other heuristic can select the same hit without using that certificate.
+The limited-query diagnostic reveals entries of the same table in different orders. Each column below is the number of source–engine pairs with at least one nonempty error after the indicated number of edited calls, plus a common clean decision. Verification calls are reported separately. These are simulated prefix counts, not measured live search latencies. The ascending-cardinality order certifies the first hit because all smaller masks have been checked. An area ordering or other heuristic can select the same hit without using that certificate.
 
 |Engine and order|1|4|8|15|
 |---|---:|---:|---:|---:|
@@ -130,7 +143,7 @@ Total **1,683 actual calls**, 288.974 timed call seconds. Even charging the two 
 |E09|Complete four-bit census and prefix coverage measured.|
 |E10|Score-free displacement control only. Comparable logits and gradients unavailable.|
 |E11|Shared-table nominations separated from simulated query prefixes. Review ceiling observed.|
-|E12|Four false minima from immediate deletion, all on receipt 150.|
+|E12|Four false minima for any nonempty error on receipt 150. All four are minimal for their own specific output B.|
 |E13|Query curves and actual per-call costs archived. No blind review times or live optimizer race.|
 |E14|Two fixed engines with only four common clean successes. No independent parent training or seed replication.|
 |E15|Additive noise pilot stopped at feasibility. No independently validated noise sweep.|
