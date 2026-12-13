@@ -1,0 +1,38 @@
+{
+  "python": "3.12.12 (main, Jan 27 2026, 23:41:44) [Clang 21.1.4 ]",
+  "numpy": "2.5.5",
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu": "Apple M5 Pro",
+  "forecast": 429.9384050630033,
+  "development": [
+    10.748460126575083,
+    9.68491974985227,
+    10.152218457311392,
+    9.625465333461761
+  ],
+  "manifest": {
+    "campaigns/045/census.py": "85ccd0b9ac8847db5c29e5b491ab654a41bf71f4c7d0cdcb78a7fc8bd47fb8fc",
+    "campaigns/045/audit.py": "aae96f02c66fba37bf181d4ecf849672a8792e698b835bbc08b11cc702b37f48",
+    "campaigns/045/authorization.md": "070b76e7f6d915cbafc2842fafd1b6431c4915c920ab4e06097fec4cf3bc6e23",
+    "campaigns/045/cold.cpp": "5ef8b7e95011c4bc0933724ba05e86ec3e85033efc87f522b70611e4e6da9207",
+    "campaigns/045/test.py": "0c079d1b48fba1e0f92ab561957b5a5dafb33493f64a74e8d6e44c2d5e625fd8",
+    "campaigns/045/full.py": "492f9a0e4f09a5cfc46ec358699e107df19f7727e5f8b040b00582de401285d6",
+    "campaigns/045/summary.py": "1d640c5c07c520d0ce146b9650c3276d706ae4b3fd3b3a22b09e50ae235d4938",
+    "campaigns/045/common.py": "080e36cdc333a1c4510f2df305a2e35aeda5bd171a3396293794c196d7bf214b",
+    "campaigns/045/archive.py": "8d74dec048596d5118fa6a6fc0092a9367c9bce7b3fde76f1e80724df4b356bf",
+    "campaigns/045/live.py": "d69e79e00804a47cc669189975d0ad64f8fb58dd9a40c2c571600df779e0673e",
+    "campaigns/045/freeze.py": "293d9121c0dc5ddcb43323e0062582c428f99e4446fcdaca6fdc579ff3a7284d",
+    "campaigns/045/guard.py": "4a749260e1fe8d062273cd05dca2ae19f5a5adccb69fe404246314cf6ac0fd40",
+    "campaigns/045/verify.py": "da585a4822fd74b9b9a8bbbf593ca3414d0d717fc4002a9a3ca9406559b4c9db",
+    "campaigns/045/panel.py": "c3fd33d3c5e86b701e9a06a7002a6bc678b36306faed1ca68ff6356435ba933c",
+    "campaigns/045/score.py": "e7b6e339b0ded3616f8ed324fe7af3c14108900787c16e20371957063c46880e",
+    "proposals/045/limits.json": "f7736624633aa3ebbfdf07e424376c37b6fecad63e4ee10d104ec1159039e153",
+    "proposals/045/experiments.csv": "6f2b3fda636cba1d513eaba94a37db223cf0a1cddb84838342f960b8f6a585a2",
+    "proposals/045/README.md": "812e52f8243163ae4d60815cc949658dba752f6af9d4ed252da3d62fce05a2ba",
+    "proposals/045/SHA256SUMS": "571de6e2a109829b151506b8ac2064c294064cd7e86c14cdd9b6dcee59ae167a",
+    "artifacts/045/resolved.json": "362108ad8c2beeefe38117d7154b059da8ac8a6aaa7aa3c979c7175e26abbc2b",
+    "artifacts/045/cold.dylib": "73ad3defb02d934fbe565d1f945ce2c19940f4f33db9ec8d56e9fdcb5c4134c6",
+    "uv.lock": "a00292913c210be2cf1d5c647419dba3470b9c53851b3bd58bf58dbfc45f3a50",
+    "paper/reproduction.zip": "fb1ad01122800a468e09f09d9464579233c126732802c91095eb31c2dd70a20c"
+  }
+}
