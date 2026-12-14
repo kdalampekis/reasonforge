@@ -251,3 +251,9 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - Combined refuted 187 original classifier regions vs 153 for exact entropy. Held-out error difference −1.25 pp (95% interval −5.31 to +2.81). Failed primary learning criterion. 614 Z3 checks matched direct enumeration. Rule-first teaching left more ambiguity for equal reads.
 - Entropy identified all 40 realizable targets. Exact compilation had 0% test error on that transcript, 10% with rule-first. Constructed family misspecification in 40/40 cases. No external generalization claim.
 - 42 joint tests passed. 1,092 hashes verified. [Report](../acquisition/report.pdf) · [Replay](../acquisition/reproduction.md) · [Teaching example](../acquisition/teaching.html).
+
+## 2026-12-14 · LR-15 bounded open-world pilot
+
+- 3d311ba archived LR-12 diversity audit and LR-15 protocol. Combined vs entropy gave 187 vs 153 refuted primes but 127 vs 125 unique original mistake witnesses and 84 vs 83 signed components. LR-11 training relations came from labels.
+- 4ab21b9 acquisition, 9648537 expansion and integration. 100 draws, 76 unique truth tables, 900 trajectories. Hybrid rejected 62/80 vs entropy 50/80 (paired +15 pp, 95% interval 6.25–23.75). Low-error and open controls found 73 and 77. Reason edits did not improve minimum empirical error. Four unresolved hybrid expansions retained.
+- Neural-symbolic hybrid output error 7.50% vs full 11.17% on outside draws. Larger grammar explicitly accommodated target types. No general superiority claim. 44 tests and 2,707 hashes verified. [Report](../openworld/report.pdf) · [Discussion](../openworld/discussion.pdf) · [Reproduction](../openworld/reproduction.md).
