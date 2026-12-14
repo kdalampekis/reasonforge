@@ -199,7 +199,7 @@ def fitjob(d, seed, t, arch, inputs, width, selected=None):
         alt = shuffle_bins(groups[0], y, seed * 100 + 2 * t + arch)
         altlinks = [tensorize(alt), *links[1:]]
         plans["shuffle"] = ("interact", "legit")
-        (d / "shuffle.json").write_text(json.dumps([a.tolist() for a in alt]))
+        (d / "shuffle_bins.json").write_text(json.dumps([a.tolist() for a in alt]))
     prepared = time.perf_counter()
     (d / "evidence.json").write_text(
         json.dumps(

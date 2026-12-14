@@ -192,3 +192,11 @@ On development the fixed-budget adaptive universe error and reduced trace indexi
 Separate continuation of 5751cf2. Prior decisions and 79-family history retained. Literature and mathematical audit b5489b6. The first non-binary fixture omitted part of the general reason. Checking Ji and Darwiche's Fig 1 corrected the expectation. Boolean extraction agreed across all 2,048 three-bit cases. [Protocol](../learning/protocol.md) at 24a56b9 and executable freeze 6efce60 before training.
 
 Executed E01–04 on 32 parents plus 480 matched restarts. Independent verification checked every model, 32,768 families and 49,152 slots. A clean rerun matched the 1,696 outputs excluding clocks. No extra evidence units. Primary differences +1.538, +0.372, +0.977, +0.798 pp all below the two-point screen. On interaction tasks complete minus two was +0.016 pp. Transfer to other serial tags is substantial with ordinary augmentation too. No claim of priority, confirmation or external validation. Additional literature screening is marked retrospective. [Dashboard](../learning/dashboard.md) · [Discussion report](../learning/report.pdf) · [Reproduction](../learning/reproduction.md).
+
+## 2026-12-13 · LR-02 · Learning from complete reasons
+
+Audited all 4,096 LR-01 slots. Of 2,515 missed preferences, 530 resolved with wider nuisance edits, 1,326 with a different core and 659 required dropping the label constraint. Original menus already offered an error in 867 misses. [Witnesses](../transfer/diagnosis/readme.md).
+
+Locked the pilot and selection before training and a distinct test after selection. Ran eight mechanism families on 48 pilot parents and the selected comparison with controls on 128 new parents. Rechecked 3,760 states. Preservation gained 0.547 pp over interaction examples alone and 0.010 pp over same-class regrouping. No registered practical gain. Original threshold retained. No further phase opened.
+
+Recovered overwritten shuffle metadata with exact loss and tensor replay on 128 arms, retained original evidence and fixed future filenames. Verified 8,706 raw hashes. Eleven joint tests passed. [Report](../transfer/report.md) · [Discussion](../transfer/discussion.pdf) · [Reproduction](../transfer/reproduction.md).

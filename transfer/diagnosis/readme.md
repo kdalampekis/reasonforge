@@ -1,6 +1,6 @@
 # The 2,515 missed preferences
 
-[Complete audit](slots.csv) · rows are training slots, never independent observations. The diagnostics use the same label authority as LR-01. All 2,048 parents' anchor decisions (32 networks × 64) were correct. Keep the original tag fixed. Use x for the anchor and z for a possible destination. R(z) is membership in the complete reason. For same-core slots the rule asks for ¬R(z), for changed-label slots it asks for R(z). The target label is always fixed by the slot.
+[Complete audit](slots.csv) · rows are training slots, never independent observations. The diagnostics use the same label authority as LR-01. All 2,048 anchor decisions (32 networks × 64) were correct. Keep the original tag fixed. Use x for the anchor and z for a possible destination. R(z) is membership in the complete reason. For same-core slots the rule asks for ¬R(z), for changed-label slots it asks for R(z). The target label is always fixed by the slot.
 
 | First set containing a preferred witness | Same target, exit | Changed target, stay | Total | Already had an actual error in original menu |
 |---|---:|---:|---:|---:|
