@@ -84,7 +84,7 @@ def fit(panel, seed, a, d):
         evidence(x, y, replay(m, X)[0])
     prior = torch.load(src / "property.pt", weights_only=True)
     assert all(torch.equal(w, prior[k]) for k, w in m.state_dict().items())
-    np.savez(d / "history.npz", support=j, uniform=u, **hist)
+    np.savez(d / "history.npz", support_ids=j, uniform_ids=u, **hist)
 
 
 def run(panel):
@@ -102,7 +102,7 @@ def run(panel):
         audit = np.load(src / "audit.npz")
         X = bits(audit["ids"], 16 + (panel == "new"))
         m = net(X.shape[1], a)
-        n = len(np.load(d / "history.npz")["support"])
+        n = len(np.load(d / "history.npz")["support_ids"])
         for pt in sorted(d.glob("*.pt")):
             restore(m, d, pt.stem)
             z, _ = replay(m, X)

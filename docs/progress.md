@@ -200,3 +200,9 @@ Audited all 4,096 LR-01 slots. Of 2,515 missed preferences, 530 resolved with wi
 Locked the pilot and selection before training and a distinct test after selection. Ran eight mechanism families on 48 pilot parents and the selected comparison with controls on 128 new parents. Rechecked 3,760 states. Preservation gained 0.547 pp over interaction examples alone and 0.010 pp over same-class regrouping. No registered practical gain. Original threshold retained. No further phase opened.
 
 Recovered overwritten shuffle metadata with exact loss and tensor replay on 128 arms, retained original evidence and fixed future filenames. Verified 8,706 raw hashes. Eleven joint tests passed. [Report](../transfer/report.md) · [Discussion](../transfer/discussion.pdf) · [Reproduction](../transfer/reproduction.md).
+
+## 2026-12-13 · LR-03 · Iterative learning and expanded mechanism audit
+
+Pilot training and paired scoring frozen at 3ee3d20 and 06cc88b. Seven policies, 64 parents and five rounds. Reason ranking lost 1.131 points to fresh errors and 1.336 to shuffled ranking over rounds 1–5. Failed progression preserved in 8078f45. An expanded owner directive separately authorized mechanism comparisons. Frozen at 8704ef8 and 0037b44. Sixteen reused development parents and sixteen new parents. No grouping passed the two-point screen. On the development subset optimizer resets added 5.67 points with identical training data. Property students gained 5.05 points versus labels in development and 0.37 on the new panel. The additional support controls at 201395a were post hoc.
+
+Student history filename-key collision retained and corrected, first seven states identical on replay. All 4,746 raw files verified, 19 joint tests passed. No new field experiment, paid service or publication. [Report](../iterative/report.md) · [Discussion](../iterative/discussion.pdf) · [Reproduction](../iterative/reproduction.md)
