@@ -1,0 +1,3 @@
+# Student attribution addendum · exploratory
+
+The initial development table is visible. Property students gained about five points over labels. The replication fits were already in progress when adding these controls. These extra comparisons are post hoc and do not change the main screen. Use all 32 cells, original initialization and 120 Adam steps at .01 on anchor BCE plus 0.2 times one term. Add the same size/class shuffle to property and hybrid. Compare property with BCE on the same unique validated support, BCE on its equal-group mixture, BCE on an equally large uniformly random subset of the training cube, and uniform full oracle BCE. Also compare the masked teacher against hard labels on the same support. Keep every outcome. No additional method selection.
