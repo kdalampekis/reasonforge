@@ -45,24 +45,27 @@ def execute(job):
     assert not any(r["job"] == job for r in rows)
     kind = job.split("-")[0]
     phase, q, checks, fits, mb = {
-        "formal":("A",0,20000,0,8),
-        "fixture":("B",10000,10000,0,8),
-        "cold":("B",3416320,0,0,128),
-        "verify":("B",89216,180000,0,32),
-        "factor":("B",0,100000,0,240),
-        "semantic":("B",0,230000,0,64),
-        "audit":("D",0,0,0,64),
-        "compile":("B",0,0,0,32),
+        "formal": ("A", 0, 20000, 0, 8),
+        "fixture": ("B", 10000, 10000, 0, 8),
+        "cold": ("B", 3416320, 0, 0, 128),
+        "verify": ("B", 89216, 180000, 0, 32),
+        "factor": ("B", 0, 100000, 0, 240),
+        "semantic": ("B", 0, 230000, 0, 64),
+        "audit": ("D", 0, 0, 0, 64),
+        "compile": ("B", 0, 0, 0, 32),
     }[kind]
 
     def total(k, local=False):
         return sum(r.get(k, 0) for r in rows if not local or r["phase"] == phase)
 
-    limit=L["phases"][phase]
-    assert total("q",True)+q<=limit["rows"] and total("checks",True)+checks<=limit["semantic"]
-    assert total("mb")+mb<3840 and size()+mb*1048576<3840*1048576
-    sec=limit["cpu"]-total("cpu",True)-300
-    wall=28800-total("wall")
+    limit = L["phases"][phase]
+    assert (
+        total("q", True) + q <= limit["rows"]
+        and total("checks", True) + checks <= limit["semantic"]
+    )
+    assert total("mb") + mb < 3840 and size() + mb * 1048576 < 3840 * 1048576
+    sec = limit["cpu"] - total("cpu", True) - 300
+    wall = 28800 - total("wall")
     assert min(sec, wall) > 60
     d = D / job
     start = time.monotonic()
