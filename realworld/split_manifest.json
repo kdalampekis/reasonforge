@@ -1,0 +1,87 @@
+{
+ "development": {
+  "pets-resnet": {
+   "pairedSD": 0.007782850936684546,
+   "approxRequiredSeeds": 2
+  },
+  "pets-compact": {
+   "pairedSD": 0.015976167442048283,
+   "approxRequiredSeeds": 9
+  },
+  "waterbirds-resnet": {
+   "pairedSD": 0.0022552744890219755,
+   "approxRequiredSeeds": 1
+  },
+  "waterbirds-compact": {
+   "pairedSD": 0.011933790872280834,
+   "approxRequiredSeeds": 5
+  },
+  "cifar10-resnet": {
+   "pairedSD": 0.003846609093104148,
+   "approxRequiredSeeds": 1
+  },
+  "fashion-resnet": {
+   "pairedSD": 0.010245095082433646,
+   "approxRequiredSeeds": 4
+  },
+  "binary-resnet": {
+   "pairedSD": 0.0056073481450411985,
+   "approxRequiredSeeds": 2
+  }
+ },
+ "inputs": {
+  "artifacts/lr18/binary-dev/ids.json": "10a4058f403f071b6859e18f5931a8dc8fa63f00d04e0a6982a99dd976e574c2",
+  "artifacts/lr18/binary-dev/summary.json": "288172188808dbbc18efb60da427951e50ceee19697b116108c1787a30c09c59",
+  "artifacts/lr18/binary-dev/train-resnet.npz": "c14993b5096dbf5679676c59868ed20da87f607d186d5820f02695a74d8636a1",
+  "artifacts/lr18/binary-dev/train.npz": "9c8a87840c07a43d10b81467cd087ddbba205a537a37f4fd12dffb13084908f3",
+  "artifacts/lr18/binary-dev/val-resnet.npz": "9100e44ae490e8bb8672b2345c67fd9f4b17636227e61682846f49e037c03175",
+  "artifacts/lr18/binary-dev/val.npz": "b1476f154d647dce357e335e3e63e8474f795f3152ffcfe954254e80d50c75dc",
+  "artifacts/lr18/cifar10-dev/ids.json": "49fa4e1a28ebac33c86a8e2148ae329a7670f1a1b22d671f7c92fd5489a40754",
+  "artifacts/lr18/cifar10-dev/summary.json": "959df3b98b22ce14e8ecf47a1e6a1de901670bd0dcbc8c6ea481060a9c6aa324",
+  "artifacts/lr18/cifar10-dev/train-resnet.npz": "4d414759615b4a976174cbc0bd1eaa4b68d381b10e195db49bf290c4d18bbaa1",
+  "artifacts/lr18/cifar10-dev/train.npz": "a0509a23cfbd1ce6f9919da005d7e471fd3b924c71ab6de24a722093993fd59d",
+  "artifacts/lr18/cifar10-dev/val-resnet.npz": "510efbe7c92f67a75fa42820d911842431522d3ff6c374472c3b98f738a852dd",
+  "artifacts/lr18/cifar10-dev/val.npz": "ace0b051663afebb8e313a3f7e0d2c2d80a51e88603a2b6061dc949cdd6dd541",
+  "artifacts/lr18/fashion-dev/ids.json": "e128cf15b5b76318cdb3dbaa404c895962f23460dca69e71b8ac9aa01b92e8e4",
+  "artifacts/lr18/fashion-dev/summary.json": "08af84c8a986953ca58ebe6a6667292b5d8a693e92ae6e1beb4cca109dee201e",
+  "artifacts/lr18/fashion-dev/train-resnet.npz": "b512b8f328d9bb71b464c94a3ba25fb439033c96fc5d4076c0389af05f06670d",
+  "artifacts/lr18/fashion-dev/train.npz": "3828c62c1f0a16007007272c0a8a86aa0b42c736b90e46e5ed128a59db0322fe",
+  "artifacts/lr18/fashion-dev/val-resnet.npz": "b22d934f699a4f75249d381e500bd2ec79bdc3586c0bb8297dc5993a9549cd22",
+  "artifacts/lr18/fashion-dev/val.npz": "9bf88bec0201910e1c0c956517b10b7ebbc3da1b957debf33bb5def2e42e81ef",
+  "artifacts/lr18/pets-dev/ids.json": "ff3663a8a14352e921ff65b39d6ec30a9257109c8494c8d641b7f75bb7321ee0",
+  "artifacts/lr18/pets-dev/summary.json": "930d76f296cfd003f73671aa7fbb04d3f710c7dc30bc41daf2e009140205fae1",
+  "artifacts/lr18/pets-dev/train-compact.npz": "4e83c8706f8e579ecd3134cd9329e7ec272cfeb8e82ccf3a85b7dc298465cf77",
+  "artifacts/lr18/pets-dev/train-resnet.npz": "cb6da29ca13cf0f812061967ed779649bd5bdb9752321abc9443186501377177",
+  "artifacts/lr18/pets-dev/train.npz": "2de27266db2189f8275b830e21f57ff9cc0c45cf4e90f7e27bebfdde58bf1201",
+  "artifacts/lr18/pets-dev/val-compact.npz": "adc994187d9ac9866e30cceca40591728062725722386b909aec1f09519d5f75",
+  "artifacts/lr18/pets-dev/val-resnet.npz": "cb18ff9f498120dc97550bd8b857ed1bfbfc755742dc6623d17dbdc434c1abdf",
+  "artifacts/lr18/pets-dev/val.npz": "14ef068aac68f798c56261c88de4823d1841e7c4fcb026359b633db527088782",
+  "artifacts/lr18/waterbirds-dev/ids.json": "b2870f17c0c63c46413dae30e73b3617d7089655c7a4255b721fcb9f14ef120f",
+  "artifacts/lr18/waterbirds-dev/summary.json": "8321c539f57138e89b375ec9d5bc143ea19517da9cd7b397a7dc0e1e857989c0",
+  "artifacts/lr18/waterbirds-dev/train-compact.npz": "86160da81dbc481757de8bddde84da760a847a13e201b9659d757252fb36557e",
+  "artifacts/lr18/waterbirds-dev/train-resnet.npz": "a09fcd68651d0c3350be1ec2ac111173c9552ad2ff9c0b258e8f5c86b104907b",
+  "artifacts/lr18/waterbirds-dev/train.npz": "2ad2ff13ac1dd1c25c7c27a5c6be922075381fd8dbf00d215f0f11b9619730c9",
+  "artifacts/lr18/waterbirds-dev/val-compact.npz": "15266f89a06843157fe12e27fa584ec9dabc5991761cf39743a59088857d208c",
+  "artifacts/lr18/waterbirds-dev/val-resnet.npz": "53dfd299dbac06ad8f7dc400e8eac3b3b79342750685748629a74120a26c8121",
+  "artifacts/lr18/waterbirds-dev/val.npz": "a6ae8b748189507ce24ad100d3723d66a1a7f71c5caae67901bea73a431108db",
+  "data/downloads/annotations.tar.gz": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+  "data/downloads/cifar-10-binary.tar.gz": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+  "data/downloads/images.tar.gz": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "data/downloads/waterbirds_v1.0.tar.gz": "395444bbd7ca02036173877d72f9e818031e577d44b79e0fda7794c5e0072cc4",
+  "data/fashion/train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+  "data/fashion/train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845",
+  "realworld/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "realworld/base.py": "e5e29357f34282b0261d6583a0beed7a58079d9ebfad4c427d18f2e4d95a07e6",
+  "realworld/checkpoints.jsonl": "620c3539a1d23f87517489daf4189435eb726313224eb85c67a4216ceff439af",
+  "realworld/data.py": "d7cf608919c467574b505cc50de5bf8850a64e09adee7d15cbc5b5b3c15065a2",
+  "realworld/evaluate.py": "946073803c98d9cabf50652dd0d12904dc4b2a25744f7a6d5e51150d254126ae",
+  "realworld/feedback.py": "7749cc191886ab86a68d7da0f62e2ac30dcd703c18038f84b38570e546cfb6d9",
+  "realworld/methods.md": "35c8f6af2d81fa08a6442265c50ba188cd3248c98684dbebd21bd739ef11288c",
+  "realworld/protocol.md": "33d7b49ae85a036b1dfb4f0c76176cf2220e84b02f464811820c97cbc56f3c3e",
+  "realworld/seal.py": "47ee204284890f3c56edb0e6fe67e6879f8f5d39c70b68328f4665c130a55f29",
+  "realworld/test_real.py": "48a84efcc4086001a047e2b3247f4bd577da83585f30c4152c149ebaf8cea193",
+  "realworld/train.py": "572768eec62f662eb84c214d71cb1967567fe04927b27526c88b2215a1511004",
+  "realworld/vision.py": "28530b1d98707bcd6947a6341e89d9dfe84bd092e9686de117cba79967a3e6be"
+ },
+ "test": "official split 2 Waterbirds, Pet test.txt, CIFAR test_batch.bin, Fashion t10k MD5 bef4ecab320f06d8554ea6380940ec79 and bb300cfdad3c16e7a12a480ee83cd310"
+}
