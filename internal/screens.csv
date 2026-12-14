@@ -1,0 +1,3 @@
+task,generalization,parameter,precision,stability,coverage,compute,labels
+switch,False,False,False,False,False,True,untested
+andor,False,False,False,True,False,True,untested
