@@ -231,3 +231,10 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - Frozen protocol c3bc19a and implementation 092c21d. 96 binary networks, four rules, six checkpoints. Development and replication early-warning correlations 0.361 and 0.216 failed the 0.50 screen. No intervention training or follow-on campaign.
 - 89/96 final second layers had cross-label collisions. Union patches transferred all 791 discordant decisions in each layer. Requiring same-context reachability left 691 and 451, compared with 736 and 456 for largest differences. Retain both outcomes.
 - 35 joint tests passed. Verified 676 digests and 74,112 reason records. [Report](../emergence/report.pdf) · [Replay](../emergence/reproduction.md).
+
+## 2026-12-13 · Representation, timing, organization and future learning
+
+- LR-07 retained. All 576 distribution audits passed. Second-layer floors 16.10% uniform and 22.79% shifted.
+- b7f9b42 froze four contrasts. 518f271 and 348c82c fixed interventions and reuse diagnostics. LR-08 and LR-09 ran 320 and 288 fits on separate seed blocks. All four primary contrasts missed the confirmation rule. Periodic feedback differences were concentrated in the last two laws.
+- LR-10 Gray recoding changed mean reachable multiplicity in 224/224 fixed-width models with identical predictions and floors. 1,344 transfer probes and 224 sequential runs completed. No independent confirmation, external data, spending or publication.
+- Verified 1,831 file hashes, 37 joint tests, typing and lint. [Report](../reuse/report.pdf) · [Evidence](../reuse/reproduction.md) · [Primary estimates](../reuse/primary.csv).
