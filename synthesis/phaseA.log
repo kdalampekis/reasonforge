@@ -1,0 +1,6 @@
+16 16
+32 20
+64 24
+128 28
+256 32
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
