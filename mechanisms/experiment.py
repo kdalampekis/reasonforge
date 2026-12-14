@@ -36,13 +36,20 @@ def fit(seed, X, tr, labels, masks, arm, path):
     Y = torch.tensor(np.tile(labels, 2), dtype=torch.double)
     losses = []
     layers = []
+    method, _, schedule = arm.partition("_")
     for t in range(60):
-        paired = t % 6 == 0 and arm != "ordinary"
+        paired = {
+            "": t % 6 == 0,
+            "periodic": t % 6 == 0,
+            "early": t < 10,
+            "middle": 25 <= t < 35,
+            "late": t >= 50,
+        }[schedule] and method != "ordinary"
         n = len(tr) * (1 + paired)
         opt.zero_grad()
         h, s, z = forward(m, x[:n])
         loss = nn.functional.binary_cross_entropy_with_logits(z, Y[:n])
-        if paired and arm != "aug":
+        if paired and method != "aug":
             c = []
             for a in codes(h):
                 c.append(
@@ -56,10 +63,10 @@ def fit(seed, X, tr, labels, masks, arm, path):
             j = int(c[1] - c[0] >= c[0])
             layers.append(j)
             b = s[j]
-            if arm != "inv":
+            if method != "inv":
                 dist = torch.cdist(b, b, compute_mode="donot_use_mm_for_euclid_dist")
-                loss = loss + 0.25 * (1 - dist[masks[arm]]).relu().square().mean()
-            if arm != "sep":
+                loss = loss + 0.25 * (1 - dist[masks[method]]).relu().square().mean()
+            if method != "sep":
                 loss = loss + 0.25 * (b[: len(tr)] - b[len(tr) :]).square().mean()
         assert torch.isfinite(loss)
         losses.append(float(loss.detach()))
@@ -137,14 +144,27 @@ def measure(key, path, X, y, v, h, tr):
     ), rows
 
 
-def run():
-    ROOT.mkdir()
+def run(timing=False):
+    prefix = "timing_" if timing else ""
+    arms = (
+        [
+            a + "_" + b
+            for a in ["inv", "combined", "aug"]
+            for b in ["early", "middle", "late", "periodic"]
+        ]
+        if timing
+        else ARMS
+    )
+    if not timing:
+        ROOT.mkdir()
     main = []
     details = []
     design = []
-    for count in COUNTS:
+    for count in COUNTS[2:] if timing else COUNTS:
         for k in range(10):
-            seed, x, y, u, h, t, overlap, rare, copies, truth = make(count, k)
+            seed, x, y, u, h, t, overlap, rare, copies, truth = make(
+                count, k, 30000 if timing else 0
+            )
             d = ROOT / str(seed)
             d.mkdir()
             np.savez(d / "task.npz", x=x, y=y, tr=u, h=h, support=t, truth=truth)
@@ -176,7 +196,7 @@ def run():
                         difference=(r["complete"] != r["first"]).mean(),
                     )
                 )
-                for arm in np.random.default_rng(seed + 50).permutation(ARMS).tolist():
+                for arm in np.random.default_rng(seed + 50).permutation(arms).tolist():
                     start = time.perf_counter()
                     loss, layers = fit(seed, X, tr, y[tr], masks, arm, path)
                     elapsed = time.perf_counter() - start
@@ -185,9 +205,9 @@ def run():
                     main.append(dict(**row, seconds=elapsed))
                     details.extend(terms)
         print(count, len(main), flush=True)
-    save("tasks", design)
-    save("scores", main)
-    save("regions", details)
+    save(prefix + "tasks", design)
+    save(prefix + "scores", main)
+    save(prefix + "regions", details)
 
 
 if __name__ == "__main__":
