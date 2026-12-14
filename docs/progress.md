@@ -225,3 +225,9 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - A matched 541 frontier points over 5,713 caps. Generic numerical MILP timed out on 5/16 original and 16/16 wide calls. One missing incumbent. All 16 first-error requests infeasible. All 16 feasibility controls solved with 2–5 cuts.
 - B verified 224 policy answers and 2,464 measured runs. Complete/direct paired times 0.418 and 0.313. Complete/point 3.168 and 3.679. Extra elimination on 5/33 blocks. Near and complete traversed identical candidates. Both primary comparisons failed the point requirement. No C–E or LR-07 onwards.
 - 33 tests passed, lint and typing clean. Verification covered 168 hashed files, 541 masks and 33 feedback transitions. [Report](../synthesis/report.pdf) · [Reproduction](../synthesis/reproduction.md) · [Discussion](../synthesis/discussion.pdf) · [Inactive directions](../synthesis/directions.md).
+
+## 2026-12-13 · LR-07 stopped before E05
+
+- Frozen protocol c3bc19a and implementation 092c21d. 96 binary networks, four rules, six checkpoints. Development and replication early-warning correlations 0.361 and 0.216 failed the 0.50 screen. No intervention training or follow-on campaign.
+- 89/96 final second layers had cross-label collisions. Union patches transferred all 791 discordant decisions in each layer. Requiring same-context reachability left 691 and 451, compared with 736 and 456 for largest differences. Retain both outcomes.
+- 35 joint tests passed. Verified 676 digests and 74,112 reason records. [Report](../emergence/report.pdf) · [Replay](../emergence/reproduction.md).
