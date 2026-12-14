@@ -1,0 +1,12 @@
+E1 identical on cube 628 sensor clean/noisy 7 10
+common E1 seconds 0.09087624633684754
+E3 lost/fixed vs keep {('clean', 'prob'): [13, 53], ('clean', 'formal'): [13, 53], ('noise', 'prob'): [6, 36], ('noise', 'formal'): [6, 35]}
+paired sign flip 0.1328125
+stratum differences [ 0.00625 -0.01875 -0.075    0.00625]
+paired sign flip 0.015625
+stratum differences [-0.01041667 -0.04166667 -0.14583333 -0.02083333]
+E3 changed action class 4
+paired sign flip 1.0
+E2 identical query sequences distance 19 -0.013157894736842105
+E2 identical query sequences prob 23 0.0
+verified 2189 files

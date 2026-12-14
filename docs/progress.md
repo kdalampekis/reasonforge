@@ -264,3 +264,11 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - 44d86c5, 04d66f9 and a45d42d froze stages. 900 histories, 12,198 minimal conflicts, 4,096 nonempty minimal corrections. Enumeration, MARCO and Z3 agreed. Neural fit with symbolic rejection occurred 380 times.
 - 40 distinct new targets and matched one-label corruption. Clean all-MUS student 10.31% vs distance 14.22%, but 13 vs zero sensor uses. Corrupted 18.59% vs 16.41%. Probabilistic routing strongest symbolic control. No superiority claim. 47 tests passed, 1,708 hashes verified.
 - [Report](../conflicts/report.pdf) · [Discussion](../conflicts/discussion.pdf) · [Interactive example](../conflicts/selector.html) · [Replay](../conflicts/reproduction.md).
+
+### 2026-12-14 · Three matched follow-ups to LR-16
+
+- Preserved 9b24a22. Protocol c2bde6a and implementation locks 1a2b5bd, 7f83ffc and a37a5e2. Offline only. No successor campaign.
+- E1 replayed 16001–16040 with paired initializations, two label histories and two sensor rules. Clean shared error 8.44% vs 10.47% distance and 8.59% probability. Main criterion narrowly met, 32 ties. Supplementary sign-flip p = 0.133. One-flip probability led. 628/640 students matched teachers across the full cube.
+- E2 used 17001–17024 with three exact queries apiece per arm. Final errors 2.34%, 7.81%, 3.39% and 5.99% for all-MUS, distance, probability and verified replay. Main criterion met. The entire lead over probability occurred on 17003. Neural prime terms were audited separately from family conflicts.
+- E3 reused E2 targets. Adding MUS/MCS scores changed eight of 48 decisions. One additional mistake on noisy 17004, no gains. Main criterion failed. No evidence for general superiority or direct neural-reason benefit.
+- 49 tests passed. Local replay of 1,048 checkpoints and 2,189 file hashes. [Scientific report](../controller/report.pdf) · [Protocol](../controller/protocol.md) · [Intervals](../controller/intervals.csv) · [Reproduction](../controller/reproduction.md).
