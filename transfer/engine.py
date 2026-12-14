@@ -143,6 +143,24 @@ def arms(sets, weights):
     return {"continue": ("oracle", "continue"), "oracle": ("oracle", "weight"), **plans}
 
 
+def shuffle_bins(bins, y, seed):
+    g = np.random.default_rng(seed)
+    alt = [a.copy() for a in bins]
+    for c in (0, 1):
+        idx = [i for i, b in enumerate(bins) if y[b[0]] == c]
+        if not idx:
+            continue
+        src = np.concatenate([bins[i] for i in idx])
+        assert (y[src] == c).all()
+        new = g.permutation(src)
+        start = 0
+        for i in idx:
+            alt[i] = new[start : start + len(bins[i])]
+            start += len(bins[i])
+        assert start == len(new)
+    return alt
+
+
 def fitjob(d, seed, t, arch, inputs, width, selected=None):
     d.mkdir()
     torch.manual_seed(seed)
@@ -175,6 +193,13 @@ def fitjob(d, seed, t, arch, inputs, width, selected=None):
     mid = time.perf_counter()
     sets, w, groups, stats, obligations = make(x, y, z, f, grad, g, nt)
     links = list(map(tensorize, groups))
+    plans = arms(sets, w)
+    altlinks = links
+    if selected and "shuffle" in selected:
+        alt = shuffle_bins(groups[0], y, seed * 100 + 2 * t + arch)
+        altlinks = [tensorize(alt), *links[1:]]
+        plans["shuffle"] = ("interact", "legit")
+        (d / "shuffle.json").write_text(json.dumps([a.tolist() for a in alt]))
     prepared = time.perf_counter()
     (d / "evidence.json").write_text(
         json.dumps(
@@ -193,7 +218,7 @@ def fitjob(d, seed, t, arch, inputs, width, selected=None):
     w["oracle"] = np.full(len(y), 1 / len(y))
     changes: dict = {}
     vectors: dict = {}
-    for name, (policy, kind) in arms(sets, w).items():
+    for name, (policy, kind) in plans.items():
         if selected is not None and name not in selected:
             continue
         m = copy.deepcopy(p)
@@ -206,7 +231,9 @@ def fitjob(d, seed, t, arch, inputs, width, selected=None):
         logs[name] = []
         for i in range(30):
             opt.zero_grad()
-            loss = lossfn(m, X, Y, x, wt, idx, links, kind)
+            loss = lossfn(
+                m, X, Y, x, wt, idx, altlinks if name == "shuffle" else links, kind
+            )
             loss.backward()
             if i == 0:
                 vectors[name + "Grad"] = vec(

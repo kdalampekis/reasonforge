@@ -56,3 +56,14 @@ def test_finite():
         )
         == 3.5
     )
+
+
+def test_shuffle():
+    from transfer.engine import shuffle_bins
+
+    y = np.array([1, 0, 1, 1, 0])
+    a = [np.array(i) for i in [[0, 2], [3], [1, 4], [4, 1, 1]]]
+    b = shuffle_bins(a, y, 1)
+    assert sorted(np.concatenate(a)) == sorted(np.concatenate(b))
+    assert all(np.array_equal(y[k], y[j]) for k, j in zip(a, b, strict=True))
+    assert shuffle_bins([], y, 2) == []
