@@ -92,7 +92,7 @@ def fit(seed, d):
         terms=terms,
         owners=owners,
         complete=R,
-        contrast=N,
+        contrast_masks=N,
         env=env,
         estimate=est,
         risk=risk,
