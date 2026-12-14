@@ -272,3 +272,10 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - E2 used 17001–17024 with three exact queries apiece per arm. Final errors 2.34%, 7.81%, 3.39% and 5.99% for all-MUS, distance, probability and verified replay. Main criterion met. The entire lead over probability occurred on 17003. Neural prime terms were audited separately from family conflicts.
 - E3 reused E2 targets. Adding MUS/MCS scores changed eight of 48 decisions. One additional mistake on noisy 17004, no gains. Main criterion failed. No evidence for general superiority or direct neural-reason benefit.
 - 49 tests passed. Local replay of 1,048 checkpoints and 2,189 file hashes. [Scientific report](../controller/report.pdf) · [Protocol](../controller/protocol.md) · [Intervals](../controller/intervals.csv) · [Reproduction](../controller/reproduction.md).
+
+## 2026-12-14 · LR-17 · Direct learning from neural reasons
+
+- Retained 4040bef. Protocol 961cfe2, executable lock 2b44ea1 and numerical archive 9cfa112. E1 follow-up sensitivity independently counted 34/256 sign assignments. Same paired mean, different bootstrap and null assumptions.
+- Exact OR fixture combined objective reached zero errors. Single-witness refutation ended with 22/64 errors. Seeds 18001–18024, 14 policies, two acquisition regimes, four blocks each. Fixed fresh vs shuffled −2.08 points, vs rules −1.82 [−7.29, +3.13]. Formal vs regression-penalized selection −3.65 [−8.33, +0.52]. Neither prespecified route passed. Trigger tied fresh in all 24 fixed endpoints. Active rules beat fresh by 0.52 points.
+- Verified 5,460 hashes and independently enumerated prime sets for 2,688 updates. 51 joint tests passed, lint and typing clean. Local CPU only. No external release, independent hybrid validation or real-data transfer.
+- [Consolidated discussion for Professor Darwiche](../direct/report.pdf) · [Protocol](../direct/protocol.md) · [Contrasts](../direct/contrasts.csv) · [Reproduction](../direct/reproduction.md).
