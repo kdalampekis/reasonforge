@@ -1,0 +1,20 @@
+# Information from explanations and learning
+
+**Research questions only.** No successor campaign is open. LR-06 tested how to order existing obligations for a fixed representation. It did not test whether formal information can change which representation is learned.
+
+For any future proposal freeze a primary outcome, practical threshold and preservation margin before confirmation. Share labels, data access, architecture capacity and optimization budget across controls. Charge extraction and search. Split by independent source or task before generating examples. Use paired contrasts clustered by parent and source, control multiplicity and require replication on untouched tasks. If uncertainty admits no useful improvement, stop.
+
+|Idea|Falsifiable hypothesis|Strong comparison|Progression evidence on independent units|
+|---|---|---|---|
+|LR-07 · Hidden representations|Conditional dependencies among reachable hidden states predict harmful interventions beyond activations alone.|Activation probes, gradients, random features and shuffled logical relations with matched feature counts.|Lower intervention prediction error on new parents and task rules. Require input witnesses or sound reachability proofs. Report unresolved states separately.|
+|LR-08 · Architecture|Separating mechanisms implicated in incompatible reasons improves robustness.|Equal-parameter dense, split and random routing models plus ordinary architecture search at equal search cost.|Improved worst-environment risk under a clean-risk guard on new tasks.|
+|LR-09 · Initial training|Early logical feedback changes reliance on shortcuts before the classifier stabilizes.|Same initialized models and examples with delayed, shuffled, saliency and ordinary supervised feedback.|Improvement survives removal of feedback and fresh shifts with matched compute.|
+|LR-10 · Families|Overlap among reasons identifies common dependencies missed by isolated terms.|Frequency, coverage, redundancy-aware clustering and attribution graphs.|More independently validated distinct defects per cost on unseen sources at matched diversity.|
+|LR-11 · Symbolic synthesis|Correcting an extracted function with independent knowledge before distillation improves student behavior.|Original teacher, ordinary distillation, direct labels and equally supervised learning from scratch.|Verify extraction fidelity, teacher corrections and student preservation separately on novel inputs. Require student improvement.|
+|LR-12 · Probability|Circuit-weighted unions improve label allocation under scarcity.|Uniform, uncertainty, empirical density and matched active learning.|Lower held-out risk per label on new environments under probability misspecification. Audit calibration independently.|
+|LR-13 · Moderators|Logical feedback adds more when independently meaningful mechanisms overlap and supervision is scarce.|Factorial logical versus information-matched feedback with matched computation and randomized factors.|Replicate a specified treatment interaction on held-out task generators. Avoid selecting a subgroup after evaluation.|
+|LR-14 · External validity|A previously replicated mechanism transfers beyond finite synthetic cubes.|Strong task-specific conventional and formal controls with equal access.|Independent semantic adjudication, source isolation, locked real-world holdout and a predeclared practical gain.|
+
+The moderate first question is whether explanations distinguish reachable states with different repair consequences when cheap signals do not. A hidden activation assignment without a realizable input can create an artificial dependency. A teacher's explanation records its behavior. Only separate task knowledge can justify changing it.
+
+For LR-13 distinguish shortcut count, redundancy, label availability, width, feature interactions, shift strength, feedback timing and representation quality. Vary selected factors independently where possible. Record the others as moderators. A useful mechanism must change a learning or search decision relative to its strongest control. Counting logical objects alone cannot demonstrate that effect.
