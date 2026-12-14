@@ -1,0 +1,16 @@
+{
+  "families": 32768,
+  "models": 512,
+  "slots": 49152,
+  "random changed": 800,
+  "verified changed": 813,
+  "one changed": 549,
+  "two changed": 326,
+  "union changed": 711,
+  "outside unchanged": 538,
+  "inside changed target": 346,
+  "outside": 2937,
+  "preferences missed": 2515,
+  "menu fallback": 2515,
+  "necessary changed": 38
+}
