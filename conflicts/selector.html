@@ -1,0 +1,20 @@
+<!doctype html><html lang="el"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>ReasonForge · Ποια στοιχεία αποκλείουν την οικογένεια;</title>
+<style>body{max-width:740px;margin:6vh auto;padding:0 4%;background:#f1f6f6;color:#12374b;font:18px/1.5 system-ui}section{background:white;padding:1em;border-radius:12px}label{display:block;padding:.5em;cursor:pointer}input{width:1.3em;height:1.3em;accent-color:#00756c}table{border-collapse:collapse;width:100%}th,td{padding:.45em;border-bottom:1px solid #cbdade;text-align:left}strong,small{color:#006559}button{background:#135d60;color:white;padding:.65em;border-radius:8px;border:0;font:inherit;cursor:pointer}h1{line-height:1.2}</style>
+<small>REASONFORGE / LR-16</small><h1>Ποια στοιχεία αποκλείουν την οικογένεια;</h1>
+<p>Επίλεξε τις διαθέσιμες παρατηρήσεις. Ο έλεγχος δοκιμάζει κάθε υποσύνολο.</p>
+<section><label><input type=checkbox checked> 1. (1,1) → 0</label><label><input type=checkbox checked> 2. (1,0) → 1</label><label><input type=checkbox checked> 3. (0,1) → 1</label>
+<div id="out" aria-live="polite"></div>
+<button id="show">Εμφάνιση ελάχιστων συνόλων</button><div id="why"></div></section>
+<p>Η πρώτη παρατήρηση αποκλείει και τις τρεις υποθέσεις. Ακόμη και με τις τρεις παρατηρήσεις, τόσο το XOR όσο και το NAND είναι συμβατά. Διαφέρουν στην είσοδο (0,0).</p>
+<script>
+const boxes=[...document.querySelectorAll('input')],info=document.querySelector('#why'),output=document.querySelector('#out')
+const names=['A','B','A ∨ B'], bad=[5,3,1],sets=[0,1,2,3,4,5,6,7]
+const reject=u=>bad.every(b=>b&u)
+function minimal(ok){const a=sets.filter(ok);return a.filter(u=>!a.some(v=>v!==u&&(v&u)===v)).map(u=>'{'+[1,2,3].filter(i=>u&(1<<(i-1))).join(', ')+'}').join(' ή ')||'κανένα'}
+function update(){
+const u=boxes.reduce((n,b,i)=>n+(b.checked<<i),0)
+output.innerHTML='<table>'+bad.map((m,j)=>'<tr><th>'+names[j]+'</th><td>'+((m&u)?'Αποκλείστηκε':'Συμβατή')+'</td></tr>').join('')+'</table><p><strong>Συμβατές υποθέσεις '+bad.filter(m=>!(m&u)).length+'/3</strong></p>'
+info.innerHTML='<p>Ελάχιστες συγκρούσεις (MUS) '+minimal(v=>(v&u)===v&&reject(v))+'</p><p>Ελάχιστες διαγραφές (MCS) '+minimal(v=>(v&u)===v&&!reject(u^v))+'</p><p>Το {} σημαίνει ότι δεν χρειάζεται διαγραφή. Μια διαγραφή αποκαθιστά τη συμβατότητα, χωρίς να αποδεικνύει ότι η παρατήρηση ήταν λανθασμένη.</p>'
+}
+boxes.forEach(b=>b.onchange=update);info.hidden=true;document.querySelector('#show').onclick=()=>{info.hidden=!info.hidden};update()
+</script></html>

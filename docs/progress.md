@@ -257,3 +257,10 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - 3d311ba archived LR-12 diversity audit and LR-15 protocol. Combined vs entropy gave 187 vs 153 refuted primes but 127 vs 125 unique original mistake witnesses and 84 vs 83 signed components. LR-11 training relations came from labels.
 - 4ab21b9 acquisition, 9648537 expansion and integration. 100 draws, 76 unique truth tables, 900 trajectories. Hybrid rejected 62/80 vs entropy 50/80 (paired +15 pp, 95% interval 6.25–23.75). Low-error and open controls found 73 and 77. Reason edits did not improve minimum empirical error. Four unresolved hybrid expansions retained.
 - Neural-symbolic hybrid output error 7.50% vs full 11.17% on outside draws. Larger grammar explicitly accommodated target types. No general superiority claim. 44 tests and 2,707 hashes verified. [Report](../openworld/report.pdf) · [Discussion](../openworld/discussion.pdf) · [Reproduction](../openworld/reproduction.md).
+
+## 2026-12-14 · LR-16 · Family rejection explanations
+
+- c40bc91 retained. LR-15 closed loss infinite before clipping, 1.857 bits clipped, 0.730 best smoothing grid, 0.580 open. Audit intervals use truth-table clusters.
+- 44d86c5, 04d66f9 and a45d42d froze stages. 900 histories, 12,198 minimal conflicts, 4,096 nonempty minimal corrections. Enumeration, MARCO and Z3 agreed. Neural fit with symbolic rejection occurred 380 times.
+- 40 distinct new targets and matched one-label corruption. Clean all-MUS student 10.31% vs distance 14.22%, but 13 vs zero sensor uses. Corrupted 18.59% vs 16.41%. Probabilistic routing strongest symbolic control. No superiority claim. 47 tests passed, 1,708 hashes verified.
+- [Report](../conflicts/report.pdf) · [Discussion](../conflicts/discussion.pdf) · [Interactive example](../conflicts/selector.html) · [Replay](../conflicts/reproduction.md).

@@ -28,3 +28,11 @@ This correspondence connects formal XAI with existing diagnosis and MUS duality.
 A single example (1,1) → 0 rejects A, B and A OR B. It cannot identify XOR. An omitted feature, a label error and stochastic outcomes can yield the same visible conflict.
 
 Which question should an agent ask next to distinguish explanations of failure? Can a complete reason help choose a change of vocabulary or architecture under a real acquisition budget?
+
+## LR-16 · Two diagnoses can disagree
+
+Among 900 histories, 380 neural classifiers fit every disclosed label even though the original symbolic family was impossible.
+
+On 40 new tasks the all-conflict student scored 10.31% error versus 14.22% for prediction distance. It selected an extra sensor 13 times versus zero. With one corrupted label the numerical ordering reversed.
+
+A likelihood-based teacher gave the best symbolic result. How should a learner trade off acquiring a feature, challenging supervision and changing its grammar?
