@@ -1,0 +1,60 @@
+{"at": 1797195589.38484, "job": "formal-1", "event": "reserve", "phase": "A", "q": 0, "checks": 20000, "fits": 0, "updates": 0, "examples": 0, "mb": 8}
+{"at": 1797195590.1755362, "job": "formal-1", "phase": "A", "event": "end", "status": 0, "cpu": 0.671376, "wall": 0.7904649577103555, "peak": 19316736, "disk": 1519}
+{"at": 1797195622.38488, "job": "compile-1", "event": "reserve", "phase": "B", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797195623.185332, "job": "compile-1", "phase": "B", "event": "end", "status": 0, "cpu": 0.614072, "wall": 0.8001404171809554, "peak": 103432192, "disk": 35555}
+{"at": 1797208348.847798, "job": "fixture-1", "event": "reserve", "phase": "B", "q": 10000, "checks": 10000, "fits": 0, "updates": 0, "examples": 0, "mb": 8}
+{"at": 1797208349.305769, "job": "fixture-1", "phase": "B", "event": "end", "status": 0, "cpu": 0.088949, "wall": 0.4576060827821493, "peak": 31997952, "disk": 35881}
+{"at": 1797208354.7117498, "job": "cold-1", "event": "reserve", "phase": "B", "q": 3416320, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797208359.346592, "job": "cold-1", "phase": "B", "event": "end", "status": 0, "cpu": 4.533725, "wall": 4.634431958664209, "peak": 200114176, "disk": 11503441}
+{"at": 1797208359.347239, "job": "cold-2", "event": "reserve", "phase": "B", "q": 3416320, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797208363.873014, "job": "cold-2", "phase": "B", "event": "end", "status": 0, "cpu": 4.469984000000001, "wall": 4.525160292163491, "peak": 183959552, "disk": 22855953}
+{"at": 1797208363.873748, "job": "cold-3", "event": "reserve", "phase": "B", "q": 3416320, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797208368.7596958, "job": "cold-3", "phase": "B", "event": "end", "status": 0, "cpu": 4.612290999999999, "wall": 4.885307874996215, "peak": 189169664, "disk": 34141601}
+{"at": 1797208368.7603981, "job": "cold-4", "event": "reserve", "phase": "B", "q": 3416320, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 128}
+{"at": 1797208373.971893, "job": "cold-4", "phase": "B", "event": "end", "status": 0, "cpu": 4.618296999999998, "wall": 5.210806250106543, "peak": 192888832, "disk": 45455787}
+{"at": 1797208382.551213, "job": "verify-1", "event": "reserve", "phase": "B", "q": 89216, "checks": 180000, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208382.896847, "job": "verify-1", "phase": "B", "event": "end", "status": 1, "cpu": 0.202308, "wall": 0.3449850408360362, "peak": 170754048, "disk": 45456392}
+{"at": 1797208403.368296, "job": "compile-2", "event": "reserve", "phase": "B", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208404.28184, "job": "compile-2", "phase": "B", "event": "end", "status": 0, "cpu": 0.6605399999999999, "wall": 0.9128982499241829, "peak": 106479616, "disk": 45490433}
+{"at": 1797208404.282687, "job": "fixture-2", "event": "reserve", "phase": "B", "q": 10000, "checks": 10000, "fits": 0, "updates": 0, "examples": 0, "mb": 8}
+{"at": 1797208404.731953, "job": "fixture-2", "phase": "B", "event": "end", "status": 0, "cpu": 0.07934600000000014, "wall": 0.4485242497175932, "peak": 31899648, "disk": 45490771}
+{"at": 1797208404.73305, "job": "fixed-1", "event": "reserve", "phase": "B", "q": 165120, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208405.865371, "job": "fixed-1", "phase": "B", "event": "end", "status": 0, "cpu": 1.02876, "wall": 1.1315503329969943, "peak": 204374016, "disk": 47314408}
+{"at": 1797208405.8662982, "job": "fixed-2", "event": "reserve", "phase": "B", "q": 165120, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208406.889983, "job": "fixed-2", "phase": "B", "event": "end", "status": 0, "cpu": 1.0140770000000003, "wall": 1.0229186252690852, "peak": 189186048, "disk": 49119958}
+{"at": 1797208406.8910131, "job": "fixed-3", "event": "reserve", "phase": "B", "q": 165120, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208408.023732, "job": "fixed-3", "phase": "B", "event": "end", "status": 0, "cpu": 1.0271139999999996, "wall": 1.1318806251510978, "peak": 204832768, "disk": 50933970}
+{"at": 1797208408.024747, "job": "fixed-4", "event": "reserve", "phase": "B", "q": 165120, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208409.159929, "job": "fixed-4", "phase": "B", "event": "end", "status": 0, "cpu": 1.0679419999999995, "wall": 1.1342863333411515, "peak": 187711488, "disk": 52804349}
+{"at": 1797208409.1610749, "job": "verify-retry-1", "event": "reserve", "phase": "B", "q": 89216, "checks": 180000, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208409.727801, "job": "verify-retry-1", "phase": "B", "event": "end", "status": 0, "cpu": 0.5047830000000006, "wall": 0.5657896660268307, "peak": 322224128, "disk": 52984280}
+{"at": 1797208409.729072, "job": "verify-2", "event": "reserve", "phase": "B", "q": 89216, "checks": 180000, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208410.296576, "job": "verify-2", "phase": "B", "event": "end", "status": 0, "cpu": 0.49685000000000024, "wall": 0.566520375199616, "peak": 322502656, "disk": 53164211}
+{"at": 1797208410.298131, "job": "verify-3", "event": "reserve", "phase": "B", "q": 89216, "checks": 180000, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208410.866087, "job": "verify-3", "phase": "B", "event": "end", "status": 0, "cpu": 0.5404109999999998, "wall": 0.566470833029598, "peak": 325238784, "disk": 53344136}
+{"at": 1797208410.867538, "job": "verify-4", "event": "reserve", "phase": "B", "q": 89216, "checks": 180000, "fits": 0, "updates": 0, "examples": 0, "mb": 32}
+{"at": 1797208411.442316, "job": "verify-4", "phase": "B", "event": "end", "status": 0, "cpu": 0.5291100000000002, "wall": 0.5736832497641444, "peak": 324272128, "disk": 53524060}
+{"at": 1797208456.70846, "job": "factor-1", "event": "reserve", "phase": "B", "q": 0, "checks": 100000, "fits": 0, "updates": 0, "examples": 0, "mb": 240}
+{"at": 1797208457.1607602, "job": "factor-1", "phase": "B", "event": "end", "status": 1, "cpu": 0.325853, "wall": 0.4510952918790281, "peak": 323403776, "disk": 53527969}
+{"at": 1797208465.4497228, "job": "factor-retry-1", "event": "reserve", "phase": "B", "q": 0, "checks": 100000, "fits": 0, "updates": 0, "examples": 0, "mb": 240}
+{"at": 1797208470.110386, "job": "factor-retry-1", "phase": "B", "event": "end", "status": 0, "cpu": 4.502185000000001, "wall": 4.659422125201672, "peak": 326369280, "disk": 55130119}
+{"at": 1797208470.111979, "job": "factor-2", "event": "reserve", "phase": "B", "q": 0, "checks": 100000, "fits": 0, "updates": 0, "examples": 0, "mb": 240}
+{"at": 1797208474.523749, "job": "factor-2", "phase": "B", "event": "end", "status": 0, "cpu": 4.251822999999998, "wall": 4.410158208105713, "peak": 324157440, "disk": 56721053}
+{"at": 1797208474.5261729, "job": "factor-3", "event": "reserve", "phase": "B", "q": 0, "checks": 100000, "fits": 0, "updates": 0, "examples": 0, "mb": 240}
+{"at": 1797208478.944413, "job": "factor-3", "phase": "B", "event": "end", "status": 0, "cpu": 4.317975000000001, "wall": 4.416980082634836, "peak": 326893568, "disk": 58331348}
+{"at": 1797208478.9461162, "job": "factor-4", "event": "reserve", "phase": "B", "q": 0, "checks": 100000, "fits": 0, "updates": 0, "examples": 0, "mb": 240}
+{"at": 1797208483.358233, "job": "factor-4", "phase": "B", "event": "end", "status": 0, "cpu": 4.328546000000003, "wall": 4.410798291675746, "peak": 326877184, "disk": 59956621}
+{"at": 1797208496.812534, "job": "semantic-1", "event": "reserve", "phase": "B", "q": 0, "checks": 230000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797208497.603963, "job": "semantic-1", "phase": "B", "event": "end", "status": 0, "cpu": 0.6514559999999999, "wall": 0.7899485831148922, "peak": 38436864, "disk": 60423948}
+{"at": 1797208497.605533, "job": "semantic-2", "event": "reserve", "phase": "B", "q": 0, "checks": 230000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797208498.285341, "job": "semantic-2", "phase": "B", "event": "end", "status": 0, "cpu": 0.6356120000000002, "wall": 0.678415082860738, "peak": 38371328, "disk": 60887215}
+{"at": 1797208498.2870882, "job": "semantic-3", "event": "reserve", "phase": "B", "q": 0, "checks": 230000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797208498.969291, "job": "semantic-3", "phase": "B", "event": "end", "status": 0, "cpu": 0.6472069999999999, "wall": 0.6807682910002768, "peak": 38273024, "disk": 61355212}
+{"at": 1797208498.971118, "job": "semantic-4", "event": "reserve", "phase": "B", "q": 0, "checks": 230000, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797208499.649367, "job": "semantic-4", "phase": "B", "event": "end", "status": 0, "cpu": 0.65672, "wall": 0.6765490840189159, "peak": 38502400, "disk": 61832528}
+{"at": 1797208521.1874628, "job": "gate-1", "event": "reserve", "phase": "B", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 4}
+{"at": 1797208522.105063, "job": "gate-1", "phase": "B", "event": "end", "status": 0, "cpu": 0.8235489999999999, "wall": 0.9159774170257151, "peak": 32768000, "disk": 61835067}
+{"at": 1797208586.8695512, "job": "audit-1", "event": "reserve", "phase": "D", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 64}
+{"at": 1797208590.287276, "job": "audit-1", "phase": "D", "event": "end", "status": 0, "cpu": 3.3054330000000003, "wall": 3.4160200003534555, "peak": 160251904, "disk": 62366175}
+{"at": 1797208649.410811, "job": "reconcile-1", "event": "reserve", "phase": "D", "q": 0, "checks": 0, "fits": 0, "updates": 0, "examples": 0, "mb": 16}
+{"at": 1797208653.3808708, "job": "reconcile-1", "phase": "D", "event": "end", "status": 0, "cpu": 3.789669, "wall": 3.968088415917009, "peak": 613875712, "disk": 62586727}

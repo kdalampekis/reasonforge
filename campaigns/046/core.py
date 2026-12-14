@@ -34,4 +34,7 @@ def live(d):
     with np.load(d / "events.npz") as z:
         data = z["data"]
         n = z["length"]
+    with np.load(root / f"fixed-{d.name[-1]}/events.npz") as z:
+        data[:, :, 5:10] = z["data"][:, :, 5:10]
+        n[:, :, 5:10] = z["length"][:, :, 5:10]
     return lambda i, r, j: data[i, r, j, : n[i, r, j]]

@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from core import caps, orders, rng, root, source
 
-lib = ct.CDLL(str(root / "compile-1/cold.dylib"))
+lib = ct.CDLL(str(root / "compile-2/cold.dylib"))
 fn = lib.run
 ptr = ct.c_void_p
 fn.argtypes = [ptr, *[ct.c_int] * 6, ptr, ptr, ptr]
@@ -46,7 +46,9 @@ def main(d):
                 seq = rng(b, i, 0, 0, "execution").permutation(np.arange(5, 25))
                 schedule.append(seq)
                 for r in range(2):
-                    for k in [*range(5), *(seq if r == 0 else seq[::-1])]:
+                    for k in seq if r == 0 else seq[::-1]:
+                        if k >= 10:
+                            continue
                         arm = (k - 5) % 5 if k >= 5 else -1
                         o = k if k < 5 else 2 if arm == 3 else 0
                         length[i, r, k] = call(
@@ -59,10 +61,8 @@ def main(d):
                             rng(b, i, r, orders[o], "order"),
                             data[i, r, k],
                         )
-    assert (
-        length[:, :, :10] == [696, 696, 696, 16, 136, 128, 128, 128, 128, 128]
-    ).all()
-    print(length.sum() + length.size, np.median(timers, axis=0))
+    assert (length[:, :, 5:10] == 128).all()
+    print(length.sum() + 1280, np.median(timers, axis=0))
     start = time.monotonic()
     np.savez_compressed(d / "events.npz", data=data, length=length, schedule=schedule)
     print("write", time.monotonic() - start)

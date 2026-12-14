@@ -36,7 +36,7 @@ extern "C" int run(const double *p,int x,int wide,int policy,int arm,int limit,i
  for(int i=0;i<16;i++)for(int j=i+1;j<16;j++)masks[len++]=(1<<i)|(1<<j);
  for(int i=0;i<16;i++)for(int j=i+1;j<16;j++)for(int k=j+1;k<16;k++)masks[len++]=(1<<i)|(1<<j)|(1<<k);
  auto shuffle=[&](int start,int end){for(int i=end-1;i>start;--i)std::swap(masks[i],masks[start+uniform(i-start+1)]);};
- len=std::min(limit,len);
+ if(arm<0)len=limit;
  if(policy==0){shuffle(0,16);shuffle(16,136);shuffle(136,696);}
  else if(policy==1)shuffle(0,16);
  else shuffle(0,len);
@@ -44,7 +44,7 @@ extern "C" int run(const double *p,int x,int wide,int policy,int arm,int limit,i
  int n[16]={},h[16]={},cnt=0,checks=0;
  int accepted[696]={},density[696]={};
  int observed[696]={},yes[696]={},best=-1;
- for(int i=0;i<len;i++){
+ for(int i=0;i<limit;i++){
   if(policy==1 && i>=16){
    int selected=i+uniform(len-i);
    if(uniform(5)!=0){
@@ -93,7 +93,7 @@ extern "C" int run(const double *p,int x,int wide,int policy,int arm,int limit,i
   o[4]=std::min<uint64_t>(c,4294967295ULL);o[5]=std::min<uint64_t>(w,4294967295ULL);
   if(deadline && std::max(c,w)>uint64_t(deadline))return i+1;
  }
- return len;
+ return limit;
 }
 extern "C" void timers(U *p){
  for(int i=0;i<10000;i++){

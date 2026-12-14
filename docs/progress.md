@@ -178,3 +178,11 @@ The locked outcome is **C — Contradicted**. H1 and H2 lost by 0.409 and 1.753 
 The [replacement manuscript](../paper/review045/manuscript.pdf) and local [review packet](../paper/review045/internal.zip) at 34934c4 retain the original candidate and campaign records. The illustrated witness and retrospective coverage curve use stored 045 outputs only. Verified the packet in a temporary directory without project imports. External discussion is now deferred.
 
 The [046 protocol](../proposals/046/README.md) and 22-item register are pending explicit authorization. SHA-256 of the manifest is f1678519f3ae8b8b4b5837e846c2f93b43e8931acd5d0d15bfc267625618658d. Static checks reconciled phase ceilings, fit counts and structural call forecasts. The proposed 80 starts are contingent on a single four-comparator gate. No 046 trials, model calls, training, new partition generation, protected access, spending or release. No historical result changed.
+
+## 13 December 2026 · Decision 046 closed after A, B and D
+
+The owner approved frozen v1 at 9fb5846. [Lock](../campaigns/046/authorization.md) and [report](../campaigns/046/report.md) supersede the pending status above. Both three-bit enumeration paths agreed on 16,384 cases. Development T3 had 75 strict losses of witnesses, including 41 losses of existence in 128 slots. No new historical confirmation calls.
+
+On development the fixed-budget adaptive universe error and reduced trace indexing error stopped two checks. Both failures remain in the [ledger](../campaigns/046/tables/ledger.jsonl). Corrected fixed calls used the same streams. All 5,120 private fixed scores agreed with shared replay. CM-S gained −0.230, +1.611, +2.294 and +1.611 expected hits per 16 over CA-S, CM-U, AD-S and CA-D. Zero positive blocks versus CA-S. [Gate](../campaigns/046/tables/gate.json) failed and C was skipped before any new source creation or fits.
+
+[Reproduction](../campaigns/046/reproduction.md) reconciled the older four-test outcome, 80 local hashes and 6,532,916 executed classifier rows. No comparator met all-block cost dominance. Disposition 4, limits characterized. Discontinue submission. No new manuscript, spending, protected access, public release or Decision 047.

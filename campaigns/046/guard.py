@@ -51,8 +51,11 @@ def execute(job):
         "verify": ("B", 89216, 180000, 0, 32),
         "factor": ("B", 0, 100000, 0, 240),
         "semantic": ("B", 0, 230000, 0, 64),
+        "gate": ("B", 0, 0, 0, 4),
+        "reconcile": ("D", 0, 0, 0, 16),
         "audit": ("D", 0, 0, 0, 64),
         "compile": ("B", 0, 0, 0, 32),
+        "fixed": ("B", 165120, 0, 0, 32),
     }[kind]
 
     def total(k, local=False):
@@ -106,7 +109,7 @@ def execute(job):
                 [
                     sys.executable,
                     "-B",
-                    f"campaigns/046/{kind if not fits else 'panel'}.py",
+                    f"campaigns/046/{'cold' if kind == 'fixed' else kind}.py",
                     str(d),
                 ],
                 env=env,
