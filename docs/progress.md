@@ -238,3 +238,9 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - b7f9b42 froze four contrasts. 518f271 and 348c82c fixed interventions and reuse diagnostics. LR-08 and LR-09 ran 320 and 288 fits on separate seed blocks. All four primary contrasts missed the confirmation rule. Periodic feedback differences were concentrated in the last two laws.
 - LR-10 Gray recoding changed mean reachable multiplicity in 224/224 fixed-width models with identical predictions and floors. 1,344 transfer probes and 224 sequential runs completed. No independent confirmation, external data, spending or publication.
 - Verified 1,831 file hashes, 37 joint tests, typing and lint. [Report](../reuse/report.pdf) · [Evidence](../reuse/reproduction.md) · [Primary estimates](../reuse/primary.csv).
+
+## 2026-12-13 · LR-11 · Alternative mechanisms
+
+- aa644f3 protocol, f19e42f generator and factorial arms, c5bd37f E02 archive and timing lock. 800 main fits on 50 targets. Complete vs combined strong-shift error +0.13 pp on ≥3 mechanisms, differential vs singleton +0.03 pp. Neither passed. Coverage differences exploratory.
+- Only invariance and combined qualified vs augmentation. 720 timing fits on 30 additional targets. Periodic means lowest in all three arms, smaller advantages over augmentation. No explanation refresh arm or visual extension.
+- Verified 6,168 hashes, 3,040 checkpoints, 80 distinct target tables and all final prime sets. 39 joint tests passed. [Report](../mechanisms/report.pdf) · [Reproduction](../mechanisms/reproduction.md) · [Gate](../mechanisms/gate.csv).

@@ -1,0 +1,23 @@
+timing results and differences vs augmentation
+early aug 32.587 [0. 0. 0.]
+early inv 31.633 [-0.954 -2.899  0.941]
+early combined 31.167 [-1.42  -3.238  0.319]
+middle aug 28.251 [0. 0. 0.]
+middle inv 26.767 [-1.484 -3.862  0.498]
+middle combined 26.652 [-1.599 -3.95   0.441]
+late aug 17.62 [0. 0. 0.]
+late inv 17.355 [-0.265 -1.064  0.506]
+late combined 17.665 [ 0.044 -0.849  0.985]
+periodic aug 15.141 [0. 0. 0.]
+periodic inv 14.661 [-0.48  -2.067  0.753]
+periodic combined 14.478 [-0.662 -2.452  0.716]
+worst [ 2.085 -1.973  6.29 ]
+covered [ 2.431 -2.153  7.431]
+macro [-0.478 -2.746  1.641]
+falseRate [-1.653 -3.382 -0.068]
+flips [-0.285 -0.755  0.156]
+strong [ 0.13  -0.505  0.914]
+seconds 12.15890825772658 0.1471323394216597
+prime totals [(np.int64(17221), np.int64(18377)), (np.int64(22615), np.int64(21960))]
+tasks overlap [(1, np.float64(0.0)), (2, np.float64(0.2333333333333333)), (3, np.float64(0.2)), (4, np.float64(0.22777777777777772)), (8, np.float64(0.25035714285714283))]
+regions 2880 3600
