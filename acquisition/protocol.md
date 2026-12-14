@@ -1,0 +1,21 @@
+# Semantic refutations · 14 December 2026
+
+## Provenance before the new study
+
+LR-11 baseline 85b2050 is closed. In mechanisms/experiment.py run builds relations(tr % 256, y[tr], seed) before fit. mechanisms/design.py relations computes minimal hitting sets of training differences to opposite labels. It is exact on the paired training restriction. It receives no network weights. Both first and complete there name frozen label-derived relations. The later measure call enumerates exact classifier primes over 512 assignments only for scoring. Truth primes control generation and audit. Therefore LR-11 did not test a learner asking an oracle to refute explanations of its current network.
+
+## LR-12 · Fresh model reasons
+
+Offline finite pilot, one design, no tuning or external data. Six Boolean features. Family of distinct truth tables from one or two signed conjunctions of size one or two, excluding constants. Uniform prior over distinct tables. 40 unique target draws without replacement (seed 12000). Per target seed 12001–12040 randomly split 48 acquisition inputs and 16 reserved inputs, initial eight within the pool. Only model outputs may be enumerated on the full cube for mathematical explanations. No reserved target labels for acquisition, symbolic choice or training. Test scores after selection only. Evaluate finite design, no real-world accuracy or human-cost claim.
+
+Train a 6–12–1 tanh classifier on eight labels for 40 Adam updates at .04. Every point policy gets eight sequential queries with ten warm-start updates per answer, common tie order. Random, minimum absolute logit, sampled 11-member committee, exact posterior entropy, entropy times expected refuted prime count, entropy times fraction of initial-label anchors with a current minimal reversal endpoint at that query, and a combination. Recompute reasons from the current deployed classifier each round. Give entropy a positive base weight of one, add expected number of newly refuted primes (exclude known defects) or endpoint fraction. Equal data and family access. Primary comparison is combined minus exact entropy held-out error at eight queries. Estimate paired 95% percentile interval over targets with 10,000 draws. Require ≥2 pp reduction with upper endpoint below zero for positive evidence. Other comparisons descriptive. Count point validations, version entropy, model updates and wall time separately. Track status of a fixed cohort of original primes and separately record fresh primes. SMT and full target checks are isolated post-selection audits, never free evidence to the policy.
+
+E04. Same parents, frozen original rules restricted to acquisition domain. Charge every distinct new inspected label. At most eight per parent. Test rules in decreasing posterior probability of refutation, smallest unseen region first on ties. Stop a scan at first witness. Keep partial results. Spend leftovers on entropy labels. Compare to an eight-point batch using sequential entropy selection without neural feedback. Report query types, inspection counts, time and yield. Separately record pair and conditional invariance checks with charged endpoint counts, excluded from learner data.
+
+## LR-13 · Equal knowledge
+
+Replay identical mixed rule transcripts as their full disclosed point evidence. Compare ordinary all-label fit from scratch, warm-start retraining, warm-start explicit certified-region loss, corrected symbolic teacher distilled on pool to new network, hybrid unanimous version-space override on the warm learner, and direct threshold synthesis of corrected specification. Teacher is a consistent family member minimizing disagreements with initial network on pool, fixed tie order. Verify circuit equality on every input. Access to family is shared, actual use differs. Report held-out error and agreement with evidence separately. No assumption that inferred unobserved labels are true. Secondary test the identical ordinary learner on entropy transcript. Neural training budget 80 updates after acquisition per neural arm. No extra oracle access.
+
+## LR-14 · Limits
+
+Prove conditional information identity and limits of finite certification, compare exact entropy with restrictions, solve the three-function teaching example, and stress a misspecified family. No automatic follow-up.
