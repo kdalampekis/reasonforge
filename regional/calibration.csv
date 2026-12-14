@@ -1,0 +1,7 @@
+task,environment,meanAbsoluteRiskError
+switch,clean,0.021911539713541664
+switch,uniform,0.004632568359375
+switch,reverse,0.02178979492187498
+andor,clean,0.010898111979166666
+andor,uniform,0.00362548828125
+andor,reverse,0.007104003906249996

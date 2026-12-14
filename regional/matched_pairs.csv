@@ -1,0 +1,5 @@
+task,arm,mean,low,high
+switch,flat,-0.1171875,-1.484375,1.40625
+switch,boundary,2.6953125,1.796875,3.8671875
+andor,flat,-0.3125,-1.2890625,0.3515625
+andor,boundary,-0.078125,-1.3671875,1.2109375

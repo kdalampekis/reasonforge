@@ -1,0 +1,9 @@
+task,arm,passed
+switch,contrast,False
+switch,complete,False
+switch,sufficient,False
+switch,region,False
+andor,contrast,False
+andor,complete,False
+andor,sufficient,False
+andor,region,False
