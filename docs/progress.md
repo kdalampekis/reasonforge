@@ -244,3 +244,10 @@ Formal gradient routing failed the joint criteria. Full-witness Switch advantage
 - aa644f3 protocol, f19e42f generator and factorial arms, c5bd37f E02 archive and timing lock. 800 main fits on 50 targets. Complete vs combined strong-shift error +0.13 pp on ≥3 mechanisms, differential vs singleton +0.03 pp. Neither passed. Coverage differences exploratory.
 - Only invariance and combined qualified vs augmentation. 720 timing fits on 30 additional targets. Periodic means lowest in all three arms, smaller advantages over augmentation. No explanation refresh arm or visual extension.
 - Verified 6,168 hashes, 3,040 checkpoints, 80 distinct target tables and all final prime sets. 39 joint tests passed. [Report](../mechanisms/report.pdf) · [Reproduction](../mechanisms/reproduction.md) · [Gate](../mechanisms/gate.csv).
+
+## 2026-12-14 · LR-12, LR-13 and LR-14
+
+- LR-11 provenance audited before execution. 49c6362 froze semantic acquisition, synthesis and limit studies. 7dcbe8a and 176d749 locked policies and synthesis. No historical changes.
+- Combined refuted 187 original classifier regions vs 153 for exact entropy. Held-out error difference −1.25 pp (95% interval −5.31 to +2.81). Failed primary learning criterion. 614 Z3 checks matched direct enumeration. Rule-first teaching left more ambiguity for equal reads.
+- Entropy identified all 40 realizable targets. Exact compilation had 0% test error on that transcript, 10% with rule-first. Constructed family misspecification in 40/40 cases. No external generalization claim.
+- 42 joint tests passed. 1,092 hashes verified. [Report](../acquisition/report.pdf) · [Replay](../acquisition/reproduction.md) · [Teaching example](../acquisition/teaching.html).

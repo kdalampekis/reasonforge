@@ -1,0 +1,20 @@
+<!doctype html><html lang="el"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReasonForge · Ποια ερώτηση βοηθά;</title>
+<style>body{background:#f3f6f5;color:#12374b;margin:7vh auto;max-width:740px;padding:0 5%;font:18px/1.5 system-ui}small{letter-spacing:.18em;color:#067260}h1{line-height:1.2}section{background:white;border-radius:14px;padding:1.4em}button,select{background:#065f58;color:white;border:0;padding:.8em 1em;border-radius:8px;font:inherit;margin:4px;cursor:pointer}button:disabled{background:#61727a}table{width:100%;text-align:center;margin:1em 0;border-spacing:0}td,th{padding:.65em;border-bottom:1px solid #cee1df}.out{color:#889;text-decoration:line-through}strong{color:#065f58}</style>
+<small>REASONFORGE / LR-14</small><h1>Ποια ερώτηση βοηθά;</h1>
+<p>Ξέρουμε ότι τα 00 και 11 δίνουν 0 και 1 αντίστοιχα. Οι τρεις υποθέσεις είναι αρχικά ισοπίθανες. Επίλεξε μια συνάρτηση για τον προσομοιωμένο δάσκαλο.</p>
+<label>Δάσκαλος <select id="target"><option>A</option><option>B</option><option>A ∨ B</option></select></label><button id="reset">Από την αρχή</button>
+<section><div id="panel" aria-live="polite"></div></section>
+<p>Το αναμενόμενο κέρδος ισούται με την εντροπία της απάντησης σε bits. Η βεβαιότητα ισχύει μόνο μέσα στην οικογένεια των τριών υποθέσεων.</p>
+<script>
+const rows=[[0,0,1,1],[0,1,0,1],[0,1,1,1]], labels=['A','B','A ∨ B'], inputs=['00','01','10','11'], teacher=document.querySelector('#target'),panel=document.querySelector('#panel')
+let seen
+function start(){seen=[0,3];draw()}
+function draw(){
+const live=rows.filter(r=>seen.every(i=>r[i]===rows[teacher.selectedIndex][i]))
+const gain=i=>{const p=live.reduce((a,r)=>a+r[i],0)/live.length;return p*(1-p)?-p*Math.log2(p)-(1-p)*Math.log2(1-p):0}
+panel.innerHTML='<strong>'+live.length+' από 3 συμβατές υποθέσεις · '+(seen.length-2)+' νέες ερωτήσεις</strong><table><tr><th>Υπόθεση</th>'+inputs.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map((r,k)=>'<tr class="'+(live.includes(r)?'':'out')+'"><td>'+labels[k]+'</td>'+r.map(y=>'<td>'+y+'</td>').join('')+'</tr>').join('')+'<tr><th>Ετικέτα</th>'+inputs.map((_,i)=>'<td>'+(seen.includes(i)?rows[teacher.selectedIndex][i]:'?')+'</td>').join('')+'</tr></table>'
+for(const i of [1,2]){const b=document.createElement('button');b.textContent=inputs[i]+' · '+gain(i).toFixed(3)+' bits';b.disabled=seen.includes(i);b.onclick=()=>{seen.push(i);draw()};panel.append(b)}
+}
+teacher.onchange=start;document.querySelector('#reset').onclick=start;start()
+</script></html>
